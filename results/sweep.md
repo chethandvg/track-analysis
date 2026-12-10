@@ -1,0 +1,6 @@
+# Tempo sweep
+
+Written by `cargo run --release --example measure -- sweep`: `analyze_tempo` on 90 s renders of two styles of the set at every whole tempo from 90 to 160 bpm and at 105.5 bpm, at both rates. Misses (more than 4 % off), the correction that gives the true tempo, the phase it comes with (chosen from the audio) and its grid's worst error against the true beats over 90 s (in brackets through the tracker's bar start, phase 0, when that differs):
+
+- 44100 Hz: 2 of 144 missed. four (t08, Dm) at 107 bpm read as 71.329 (x2/3 or x3/2), x3/2 gives 106.994 (-0.006 bpm), phase 0, grid within 4.0 ms; four (t08, Dm) at 113 bpm read as 84.753 (other), x4/3 gives 113.003 (+0.003 bpm), phase 0, grid within 9.0 ms.
+- 48000 Hz: 4 of 144 missed. four (t08, Dm) at 105.5 bpm read as 70.327 (x2/3 or x3/2), x3/2 gives 105.490 (-0.010 bpm), phase 1, grid within 11.4 ms (phase 0: 281.4 ms); four (t08, Dm) at 107 bpm read as 71.332 (x2/3 or x3/2), x3/2 gives 106.998 (-0.002 bpm), phase 0, grid within 4.9 ms; four (t08, Dm) at 114 bpm read as 76.000 (x2/3 or x3/2), x3/2 gives 114.000 (+0.000 bpm), phase 0, grid within 0.2 ms; four (t08, Dm) at 119 bpm read as 79.337 (x2/3 or x3/2), x3/2 gives 119.006 (+0.006 bpm), phase 0, grid within 3.9 ms.

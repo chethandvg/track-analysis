@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite it using these metadata."
+type: software
+title: "Track analysis"
+abstract: "Track analysis for a DJ app: waveform peaks per band, tempo with its corrections, beat grid, key and a fingerprint, measured against tracks with known answers."
+authors:
+  - given-names: "Chethan"
+    family-names: "Dandebala Venkatarama"
+    alias: "chethandvg"
+    orcid: "https://orcid.org/0009-0006-6099-343X"
+repository-code: "https://github.com/chethandvg/track-analysis"
+url: "https://chethandvg.github.io/frequencies-of-life/repos/track-analysis/"
+license: Apache-2.0
+version: 0.1.0
+date-released: "2026-12-10"
+keywords:
+  - dj
+  - audio
+  - tempo
+  - beat-tracking
+  - music-analysis
+  - lean4
+  - webassembly

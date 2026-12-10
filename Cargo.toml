@@ -1,0 +1,42 @@
+[package]
+name = "track-analysis"
+version = "0.1.0"
+edition = "2024"
+# stratum-dsp 2.2.0 needs Rust 1.87.
+rust-version = "1.87"
+description = "Track analysis for a DJ app: waveform peaks per band, tempo with its corrections, beat grid, key and a fingerprint, measured against tracks with known answers."
+license = "Apache-2.0"
+authors = ["Chethan Dandebala Venkatarama"]
+repository = "https://github.com/chethandvg/track-analysis"
+homepage = "https://chethandvg.github.io/frequencies-of-life/repos/track-analysis/"
+readme = "README.md"
+keywords = ["dj", "audio", "tempo", "beat-tracking", "music-analysis"]
+categories = ["mathematics", "science"]
+include = ["/src", "/README.md", "/LICENSE", "/NOTICE", "/CHANGELOG.md"]
+
+[dependencies]
+# The one three-band split of the project (mixing-core 0.1.0, not yet on crates.io: the
+# workspace's .cargo/config.toml points it at the sibling folder until it is released).
+mixing-core = "0.1.0"
+# Tempo, beats and key (MIT OR Apache-2.0, read from its LICENSE-MIT and LICENSE-APACHE).
+# Pinned exactly: the measured table in the README holds for this version only.
+stratum-dsp = { version = "=2.2.0", default-features = false }
+# Results as plain data for the bindings (already a dependency of stratum-dsp).
+serde = { version = "1", features = ["derive"] }
+# XXH64 for the fingerprint (MIT).
+twox-hash = { version = "2.1.5", default-features = false, features = ["xxhash64"] }
+
+[dev-dependencies]
+golden-vectors = { git = "https://github.com/chethandvg/evidence-kernel", tag = "v0.1.0" }
+serde_json = { version = "1.0.154", features = ["float_roundtrip"] }
+# The test-set renderer of the measurement example (examples/measure): the released crates.
+signal-core = "0.1.1"
+synthesis-theory = "0.1.1"
+pitch-math = "0.1.2"
+
+[lints.rust]
+unsafe_code = "forbid"
+missing_docs = "warn"
+
+[profile.release]
+codegen-units = 4

@@ -1,0 +1,23 @@
+[package]
+name = "track-analysis-py"
+version = "0.1.0"
+edition = "2024"
+license = "Apache-2.0"
+publish = false
+
+[lib]
+name = "track_analysis"
+crate-type = ["cdylib"]
+
+[dependencies]
+track_analysis_rs = { package = "track-analysis", path = "../.." }
+pyo3 = { version = "0.30.1", features = ["abi3-py310"] }
+# rust-numpy, the PyO3 project's NumPy bindings (BSD-2-Clause): samples go in and come back
+# as numpy arrays.
+numpy = "0.30.0"
+# Results (records of numbers) as Python dicts and lists (MIT).
+pythonize = "0.30.0"
+serde = "1"
+
+# A separate workspace, so the core crate's `cargo test` never links Python.
+[workspace]

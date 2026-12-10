@@ -1,0 +1,686 @@
+[
+ {
+  "id": "t01_slow_55_Eb",
+  "sample_rate": 44100,
+  "bpm": 110,
+  "key": "Eb",
+  "same": {
+   "bpm_diff": 0,
+   "first_beat_ms_diff": 0,
+   "phases": true,
+   "fingerprint": true,
+   "peaks": true,
+   "tempo": true,
+   "key": true,
+   "confidence_diff": 5.364418029785156e-7
+  },
+  "push_ms_per_min": 49.24279999999999,
+  "finish_ms_per_min": 1664.4743999999998
+ },
+ {
+  "id": "t02_slow_58_F#m",
+  "sample_rate": 44100,
+  "bpm": 58,
+  "key": "F#m",
+  "same": {
+   "bpm_diff": 0,
+   "first_beat_ms_diff": 0,
+   "phases": true,
+   "fingerprint": true,
+   "peaks": true,
+   "tempo": true,
+   "key": true,
+   "confidence_diff": 2.980232238769531e-7
+  },
+  "push_ms_per_min": 48.65173333333223,
+  "finish_ms_per_min": 1676.2083999999995
+ },
+ {
+  "id": "t03_hiphop_70_Bm",
+  "sample_rate": 44100,
+  "bpm": 140,
+  "key": "Bm",
+  "same": {
+   "bpm_diff": 0,
+   "first_beat_ms_diff": 0,
+   "phases": true,
+   "fingerprint": true,
+   "peaks": true,
+   "tempo": true,
+   "key": true,
+   "confidence_diff": 3.5762786865234375e-7
+  },
+  "push_ms_per_min": 48.79540000000028,
+  "finish_ms_per_min": 1646.4271333333334
+ },
+ {
+  "id": "t04_harmony_80_E",
+  "sample_rate": 44100,
+  "bpm": 160,
+  "key": "E",
+  "same": {
+   "bpm_diff": 0,
+   "first_beat_ms_diff": 0,
+   "phases": true,
+   "fingerprint": true,
+   "peaks": true,
+   "tempo": true,
+   "key": true,
+   "confidence_diff": 6.556510925292969e-7
+  },
+  "push_ms_per_min": 48.54873333333186,
+  "finish_ms_per_min": 1659.921533333334
+ },
+ {
+  "id": "t05_boombap_88_Cm",
+  "sample_rate": 44100,
+  "bpm": 88,
+  "key": "Cm",
+  "same": {
+   "bpm_diff": 0,
+   "first_beat_ms_diff": 0,
+   "phases": true,
+   "fingerprint": true,
+   "peaks": true,
+   "tempo": true,
+   "key": true,
+   "confidence_diff": 5.960464477539063e-8
+  },
+  "push_ms_per_min": 49.181600000001104,
+  "finish_ms_per_min": 1659.7071999999996
+ },
+ {
+  "id": "t06_swing_96_G",
+  "sample_rate": 44100,
+  "bpm": 96,
+  "key": "G",
+  "same": {
+   "bpm_diff": 0,
+   "first_beat_ms_diff": 0,
+   "phases": true,
+   "fingerprint": true,
+   "peaks": true,
+   "tempo": true,
+   "key": true,
+   "confidence_diff": 1.4901161193847656e-7
+  },
+  "push_ms_per_min": 50.58813333333334,
+  "finish_ms_per_min": 1068.3722000000027
+ },
+ {
+  "id": "t07_drums_100",
+  "sample_rate": 44100,
+  "bpm": 100,
+  "key": "F#m",
+  "same": {
+   "bpm_diff": 0,
+   "first_beat_ms_diff": 0,
+   "phases": true,
+   "fingerprint": true,
+   "peaks": true,
+   "tempo": true,
+   "key": true,
+   "confidence_diff": 0.0000024139881134033203
+  },
+  "push_ms_per_min": 48.793333333334886,
+  "finish_ms_per_min": 1707.9023333333316
+ },
+ {
+  "id": "t08_frac_105.5_Dm",
+  "sample_rate": 44100,
+  "bpm": 105.50127410888672,
+  "key": "Dm",
+  "same": {
+   "bpm_diff": 0,
+   "first_beat_ms_diff": 0,
+   "phases": true,
+   "fingerprint": true,
+   "peaks": true,
+   "tempo": true,
+   "key": true,
+   "confidence_diff": 1.1920928955078125e-7
+  },
+  "push_ms_per_min": 49.0865333333301,
+  "finish_ms_per_min": 1665.8102000000024
+ },
+ {
+  "id": "t09_intro_120_Bb",
+  "sample_rate": 44100,
+  "bpm": 120,
+  "key": "Bb",
+  "same": {
+   "bpm_diff": 0,
+   "first_beat_ms_diff": 0,
+   "phases": true,
+   "fingerprint": true,
+   "peaks": true,
+   "tempo": true,
+   "key": true,
+   "confidence_diff": 5.960464477539062e-7
+  },
+  "push_ms_per_min": 48.4014666666626,
+  "finish_ms_per_min": 1684.9600666666618
+ },
+ {
+  "id": "t10_house_124_Am",
+  "sample_rate": 44100,
+  "bpm": 124,
+  "key": "Am",
+  "same": {
+   "bpm_diff": 0,
+   "first_beat_ms_diff": 0,
+   "phases": true,
+   "fingerprint": true,
+   "peaks": true,
+   "tempo": true,
+   "key": true,
+   "confidence_diff": 1.1920928955078125e-7
+  },
+  "push_ms_per_min": 48.280000000008535,
+  "finish_ms_per_min": 1052.1074666666682
+ },
+ {
+  "id": "t11_silence_128_C",
+  "sample_rate": 44100,
+  "bpm": 128,
+  "key": "C",
+  "same": {
+   "bpm_diff": 0,
+   "first_beat_ms_diff": 0,
+   "phases": true,
+   "fingerprint": true,
+   "peaks": true,
+   "tempo": true,
+   "key": true,
+   "confidence_diff": 2.682209014892578e-7
+  },
+  "push_ms_per_min": 48.714666666666744,
+  "finish_ms_per_min": 1054.0390666666692
+ },
+ {
+  "id": "t12_techno_132_Gm",
+  "sample_rate": 44100,
+  "bpm": 132,
+  "key": "Gm",
+  "same": {
+   "bpm_diff": 0,
+   "first_beat_ms_diff": 0,
+   "phases": true,
+   "fingerprint": true,
+   "peaks": true,
+   "tempo": true,
+   "key": true,
+   "confidence_diff": 2.980232238769531e-7
+  },
+  "push_ms_per_min": 50.17160000000149,
+  "finish_ms_per_min": 1075.3137333333336
+ },
+ {
+  "id": "t13_trance_140_F#",
+  "sample_rate": 44100,
+  "bpm": 140,
+  "key": "F#",
+  "same": {
+   "bpm_diff": 0,
+   "first_beat_ms_diff": 0,
+   "phases": true,
+   "fingerprint": true,
+   "peaks": true,
+   "tempo": true,
+   "key": true,
+   "confidence_diff": 5.960464477539063e-8
+  },
+  "push_ms_per_min": 49.41106666666261,
+  "finish_ms_per_min": 1662.3237333333334
+ },
+ {
+  "id": "t14_back_150_G#m",
+  "sample_rate": 44100,
+  "bpm": 150,
+  "key": "G#m",
+  "same": {
+   "bpm_diff": 0,
+   "first_beat_ms_diff": 0,
+   "phases": true,
+   "fingerprint": true,
+   "peaks": true,
+   "tempo": true,
+   "key": true,
+   "confidence_diff": 1.1920928955078125e-7
+  },
+  "push_ms_per_min": 49.769066666660365,
+  "finish_ms_per_min": 1047.3744666666705
+ },
+ {
+  "id": "t15_fast_165_B",
+  "sample_rate": 44100,
+  "bpm": 165,
+  "key": "B",
+  "same": {
+   "bpm_diff": 0,
+   "first_beat_ms_diff": 0,
+   "phases": true,
+   "fingerprint": true,
+   "peaks": true,
+   "tempo": true,
+   "key": true,
+   "confidence_diff": 0.000004470348358154297
+  },
+  "push_ms_per_min": 48.94540000000658,
+  "finish_ms_per_min": 1069.5804666666663
+ },
+ {
+  "id": "t16_dnb_174_Fm",
+  "sample_rate": 44100,
+  "bpm": 174,
+  "key": "Fm",
+  "same": {
+   "bpm_diff": 0,
+   "first_beat_ms_diff": 0,
+   "phases": true,
+   "fingerprint": true,
+   "peaks": true,
+   "tempo": true,
+   "key": true,
+   "confidence_diff": 1.1920928955078125e-7
+  },
+  "push_ms_per_min": 48.76333333332635,
+  "finish_ms_per_min": 1666.9606666666612
+ },
+ {
+  "id": "t17_top_175_Db",
+  "sample_rate": 44100,
+  "bpm": 174.9965057373047,
+  "key": "Db",
+  "same": {
+   "bpm_diff": 0,
+   "first_beat_ms_diff": 0,
+   "phases": true,
+   "fingerprint": true,
+   "peaks": true,
+   "tempo": true,
+   "key": true,
+   "confidence_diff": 1.7881393432617188e-7
+  },
+  "push_ms_per_min": 48.841133333335165,
+  "finish_ms_per_min": 1674.7639333333354
+ },
+ {
+  "id": "t18_brightbass_105.5_Dm",
+  "sample_rate": 44100,
+  "bpm": 105.50127410888672,
+  "key": "D",
+  "same": {
+   "bpm_diff": 0,
+   "first_beat_ms_diff": 0,
+   "phases": true,
+   "fingerprint": true,
+   "peaks": true,
+   "tempo": true,
+   "key": true,
+   "confidence_diff": 5.960464477539063e-8
+  },
+  "push_ms_per_min": 47.72900000000178,
+  "finish_ms_per_min": 1640.3856000000087
+ },
+ {
+  "id": "t19_brightbass_174_Fm",
+  "sample_rate": 44100,
+  "bpm": 174,
+  "key": "F",
+  "same": {
+   "bpm_diff": 0,
+   "first_beat_ms_diff": 0,
+   "phases": true,
+   "fingerprint": true,
+   "peaks": true,
+   "tempo": true,
+   "key": true,
+   "confidence_diff": 1.1920928955078125e-7
+  },
+  "push_ms_per_min": 48.89953333333445,
+  "finish_ms_per_min": 1674.1045333333411
+ },
+ {
+  "id": "t01_slow_55_Eb",
+  "sample_rate": 48000,
+  "bpm": 110,
+  "key": "Eb",
+  "same": {
+   "bpm_diff": 0,
+   "first_beat_ms_diff": 0,
+   "phases": true,
+   "fingerprint": true,
+   "peaks": true,
+   "tempo": true,
+   "key": true,
+   "confidence_diff": 5.960464477539062e-7
+  },
+  "push_ms_per_min": 52.70680000000478,
+  "finish_ms_per_min": 1792.3854666666787
+ },
+ {
+  "id": "t02_slow_58_F#m",
+  "sample_rate": 48000,
+  "bpm": 58,
+  "key": "F#m",
+  "same": {
+   "bpm_diff": 0,
+   "first_beat_ms_diff": 0,
+   "phases": true,
+   "fingerprint": true,
+   "peaks": true,
+   "tempo": true,
+   "key": true,
+   "confidence_diff": 1.1920928955078125e-7
+  },
+  "push_ms_per_min": 53.22933333332185,
+  "finish_ms_per_min": 1811.0105333333486
+ },
+ {
+  "id": "t03_hiphop_70_Bm",
+  "sample_rate": 48000,
+  "bpm": 140,
+  "key": "Bm",
+  "same": {
+   "bpm_diff": 0,
+   "first_beat_ms_diff": 0,
+   "phases": true,
+   "fingerprint": true,
+   "peaks": true,
+   "tempo": true,
+   "key": true,
+   "confidence_diff": 2.980232238769531e-7
+  },
+  "push_ms_per_min": 52.81073333332703,
+  "finish_ms_per_min": 1770.4409999999916
+ },
+ {
+  "id": "t04_harmony_80_E",
+  "sample_rate": 48000,
+  "bpm": 160,
+  "key": "E",
+  "same": {
+   "bpm_diff": 0,
+   "first_beat_ms_diff": 0,
+   "phases": true,
+   "fingerprint": true,
+   "peaks": true,
+   "tempo": true,
+   "key": true,
+   "confidence_diff": 0.0000010728836059570312
+  },
+  "push_ms_per_min": 52.00759999999233,
+  "finish_ms_per_min": 1120.5003333333298
+ },
+ {
+  "id": "t05_boombap_88_Cm",
+  "sample_rate": 48000,
+  "bpm": 88,
+  "key": "Cm",
+  "same": {
+   "bpm_diff": 0,
+   "first_beat_ms_diff": 0,
+   "phases": true,
+   "fingerprint": true,
+   "peaks": true,
+   "tempo": true,
+   "key": true,
+   "confidence_diff": 8.940696716308594e-8
+  },
+  "push_ms_per_min": 53.14093333333343,
+  "finish_ms_per_min": 1765.2923333333456
+ },
+ {
+  "id": "t06_swing_96_G",
+  "sample_rate": 48000,
+  "bpm": 96,
+  "key": "G",
+  "same": {
+   "bpm_diff": 0,
+   "first_beat_ms_diff": 0,
+   "phases": true,
+   "fingerprint": true,
+   "peaks": true,
+   "tempo": true,
+   "key": true,
+   "confidence_diff": 1.1920928955078125e-7
+  },
+  "push_ms_per_min": 52.901266666672505,
+  "finish_ms_per_min": 1774.183999999989
+ },
+ {
+  "id": "t07_drums_100",
+  "sample_rate": 48000,
+  "bpm": 100,
+  "key": "G#m",
+  "same": {
+   "bpm_diff": 0,
+   "first_beat_ms_diff": 0,
+   "phases": true,
+   "fingerprint": true,
+   "peaks": true,
+   "tempo": true,
+   "key": true,
+   "confidence_diff": 0.000005841255187988281
+  },
+  "push_ms_per_min": 52.62266666667225,
+  "finish_ms_per_min": 1816.3840000000007
+ },
+ {
+  "id": "t08_frac_105.5_Dm",
+  "sample_rate": 48000,
+  "bpm": 70.32674407958984,
+  "key": "Dm",
+  "same": {
+   "bpm_diff": 0,
+   "first_beat_ms_diff": 0,
+   "phases": true,
+   "fingerprint": true,
+   "peaks": true,
+   "tempo": true,
+   "key": true,
+   "confidence_diff": 1.1920928955078125e-7
+  },
+  "push_ms_per_min": 53.018933333320696,
+  "finish_ms_per_min": 1802.5868666666793
+ },
+ {
+  "id": "t09_intro_120_Bb",
+  "sample_rate": 48000,
+  "bpm": 120,
+  "key": "Bb",
+  "same": {
+   "bpm_diff": 0,
+   "first_beat_ms_diff": 0,
+   "phases": true,
+   "fingerprint": true,
+   "peaks": true,
+   "tempo": true,
+   "key": true,
+   "confidence_diff": 1.4901161193847656e-7
+  },
+  "push_ms_per_min": 55.26386666666561,
+  "finish_ms_per_min": 1789.0839333333424
+ },
+ {
+  "id": "t10_house_124_Am",
+  "sample_rate": 48000,
+  "bpm": 124,
+  "key": "Am",
+  "same": {
+   "bpm_diff": 0,
+   "first_beat_ms_diff": 0,
+   "phases": true,
+   "fingerprint": true,
+   "peaks": true,
+   "tempo": true,
+   "key": true,
+   "confidence_diff": 2.2351741790771484e-7
+  },
+  "push_ms_per_min": 52.7801333333288,
+  "finish_ms_per_min": 1129.608599999997
+ },
+ {
+  "id": "t11_silence_128_C",
+  "sample_rate": 48000,
+  "bpm": 128,
+  "key": "C",
+  "same": {
+   "bpm_diff": 0,
+   "first_beat_ms_diff": 0,
+   "phases": true,
+   "fingerprint": true,
+   "peaks": true,
+   "tempo": true,
+   "key": true,
+   "confidence_diff": 8.940696716308594e-8
+  },
+  "push_ms_per_min": 52.73653333333399,
+  "finish_ms_per_min": 1121.2529333333175
+ },
+ {
+  "id": "t12_techno_132_Gm",
+  "sample_rate": 48000,
+  "bpm": 132,
+  "key": "Gm",
+  "same": {
+   "bpm_diff": 0,
+   "first_beat_ms_diff": 0.000003725290298461914,
+   "phases": true,
+   "fingerprint": true,
+   "peaks": true,
+   "tempo": false,
+   "key": true,
+   "confidence_diff": 1.1920928955078125e-7
+  },
+  "push_ms_per_min": 53.64666666666744,
+  "finish_ms_per_min": 1144.4333333333295
+ },
+ {
+  "id": "t13_trance_140_F#",
+  "sample_rate": 48000,
+  "bpm": 140,
+  "key": "F#",
+  "same": {
+   "bpm_diff": 0,
+   "first_beat_ms_diff": 0,
+   "phases": true,
+   "fingerprint": true,
+   "peaks": true,
+   "tempo": true,
+   "key": true,
+   "confidence_diff": 5.960464477539063e-8
+  },
+  "push_ms_per_min": 53.102733333323464,
+  "finish_ms_per_min": 1754.706733333335
+ },
+ {
+  "id": "t14_back_150_G#m",
+  "sample_rate": 48000,
+  "bpm": 150,
+  "key": "G#m",
+  "same": {
+   "bpm_diff": 0,
+   "first_beat_ms_diff": 0,
+   "phases": true,
+   "fingerprint": true,
+   "peaks": true,
+   "tempo": true,
+   "key": true,
+   "confidence_diff": 0
+  },
+  "push_ms_per_min": 52.966200000004996,
+  "finish_ms_per_min": 1124.6206000000045
+ },
+ {
+  "id": "t15_fast_165_B",
+  "sample_rate": 48000,
+  "bpm": 165,
+  "key": "B",
+  "same": {
+   "bpm_diff": 0,
+   "first_beat_ms_diff": 0,
+   "phases": true,
+   "fingerprint": true,
+   "peaks": true,
+   "tempo": true,
+   "key": true,
+   "confidence_diff": 2.086162567138672e-7
+  },
+  "push_ms_per_min": 52.481799999989256,
+  "finish_ms_per_min": 1133.2184666666628
+ },
+ {
+  "id": "t16_dnb_174_Fm",
+  "sample_rate": 48000,
+  "bpm": 174,
+  "key": "Fm",
+  "same": {
+   "bpm_diff": 0,
+   "first_beat_ms_diff": 0,
+   "phases": true,
+   "fingerprint": true,
+   "peaks": true,
+   "tempo": true,
+   "key": true,
+   "confidence_diff": 1.1920928955078125e-7
+  },
+  "push_ms_per_min": 52.794333333324175,
+  "finish_ms_per_min": 1790.6918000000103
+ },
+ {
+  "id": "t17_top_175_Db",
+  "sample_rate": 48000,
+  "bpm": 174.99874877929688,
+  "key": "Db",
+  "same": {
+   "bpm_diff": 0,
+   "first_beat_ms_diff": 0,
+   "phases": true,
+   "fingerprint": true,
+   "peaks": true,
+   "tempo": true,
+   "key": true,
+   "confidence_diff": 5.960464477539063e-8
+  },
+  "push_ms_per_min": 54.504466666665394,
+  "finish_ms_per_min": 1794.2251333333359
+ },
+ {
+  "id": "t18_brightbass_105.5_Dm",
+  "sample_rate": 48000,
+  "bpm": 72.52674865722656,
+  "key": "Dm",
+  "same": {
+   "bpm_diff": 0,
+   "first_beat_ms_diff": 0,
+   "phases": true,
+   "fingerprint": true,
+   "peaks": true,
+   "tempo": true,
+   "key": true,
+   "confidence_diff": 8.940696716308594e-8
+  },
+  "push_ms_per_min": 52.85119999999491,
+  "finish_ms_per_min": 1781.2811333333375
+ },
+ {
+  "id": "t19_brightbass_174_Fm",
+  "sample_rate": 48000,
+  "bpm": 174,
+  "key": "Fm",
+  "same": {
+   "bpm_diff": 0,
+   "first_beat_ms_diff": 0,
+   "phases": true,
+   "fingerprint": true,
+   "peaks": true,
+   "tempo": true,
+   "key": true,
+   "confidence_diff": 5.960464477539063e-8
+  },
+  "push_ms_per_min": 54.44060000001142,
+  "finish_ms_per_min": 1815.374533333311
+ }
+]

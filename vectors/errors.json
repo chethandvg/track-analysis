@@ -1,0 +1,39 @@
+{
+ "schema": "golden-vectors@1",
+ "description": "Invalid input is rejected by every binding.",
+ "tolerance": {
+  "rel": 0.0,
+  "abs": 0.0
+ },
+ "cases": [
+  {"claim": "analysis:INPUT-VALIDATION", "fn": "mono_mix", "args": [[0.732183, -0.82051, 0.304443, 0.812435, 0.919076, 0.522367, 0.866674, -0.900472, 0.809197, -0.203496, -0.581576, -0.3888, 0.555125, -0.439622, -0.074239, 0.306347, 0.989151, -0.818161, -0.892552], 2], "error": true, "note": "not a whole number of frames"},
+  {"claim": "analysis:INPUT-VALIDATION", "fn": "mono_mix", "args": [[0.732183, -0.82051, 0.304443, 0.812435, 0.919076, 0.522367, 0.866674, -0.900472, 0.809197, -0.203496, -0.581576, -0.3888, 0.555125, -0.439622, -0.074239, 0.306347, 0.989151, -0.818161, -0.892552, 0.280669], 0], "error": true, "note": "no channels"},
+  {"claim": "analysis:INPUT-VALIDATION", "fn": "mono_mix", "args": [[0.732183, -0.82051, 0.304443, 0.812435, 0.919076, 0.522367, 0.866674, -0.900472, 0.809197, -0.203496, -0.581576, -0.3888, 0.555125, -0.439622, -0.074239, 0.306347, 0.989151, -0.818161, -0.892552, 0.280669], 33], "error": true, "note": "more than 32 channels"},
+  {"claim": "analysis:INPUT-VALIDATION", "fn": "band_peaks", "args": [[0.732183, -0.82051, 0.304443, 0.812435, 0.919076, 0.522367, 0.866674, -0.900472, 0.809197, -0.203496, -0.581576, -0.3888, 0.555125, -0.439622, -0.074239, 0.306347, 0.989151, -0.818161, -0.892552, 0.280669], 2, 4000, 100.0], "error": true, "note": "sample rate below 8 kHz"},
+  {"claim": "analysis:INPUT-VALIDATION", "fn": "band_peaks", "args": [[0.732183, -0.82051, 0.304443, 0.812435, 0.919076, 0.522367, 0.866674, -0.900472, 0.809197, -0.203496, -0.581576, -0.3888, 0.555125, -0.439622, -0.074239, 0.306347, 0.989151, -0.818161, -0.892552, 0.280669], 2, 8000, 0.0], "error": true, "note": "no points"},
+  {"claim": "analysis:INPUT-VALIDATION", "fn": "band_peaks", "args": [[0.732183, -0.82051, 0.304443, 0.812435, 0.919076, 0.522367, 0.866674, -0.900472, 0.809197, -0.203496, -0.581576, -0.3888, 0.555125, -0.439622, -0.074239, 0.306347, 0.989151, -0.818161, -0.892552, 0.280669], 2, 8000, 8001.0], "error": true, "note": "more points than samples a second"},
+  {"claim": "analysis:INPUT-VALIDATION", "fn": "band_peaks", "args": [[0.732183, -0.82051, 0.304443, 0.812435, 0.919076, 0.522367, 0.866674, -0.900472, 0.809197, -0.203496, -0.581576, -0.3888, 0.555125, -0.439622, -0.074239, 0.306347, 0.989151, -0.818161, -0.892552, 0.280669], 2.5, 8000, 100.0], "error": true, "note": "channels not whole"},
+  {"claim": "analysis:INPUT-VALIDATION", "fn": "fingerprint", "args": [[0.732183, -0.82051, 0.304443, 0.812435, 0.919076, 0.522367, 0.866674, -0.900472, 0.809197, -0.203496, -0.581576, -0.3888, 0.555125, -0.439622, -0.074239, 0.306347, 0.989151, -0.818161, -0.892552, 0.280669], 3, 44100], "error": true, "note": "not a whole number of frames"},
+  {"claim": "analysis:INPUT-VALIDATION", "fn": "fingerprint", "args": [[0.732183, -0.82051, 0.304443, 0.812435, 0.919076, 0.522367, 0.866674, -0.900472, 0.809197, -0.203496, -0.581576, -0.3888, 0.555125, -0.439622, -0.074239, 0.306347, 0.989151, -0.818161, -0.892552, 0.280669], 2, 7999], "error": true, "note": "sample rate below 8 kHz"},
+  {"claim": "analysis:INPUT-VALIDATION", "fn": "tempo_alternatives", "args": [0.0], "error": true, "note": "no tempo"},
+  {"claim": "analysis:INPUT-VALIDATION", "fn": "tempo_alternatives", "args": [-5.0], "error": true, "note": "negative tempo"},
+  {"claim": "analysis:INPUT-VALIDATION", "fn": "grid_new", "args": [0.0, 0.0, 0], "error": true, "note": "tempo 0"},
+  {"claim": "analysis:INPUT-VALIDATION", "fn": "grid_new", "args": [0.0, 1000.5, 0], "error": true, "note": "above MAX_GRID_BPM"},
+  {"claim": "analysis:INPUT-VALIDATION", "fn": "grid_new", "args": [2000000000.0, 120.0, 0], "error": true, "note": "beat beyond MAX_SECONDS"},
+  {"claim": "analysis:INPUT-VALIDATION", "fn": "grid_new", "args": [0.0, 120.0, 0.5], "error": true, "note": "bar beat not whole"},
+  {"claim": "analysis:INPUT-VALIDATION", "fn": "grid_shift", "args": [0.0, 120.0, 0, 1500000000.0], "error": true, "note": "shift beyond MAX_SECONDS"},
+  {"claim": "analysis:INPUT-VALIDATION", "fn": "grid_scale", "args": [0.0, 120.0, 0, 0, 1], "error": true, "note": "num 0"},
+  {"claim": "analysis:INPUT-VALIDATION", "fn": "grid_scale", "args": [0.0, 120.0, 0, 1, 0], "error": true, "note": "den 0"},
+  {"claim": "analysis:INPUT-VALIDATION", "fn": "grid_scale", "args": [0.0, 600.0, 0, 2, 1], "error": true, "note": "double of 600 bpm is above MAX_GRID_BPM"},
+  {"claim": "analysis:INPUT-VALIDATION", "fn": "grid_scale", "args": [0.0, 120.0, 0, -1, 2], "error": true, "note": "negative num"},
+  {"claim": "analysis:INPUT-VALIDATION", "fn": "grid_scale", "args": [0.0, 120.0, 0, 3, 2, 0.5], "error": true, "note": "beat not whole"},
+  {"claim": "analysis:INPUT-VALIDATION", "fn": "grid_scale", "args": [0.0, 120.0, 0, 1, 2, 3000000000], "error": true, "note": "through a beat beyond MAX_SECONDS"},
+  {"claim": "analysis:INPUT-VALIDATION", "fn": "grid_bar_start_at", "args": [0.0, 120.0, 0, 3000000000.0], "error": true, "note": "time beyond MAX_SECONDS"},
+  {"claim": "analysis:INPUT-VALIDATION", "fn": "grid_from_taps", "args": [[1.0]], "error": true, "note": "one tap"},
+  {"claim": "analysis:INPUT-VALIDATION", "fn": "grid_from_taps", "args": [[1.0, 1.0]], "error": true, "note": "taps not rising"},
+  {"claim": "analysis:INPUT-VALIDATION", "fn": "grid_from_taps", "args": [[2.0, 1.0, 3.0]], "error": true, "note": "taps not rising"},
+  {"claim": "analysis:INPUT-VALIDATION", "fn": "key_name", "args": [12, false], "error": true, "note": "tonic above 11"},
+  {"claim": "analysis:INPUT-VALIDATION", "fn": "key_name", "args": [-1, true], "error": true, "note": "negative tonic"},
+  {"claim": "analysis:INPUT-VALIDATION", "fn": "key_name", "args": [2.5, true], "error": true, "note": "tonic not whole"}
+ ]
+}

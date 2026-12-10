@@ -1,0 +1,26 @@
+[build-system]
+requires = ["maturin>=1.16,<2"]
+build-backend = "maturin"
+
+[project]
+name = "track-analysis"
+version = "0.1.0"
+description = "Track analysis for a DJ app: waveform peaks per band, tempo with its corrections, beat grid, key and a fingerprint, measured against tracks with known answers."
+readme = "README.md"
+license = "Apache-2.0"
+authors = [{ name = "Chethan Dandebala Venkatarama" }]
+requires-python = ">=3.10"
+dependencies = ["numpy>=1.22"]
+keywords = ["dj", "audio", "tempo", "beat-tracking", "music-analysis", "lean4", "webassembly"]
+classifiers = [
+  "Programming Language :: Rust",
+  "Programming Language :: Python :: 3",
+  "Topic :: Scientific/Engineering :: Mathematics",
+]
+
+[project.urls]
+Homepage = "https://chethandvg.github.io/frequencies-of-life/repos/track-analysis/"
+Repository = "https://github.com/chethandvg/track-analysis"
+
+[tool.maturin]
+module-name = "track_analysis"

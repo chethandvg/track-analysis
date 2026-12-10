@@ -1,0 +1,5480 @@
+[
+  {
+    "id": "t01_slow_55_Eb",
+    "sample_rate": 44100,
+    "true_bpm": 55.0,
+    "bpm": 110.0,
+    "tempo": {
+      "err_bpm": 55.0,
+      "class": "double"
+    },
+    "fix": {
+      "bpm": 55.0,
+      "num": 1,
+      "den": 2,
+      "phase": 0,
+      "grid": {
+        "first_beat": 0.25897958874702454,
+        "bpm": 55.0,
+        "bar_beat": 0
+      }
+    },
+    "no_move_ms": 8.979588747024536,
+    "grid": {
+      "first_ms": 8.979588747024536,
+      "first_index": 0,
+      "median_ms": 8.979588747024536,
+      "max_abs_ms": 8.979588747024536,
+      "f_measure": 1.0,
+      "n_est": 83
+    },
+    "first_beat_ok": true,
+    "bars_ok": true,
+    "true_key": "Eb",
+    "key": "Eb",
+    "key_confidence": 0.7782289981842041,
+    "relation": "exact",
+    "fingerprint": "1b455c0ddd30cb76",
+    "points": 9000,
+    "phase_sim": [],
+    "push_ms_per_min": 33.13433333333334,
+    "finish_ms_per_min": 682.9928666666666,
+    "analysis": {
+      "fingerprint": "1b455c0ddd30cb76",
+      "sample_rate": 44100,
+      "channels": 1,
+      "frames": 3969000,
+      "duration_s": 90.0,
+      "peaks": {
+        "sample_rate": 44100,
+        "hop": 441,
+        "points_per_second": 100.0,
+        "values": []
+      },
+      "tempo": {
+        "bpm": 110.0,
+        "confidence": 0.10906978696584702,
+        "grid": {
+          "first_beat": 0.25897958874702454,
+          "bpm": 110.0,
+          "bar_beat": 0
+        },
+        "alternatives": [
+          {
+            "bpm": 55.0,
+            "num": 1,
+            "den": 2,
+            "phase": 0,
+            "grid": {
+              "first_beat": 0.25897958874702454,
+              "bpm": 55.0,
+              "bar_beat": 0
+            }
+          },
+          {
+            "bpm": 220.0,
+            "num": 2,
+            "den": 1,
+            "phase": 0,
+            "grid": {
+              "first_beat": 0.25897958874702454,
+              "bpm": 220.0,
+              "bar_beat": 0
+            }
+          },
+          {
+            "bpm": 73.33333333333333,
+            "num": 2,
+            "den": 3,
+            "phase": 2,
+            "grid": {
+              "first_beat": 0.5317068614742971,
+              "bpm": 73.33333333333333,
+              "bar_beat": 1
+            }
+          },
+          {
+            "bpm": 165.0,
+            "num": 3,
+            "den": 2,
+            "phase": 0,
+            "grid": {
+              "first_beat": 0.25897958874702454,
+              "bpm": 165.0,
+              "bar_beat": 0
+            }
+          },
+          {
+            "bpm": 82.5,
+            "num": 3,
+            "den": 4,
+            "phase": 0,
+            "grid": {
+              "first_beat": 0.25897958874702454,
+              "bpm": 82.5,
+              "bar_beat": 0
+            }
+          },
+          {
+            "bpm": 146.66666666666666,
+            "num": 4,
+            "den": 3,
+            "phase": 2,
+            "grid": {
+              "first_beat": 0.12261595238338807,
+              "bpm": 146.66666666666666,
+              "bar_beat": 3
+            }
+          }
+        ]
+      },
+      "key": {
+        "tonic": 3,
+        "minor": false,
+        "name": "Eb",
+        "confidence": 0.7782289981842041,
+        "clarity": 0.6709153652191162
+      }
+    }
+  },
+  {
+    "id": "t02_slow_58_F#m",
+    "sample_rate": 44100,
+    "true_bpm": 58.0,
+    "bpm": 58.0,
+    "tempo": {
+      "err_bpm": 0.0,
+      "class": "ok"
+    },
+    "fix": null,
+    "no_move_ms": null,
+    "grid": {
+      "first_ms": 14.70615863800051,
+      "first_index": 0,
+      "median_ms": 14.706158637999067,
+      "max_abs_ms": 14.706158638006173,
+      "f_measure": 1.0,
+      "n_est": 87
+    },
+    "first_beat_ok": true,
+    "bars_ok": true,
+    "true_key": "F#m",
+    "key": "F#m",
+    "key_confidence": 0.7470133900642395,
+    "relation": "exact",
+    "fingerprint": "15f288f9718a23d7",
+    "points": 9000,
+    "phase_sim": [
+      {
+        "num": 1,
+        "den": 2,
+        "right": 2,
+        "cases": 2
+      },
+      {
+        "num": 2,
+        "den": 3,
+        "right": 6,
+        "cases": 6
+      },
+      {
+        "num": 3,
+        "den": 2,
+        "right": 6,
+        "cases": 6
+      },
+      {
+        "num": 3,
+        "den": 4,
+        "right": 12,
+        "cases": 12
+      },
+      {
+        "num": 4,
+        "den": 3,
+        "right": 12,
+        "cases": 12
+      }
+    ],
+    "push_ms_per_min": 33.45373333333333,
+    "finish_ms_per_min": 679.2327333333333,
+    "analysis": {
+      "fingerprint": "15f288f9718a23d7",
+      "sample_rate": 44100,
+      "channels": 1,
+      "frames": 3969000,
+      "duration_s": 90.0,
+      "peaks": {
+        "sample_rate": 44100,
+        "hop": 441,
+        "points_per_second": 100.0,
+        "values": []
+      },
+      "tempo": {
+        "bpm": 58.0,
+        "confidence": 0.4995024800300598,
+        "grid": {
+          "first_beat": 0.6147061586380005,
+          "bpm": 58.0,
+          "bar_beat": 0
+        },
+        "alternatives": [
+          {
+            "bpm": 116.0,
+            "num": 2,
+            "den": 1,
+            "phase": 0,
+            "grid": {
+              "first_beat": 0.09746477932765563,
+              "bpm": 116.0,
+              "bar_beat": 1
+            }
+          },
+          {
+            "bpm": 87.0,
+            "num": 3,
+            "den": 2,
+            "phase": 1,
+            "grid": {
+              "first_beat": 0.2698785724311039,
+              "bpm": 87.0,
+              "bar_beat": 2
+            }
+          },
+          {
+            "bpm": 43.5,
+            "num": 3,
+            "den": 4,
+            "phase": 3,
+            "grid": {
+              "first_beat": 0.9595337448448973,
+              "bpm": 43.5,
+              "bar_beat": 2
+            }
+          },
+          {
+            "bpm": 77.33333333333333,
+            "num": 4,
+            "den": 3,
+            "phase": 0,
+            "grid": {
+              "first_beat": 0.6147061586380005,
+              "bpm": 77.33333333333333,
+              "bar_beat": 0
+            }
+          }
+        ]
+      },
+      "key": {
+        "tonic": 6,
+        "minor": true,
+        "name": "F#m",
+        "confidence": 0.7470133900642395,
+        "clarity": 0.6287302374839783
+      }
+    }
+  },
+  {
+    "id": "t03_hiphop_70_Bm",
+    "sample_rate": 44100,
+    "true_bpm": 70.0,
+    "bpm": 140.0,
+    "tempo": {
+      "err_bpm": 70.0,
+      "class": "double"
+    },
+    "fix": {
+      "bpm": 70.0,
+      "num": 1,
+      "den": 2,
+      "phase": 0,
+      "grid": {
+        "first_beat": 0.10525945574045181,
+        "bpm": 70.0,
+        "bar_beat": 0
+      }
+    },
+    "no_move_ms": 5.259455740457497,
+    "grid": {
+      "first_ms": 5.259455740451807,
+      "first_index": 0,
+      "median_ms": 5.259455740450392,
+      "max_abs_ms": 5.259455740457497,
+      "f_measure": 1.0,
+      "n_est": 105
+    },
+    "first_beat_ok": true,
+    "bars_ok": true,
+    "true_key": "Bm",
+    "key": "Bm",
+    "key_confidence": 0.7719960808753967,
+    "relation": "exact",
+    "fingerprint": "872fb4d280115d69",
+    "points": 9000,
+    "phase_sim": [],
+    "push_ms_per_min": 33.16753333333333,
+    "finish_ms_per_min": 695.4267333333333,
+    "analysis": {
+      "fingerprint": "872fb4d280115d69",
+      "sample_rate": 44100,
+      "channels": 1,
+      "frames": 3969000,
+      "duration_s": 90.0,
+      "peaks": {
+        "sample_rate": 44100,
+        "hop": 441,
+        "points_per_second": 100.0,
+        "values": []
+      },
+      "tempo": {
+        "bpm": 140.0,
+        "confidence": 0.5599658489227295,
+        "grid": {
+          "first_beat": 0.10525945574045181,
+          "bpm": 140.0,
+          "bar_beat": 0
+        },
+        "alternatives": [
+          {
+            "bpm": 70.0,
+            "num": 1,
+            "den": 2,
+            "phase": 0,
+            "grid": {
+              "first_beat": 0.10525945574045181,
+              "bpm": 70.0,
+              "bar_beat": 0
+            }
+          },
+          {
+            "bpm": 93.33333333333333,
+            "num": 2,
+            "den": 3,
+            "phase": 0,
+            "grid": {
+              "first_beat": 0.10525945574045181,
+              "bpm": 93.33333333333333,
+              "bar_beat": 0
+            }
+          },
+          {
+            "bpm": 210.0,
+            "num": 3,
+            "den": 2,
+            "phase": 0,
+            "grid": {
+              "first_beat": 0.10525945574045181,
+              "bpm": 210.0,
+              "bar_beat": 0
+            }
+          },
+          {
+            "bpm": 105.0,
+            "num": 3,
+            "den": 4,
+            "phase": 2,
+            "grid": {
+              "first_beat": 0.3909737414547375,
+              "bpm": 105.0,
+              "bar_beat": 1
+            }
+          },
+          {
+            "bpm": 186.66666666666666,
+            "num": 4,
+            "den": 3,
+            "phase": 1,
+            "grid": {
+              "first_beat": 0.21240231288330896,
+              "bpm": 186.66666666666666,
+              "bar_beat": 1
+            }
+          }
+        ]
+      },
+      "key": {
+        "tonic": 11,
+        "minor": true,
+        "name": "Bm",
+        "confidence": 0.7719960808753967,
+        "clarity": 0.6546780467033386
+      }
+    }
+  },
+  {
+    "id": "t04_harmony_80_E",
+    "sample_rate": 44100,
+    "true_bpm": 80.0,
+    "bpm": 160.0,
+    "tempo": {
+      "err_bpm": 80.0,
+      "class": "double"
+    },
+    "fix": {
+      "bpm": 80.0,
+      "num": 1,
+      "den": 2,
+      "phase": 0,
+      "grid": {
+        "first_beat": 0.5013990998268127,
+        "bpm": 80.0,
+        "bar_beat": 0
+      }
+    },
+    "no_move_ms": 1.3990998268127441,
+    "grid": {
+      "first_ms": 1.3990998268127441,
+      "first_index": 0,
+      "median_ms": 1.3990998268127441,
+      "max_abs_ms": 1.3990998268127441,
+      "f_measure": 1.0,
+      "n_est": 120
+    },
+    "first_beat_ok": true,
+    "bars_ok": true,
+    "true_key": "E",
+    "key": "E",
+    "key_confidence": 0.7786387801170349,
+    "relation": "exact",
+    "fingerprint": "c411dadafbeef31c",
+    "points": 9000,
+    "phase_sim": [],
+    "push_ms_per_min": 33.861866666666664,
+    "finish_ms_per_min": 684.8184,
+    "analysis": {
+      "fingerprint": "c411dadafbeef31c",
+      "sample_rate": 44100,
+      "channels": 1,
+      "frames": 3969000,
+      "duration_s": 90.0,
+      "peaks": {
+        "sample_rate": 44100,
+        "hop": 441,
+        "points_per_second": 100.0,
+        "values": []
+      },
+      "tempo": {
+        "bpm": 160.0,
+        "confidence": 0.0949719175696373,
+        "grid": {
+          "first_beat": 0.12639909982681274,
+          "bpm": 160.0,
+          "bar_beat": 1
+        },
+        "alternatives": [
+          {
+            "bpm": 80.0,
+            "num": 1,
+            "den": 2,
+            "phase": 0,
+            "grid": {
+              "first_beat": 0.5013990998268127,
+              "bpm": 80.0,
+              "bar_beat": 0
+            }
+          },
+          {
+            "bpm": 106.66666666666667,
+            "num": 2,
+            "den": 3,
+            "phase": 1,
+            "grid": {
+              "first_beat": 0.31389909982681274,
+              "bpm": 106.66666666666667,
+              "bar_beat": 1
+            }
+          },
+          {
+            "bpm": 240.0,
+            "num": 3,
+            "den": 2,
+            "phase": 0,
+            "grid": {
+              "first_beat": 0.0013990998268127441,
+              "bpm": 240.0,
+              "bar_beat": 2
+            }
+          },
+          {
+            "bpm": 120.0,
+            "num": 3,
+            "den": 4,
+            "phase": 0,
+            "grid": {
+              "first_beat": 0.0013990998268127441,
+              "bpm": 120.0,
+              "bar_beat": 1
+            }
+          },
+          {
+            "bpm": 213.33333333333334,
+            "num": 4,
+            "den": 3,
+            "phase": 2,
+            "grid": {
+              "first_beat": 0.12639909982681274,
+              "bpm": 213.33333333333334,
+              "bar_beat": 0
+            }
+          }
+        ]
+      },
+      "key": {
+        "tonic": 4,
+        "minor": false,
+        "name": "E",
+        "confidence": 0.7786387801170349,
+        "clarity": 0.6305780410766602
+      }
+    }
+  },
+  {
+    "id": "t05_boombap_88_Cm",
+    "sample_rate": 44100,
+    "true_bpm": 88.0,
+    "bpm": 88.0,
+    "tempo": {
+      "err_bpm": 0.0,
+      "class": "ok"
+    },
+    "fix": null,
+    "no_move_ms": null,
+    "grid": {
+      "first_ms": 0.07935762405397728,
+      "first_index": 0,
+      "median_ms": 0.07935762405253399,
+      "max_abs_ms": 0.07935762405963942,
+      "f_measure": 1.0,
+      "n_est": 132
+    },
+    "first_beat_ok": true,
+    "bars_ok": true,
+    "true_key": "Cm",
+    "key": "Cm",
+    "key_confidence": 0.7641522288322449,
+    "relation": "exact",
+    "fingerprint": "828adf9e2a6526e5",
+    "points": 9000,
+    "phase_sim": [
+      {
+        "num": 1,
+        "den": 2,
+        "right": 2,
+        "cases": 2
+      },
+      {
+        "num": 2,
+        "den": 3,
+        "right": 6,
+        "cases": 6
+      },
+      {
+        "num": 3,
+        "den": 2,
+        "right": 6,
+        "cases": 6
+      },
+      {
+        "num": 3,
+        "den": 4,
+        "right": 12,
+        "cases": 12
+      },
+      {
+        "num": 4,
+        "den": 3,
+        "right": 12,
+        "cases": 12
+      }
+    ],
+    "push_ms_per_min": 33.132266666666666,
+    "finish_ms_per_min": 681.1373333333333,
+    "analysis": {
+      "fingerprint": "828adf9e2a6526e5",
+      "sample_rate": 44100,
+      "channels": 1,
+      "frames": 3969000,
+      "duration_s": 90.0,
+      "peaks": {
+        "sample_rate": 44100,
+        "hop": 441,
+        "points_per_second": 100.0,
+        "values": []
+      },
+      "tempo": {
+        "bpm": 88.0,
+        "confidence": 0.23199066519737244,
+        "grid": {
+          "first_beat": 0.35007935762405396,
+          "bpm": 88.0,
+          "bar_beat": 0
+        },
+        "alternatives": [
+          {
+            "bpm": 44.0,
+            "num": 1,
+            "den": 2,
+            "phase": 1,
+            "grid": {
+              "first_beat": 1.0318975394422356,
+              "bpm": 44.0,
+              "bar_beat": 0
+            }
+          },
+          {
+            "bpm": 176.0,
+            "num": 2,
+            "den": 1,
+            "phase": 0,
+            "grid": {
+              "first_beat": 0.009170266714963071,
+              "bpm": 176.0,
+              "bar_beat": 1
+            }
+          },
+          {
+            "bpm": 58.666666666666664,
+            "num": 2,
+            "den": 3,
+            "phase": 0,
+            "grid": {
+              "first_beat": 0.35007935762405396,
+              "bpm": 58.666666666666664,
+              "bar_beat": 0
+            }
+          },
+          {
+            "bpm": 132.0,
+            "num": 3,
+            "den": 2,
+            "phase": 1,
+            "grid": {
+              "first_beat": 0.12280663035132655,
+              "bpm": 132.0,
+              "bar_beat": 2
+            }
+          },
+          {
+            "bpm": 66.0,
+            "num": 3,
+            "den": 4,
+            "phase": 3,
+            "grid": {
+              "first_beat": 0.5773520848967812,
+              "bpm": 66.0,
+              "bar_beat": 2
+            }
+          },
+          {
+            "bpm": 117.33333333333333,
+            "num": 4,
+            "den": 3,
+            "phase": 0,
+            "grid": {
+              "first_beat": 0.35007935762405396,
+              "bpm": 117.33333333333333,
+              "bar_beat": 0
+            }
+          }
+        ]
+      },
+      "key": {
+        "tonic": 0,
+        "minor": true,
+        "name": "Cm",
+        "confidence": 0.7641522288322449,
+        "clarity": 0.6527533531188965
+      }
+    }
+  },
+  {
+    "id": "t06_swing_96_G",
+    "sample_rate": 44100,
+    "true_bpm": 96.0,
+    "bpm": 96.0,
+    "tempo": {
+      "err_bpm": 0.0,
+      "class": "ok"
+    },
+    "fix": null,
+    "no_move_ms": null,
+    "grid": {
+      "first_ms": 1.8594009876251039,
+      "first_index": 0,
+      "median_ms": 1.8594009876267137,
+      "max_abs_ms": 1.8594009876267137,
+      "f_measure": 1.0,
+      "n_est": 144
+    },
+    "first_beat_ok": true,
+    "bars_ok": true,
+    "true_key": "G",
+    "key": "G",
+    "key_confidence": 0.7893970012664795,
+    "relation": "exact",
+    "fingerprint": "239c591df1ec5e6d",
+    "points": 9000,
+    "phase_sim": [
+      {
+        "num": 1,
+        "den": 2,
+        "right": 2,
+        "cases": 2
+      },
+      {
+        "num": 2,
+        "den": 3,
+        "right": 6,
+        "cases": 6
+      },
+      {
+        "num": 3,
+        "den": 2,
+        "right": 6,
+        "cases": 6
+      },
+      {
+        "num": 3,
+        "den": 4,
+        "right": 12,
+        "cases": 12
+      },
+      {
+        "num": 4,
+        "den": 3,
+        "right": 12,
+        "cases": 12
+      }
+    ],
+    "push_ms_per_min": 32.895266666666664,
+    "finish_ms_per_min": 401.75379999999996,
+    "analysis": {
+      "fingerprint": "239c591df1ec5e6d",
+      "sample_rate": 44100,
+      "channels": 1,
+      "frames": 3969000,
+      "duration_s": 90.0,
+      "peaks": {
+        "sample_rate": 44100,
+        "hop": 441,
+        "points_per_second": 100.0,
+        "values": []
+      },
+      "tempo": {
+        "bpm": 96.0,
+        "confidence": 0.3893071115016937,
+        "grid": {
+          "first_beat": 0.3348594009876251,
+          "bpm": 96.0,
+          "bar_beat": 0
+        },
+        "alternatives": [
+          {
+            "bpm": 48.0,
+            "num": 1,
+            "den": 2,
+            "phase": 0,
+            "grid": {
+              "first_beat": 0.3348594009876251,
+              "bpm": 48.0,
+              "bar_beat": 0
+            }
+          },
+          {
+            "bpm": 192.0,
+            "num": 2,
+            "den": 1,
+            "phase": 0,
+            "grid": {
+              "first_beat": 0.022359400987625122,
+              "bpm": 192.0,
+              "bar_beat": 1
+            }
+          },
+          {
+            "bpm": 64.0,
+            "num": 2,
+            "den": 3,
+            "phase": 0,
+            "grid": {
+              "first_beat": 0.3348594009876251,
+              "bpm": 64.0,
+              "bar_beat": 0
+            }
+          },
+          {
+            "bpm": 144.0,
+            "num": 3,
+            "den": 2,
+            "phase": 0,
+            "grid": {
+              "first_beat": 0.3348594009876251,
+              "bpm": 144.0,
+              "bar_beat": 0
+            }
+          },
+          {
+            "bpm": 72.0,
+            "num": 3,
+            "den": 4,
+            "phase": 0,
+            "grid": {
+              "first_beat": 0.3348594009876251,
+              "bpm": 72.0,
+              "bar_beat": 0
+            }
+          },
+          {
+            "bpm": 128.0,
+            "num": 4,
+            "den": 3,
+            "phase": 0,
+            "grid": {
+              "first_beat": 0.3348594009876251,
+              "bpm": 128.0,
+              "bar_beat": 0
+            }
+          }
+        ]
+      },
+      "key": {
+        "tonic": 7,
+        "minor": false,
+        "name": "G",
+        "confidence": 0.7893970012664795,
+        "clarity": 0.6422412991523743
+      }
+    }
+  },
+  {
+    "id": "t07_drums_100",
+    "sample_rate": 44100,
+    "true_bpm": 100.0,
+    "bpm": 100.0,
+    "tempo": {
+      "err_bpm": 0.0,
+      "class": "ok"
+    },
+    "fix": null,
+    "no_move_ms": null,
+    "grid": {
+      "first_ms": 1.0926336050033625,
+      "first_index": 0,
+      "median_ms": 1.092633605004778,
+      "max_abs_ms": 1.092633605004778,
+      "f_measure": 1.0,
+      "n_est": 150
+    },
+    "first_beat_ok": true,
+    "bars_ok": true,
+    "true_key": null,
+    "key": "F#m",
+    "key_confidence": 0.08537685871124268,
+    "relation": null,
+    "fingerprint": "010f2647267035d8",
+    "points": 9000,
+    "phase_sim": [
+      {
+        "num": 1,
+        "den": 2,
+        "right": 2,
+        "cases": 2
+      },
+      {
+        "num": 2,
+        "den": 3,
+        "right": 6,
+        "cases": 6
+      },
+      {
+        "num": 3,
+        "den": 2,
+        "right": 6,
+        "cases": 6
+      },
+      {
+        "num": 3,
+        "den": 4,
+        "right": 12,
+        "cases": 12
+      },
+      {
+        "num": 4,
+        "den": 3,
+        "right": 12,
+        "cases": 12
+      }
+    ],
+    "push_ms_per_min": 36.070933333333336,
+    "finish_ms_per_min": 673.8312666666667,
+    "analysis": {
+      "fingerprint": "010f2647267035d8",
+      "sample_rate": 44100,
+      "channels": 1,
+      "frames": 3969000,
+      "duration_s": 90.0,
+      "peaks": {
+        "sample_rate": 44100,
+        "hop": 441,
+        "points_per_second": 100.0,
+        "values": []
+      },
+      "tempo": {
+        "bpm": 100.0,
+        "confidence": 0.6645868420600891,
+        "grid": {
+          "first_beat": 0.15109263360500336,
+          "bpm": 100.0,
+          "bar_beat": 0
+        },
+        "alternatives": [
+          {
+            "bpm": 50.0,
+            "num": 1,
+            "den": 2,
+            "phase": 1,
+            "grid": {
+              "first_beat": 0.7510926336050033,
+              "bpm": 50.0,
+              "bar_beat": 0
+            }
+          },
+          {
+            "bpm": 200.0,
+            "num": 2,
+            "den": 1,
+            "phase": 0,
+            "grid": {
+              "first_beat": 0.15109263360500336,
+              "bpm": 200.0,
+              "bar_beat": 0
+            }
+          },
+          {
+            "bpm": 66.66666666666667,
+            "num": 2,
+            "den": 3,
+            "phase": 1,
+            "grid": {
+              "first_beat": 0.7510926336050033,
+              "bpm": 66.66666666666667,
+              "bar_beat": 0
+            }
+          },
+          {
+            "bpm": 150.0,
+            "num": 3,
+            "den": 2,
+            "phase": 1,
+            "grid": {
+              "first_beat": 0.3510926336050033,
+              "bpm": 150.0,
+              "bar_beat": 1
+            }
+          },
+          {
+            "bpm": 75.0,
+            "num": 3,
+            "den": 4,
+            "phase": 1,
+            "grid": {
+              "first_beat": 0.7510926336050033,
+              "bpm": 75.0,
+              "bar_beat": 0
+            }
+          },
+          {
+            "bpm": 133.33333333333334,
+            "num": 4,
+            "den": 3,
+            "phase": 1,
+            "grid": {
+              "first_beat": 0.3010926336050034,
+              "bpm": 133.33333333333334,
+              "bar_beat": 1
+            }
+          }
+        ]
+      },
+      "key": {
+        "tonic": 6,
+        "minor": true,
+        "name": "F#m",
+        "confidence": 0.08537685871124268,
+        "clarity": 0.4392137825489044
+      }
+    }
+  },
+  {
+    "id": "t08_frac_105.5_Dm",
+    "sample_rate": 44100,
+    "true_bpm": 105.5,
+    "bpm": 105.50127410888672,
+    "tempo": {
+      "err_bpm": 0.00127410888671875,
+      "class": "ok"
+    },
+    "fix": null,
+    "no_move_ms": null,
+    "grid": {
+      "first_ms": -0.26075363159178133,
+      "first_index": 0,
+      "median_ms": -0.7999131638065649,
+      "max_abs_ms": 1.339072696026733,
+      "f_measure": 1.0,
+      "n_est": 158
+    },
+    "first_beat_ok": true,
+    "bars_ok": true,
+    "true_key": "Dm",
+    "key": "Dm",
+    "key_confidence": 0.7258903384208679,
+    "relation": "exact",
+    "fingerprint": "55336f455a3e57d5",
+    "points": 9000,
+    "phase_sim": [
+      {
+        "num": 1,
+        "den": 2,
+        "right": 2,
+        "cases": 2
+      },
+      {
+        "num": 2,
+        "den": 3,
+        "right": 6,
+        "cases": 6
+      },
+      {
+        "num": 3,
+        "den": 2,
+        "right": 6,
+        "cases": 6
+      },
+      {
+        "num": 3,
+        "den": 4,
+        "right": 12,
+        "cases": 12
+      },
+      {
+        "num": 4,
+        "den": 3,
+        "right": 12,
+        "cases": 12
+      }
+    ],
+    "push_ms_per_min": 33.001466666666666,
+    "finish_ms_per_min": 693.0625333333334,
+    "analysis": {
+      "fingerprint": "55336f455a3e57d5",
+      "sample_rate": 44100,
+      "channels": 1,
+      "frames": 3969000,
+      "duration_s": 90.0,
+      "peaks": {
+        "sample_rate": 44100,
+        "hop": 441,
+        "points_per_second": 100.0,
+        "values": []
+      },
+      "tempo": {
+        "bpm": 105.50127410888672,
+        "confidence": 0.11989644169807434,
+        "grid": {
+          "first_beat": 0.4197392463684082,
+          "bpm": 105.50127410888672,
+          "bar_beat": 0
+        },
+        "alternatives": [
+          {
+            "bpm": 52.75063705444336,
+            "num": 1,
+            "den": 2,
+            "phase": 1,
+            "grid": {
+              "first_beat": 0.9884527572410319,
+              "bpm": 52.75063705444336,
+              "bar_beat": 0
+            }
+          },
+          {
+            "bpm": 211.00254821777344,
+            "num": 2,
+            "den": 1,
+            "phase": 0,
+            "grid": {
+              "first_beat": 0.13538249093209637,
+              "bpm": 211.00254821777344,
+              "bar_beat": 1
+            }
+          },
+          {
+            "bpm": 70.33418273925781,
+            "num": 2,
+            "den": 3,
+            "phase": 0,
+            "grid": {
+              "first_beat": 0.4197392463684082,
+              "bpm": 70.33418273925781,
+              "bar_beat": 0
+            }
+          },
+          {
+            "bpm": 158.25191116333008,
+            "num": 3,
+            "den": 2,
+            "phase": 1,
+            "grid": {
+              "first_beat": 0.23016807607753365,
+              "bpm": 158.25191116333008,
+              "bar_beat": 2
+            }
+          },
+          {
+            "bpm": 79.12595558166504,
+            "num": 3,
+            "den": 4,
+            "phase": 1,
+            "grid": {
+              "first_beat": 0.23016807607753365,
+              "bpm": 79.12595558166504,
+              "bar_beat": 1
+            }
+          },
+          {
+            "bpm": 140.66836547851562,
+            "num": 4,
+            "den": 3,
+            "phase": 0,
+            "grid": {
+              "first_beat": 0.4197392463684082,
+              "bpm": 140.66836547851562,
+              "bar_beat": 0
+            }
+          }
+        ]
+      },
+      "key": {
+        "tonic": 2,
+        "minor": true,
+        "name": "Dm",
+        "confidence": 0.7258903384208679,
+        "clarity": 0.6364839673042297
+      }
+    }
+  },
+  {
+    "id": "t09_intro_120_Bb",
+    "sample_rate": 44100,
+    "true_bpm": 120.0,
+    "bpm": 120.0,
+    "tempo": {
+      "err_bpm": 0.0,
+      "class": "ok"
+    },
+    "fix": null,
+    "no_move_ms": null,
+    "grid": {
+      "first_ms": 8.61971378326415,
+      "first_index": 0,
+      "median_ms": 8.619713783261318,
+      "max_abs_ms": 8.61971378326487,
+      "f_measure": 1.0,
+      "n_est": 180
+    },
+    "first_beat_ok": true,
+    "bars_ok": false,
+    "true_key": "Bb",
+    "key": "Bb",
+    "key_confidence": 0.7669257521629333,
+    "relation": "exact",
+    "fingerprint": "b87c93aeabd3c450",
+    "points": 9000,
+    "phase_sim": [
+      {
+        "num": 1,
+        "den": 2,
+        "right": 2,
+        "cases": 2
+      },
+      {
+        "num": 2,
+        "den": 3,
+        "right": 6,
+        "cases": 6
+      },
+      {
+        "num": 3,
+        "den": 2,
+        "right": 6,
+        "cases": 6
+      },
+      {
+        "num": 3,
+        "den": 4,
+        "right": 12,
+        "cases": 12
+      },
+      {
+        "num": 4,
+        "den": 3,
+        "right": 12,
+        "cases": 12
+      }
+    ],
+    "push_ms_per_min": 33.16513333333334,
+    "finish_ms_per_min": 666.1092,
+    "analysis": {
+      "fingerprint": "b87c93aeabd3c450",
+      "sample_rate": 44100,
+      "channels": 1,
+      "frames": 3969000,
+      "duration_s": 90.0,
+      "peaks": {
+        "sample_rate": 44100,
+        "hop": 441,
+        "points_per_second": 100.0,
+        "values": []
+      },
+      "tempo": {
+        "bpm": 120.0,
+        "confidence": 0.13135863840579987,
+        "grid": {
+          "first_beat": 0.20861971378326416,
+          "bpm": 120.0,
+          "bar_beat": 1
+        },
+        "alternatives": [
+          {
+            "bpm": 60.0,
+            "num": 1,
+            "den": 2,
+            "phase": 0,
+            "grid": {
+              "first_beat": 0.7086197137832642,
+              "bpm": 60.0,
+              "bar_beat": 0
+            }
+          },
+          {
+            "bpm": 240.0,
+            "num": 2,
+            "den": 1,
+            "phase": 0,
+            "grid": {
+              "first_beat": 0.20861971378326416,
+              "bpm": 240.0,
+              "bar_beat": 2
+            }
+          },
+          {
+            "bpm": 80.0,
+            "num": 2,
+            "den": 3,
+            "phase": 1,
+            "grid": {
+              "first_beat": 0.45861971378326416,
+              "bpm": 80.0,
+              "bar_beat": 1
+            }
+          },
+          {
+            "bpm": 180.0,
+            "num": 3,
+            "den": 2,
+            "phase": 0,
+            "grid": {
+              "first_beat": 0.04195304711659753,
+              "bpm": 180.0,
+              "bar_beat": 2
+            }
+          },
+          {
+            "bpm": 90.0,
+            "num": 3,
+            "den": 4,
+            "phase": 0,
+            "grid": {
+              "first_beat": 0.04195304711659753,
+              "bpm": 90.0,
+              "bar_beat": 1
+            }
+          },
+          {
+            "bpm": 160.0,
+            "num": 4,
+            "den": 3,
+            "phase": 1,
+            "grid": {
+              "first_beat": 0.08361971378326416,
+              "bpm": 160.0,
+              "bar_beat": 3
+            }
+          }
+        ]
+      },
+      "key": {
+        "tonic": 10,
+        "minor": false,
+        "name": "Bb",
+        "confidence": 0.7669257521629333,
+        "clarity": 0.6484162211418152
+      }
+    }
+  },
+  {
+    "id": "t10_house_124_Am",
+    "sample_rate": 44100,
+    "true_bpm": 124.0,
+    "bpm": 124.0,
+    "tempo": {
+      "err_bpm": 0.0,
+      "class": "ok"
+    },
+    "fix": null,
+    "no_move_ms": null,
+    "grid": {
+      "first_ms": 0.8645403385162398,
+      "first_index": 0,
+      "median_ms": 0.8645403385161288,
+      "max_abs_ms": 0.8645403385187933,
+      "f_measure": 1.0,
+      "n_est": 186
+    },
+    "first_beat_ok": true,
+    "bars_ok": true,
+    "true_key": "Am",
+    "key": "Am",
+    "key_confidence": 0.7395992279052734,
+    "relation": "exact",
+    "fingerprint": "c7deb0edef150d43",
+    "points": 9000,
+    "phase_sim": [
+      {
+        "num": 1,
+        "den": 2,
+        "right": 2,
+        "cases": 2
+      },
+      {
+        "num": 2,
+        "den": 3,
+        "right": 6,
+        "cases": 6
+      },
+      {
+        "num": 3,
+        "den": 2,
+        "right": 6,
+        "cases": 6
+      },
+      {
+        "num": 3,
+        "den": 4,
+        "right": 12,
+        "cases": 12
+      },
+      {
+        "num": 4,
+        "den": 3,
+        "right": 12,
+        "cases": 12
+      }
+    ],
+    "push_ms_per_min": 32.6192,
+    "finish_ms_per_min": 388.9365333333333,
+    "analysis": {
+      "fingerprint": "c7deb0edef150d43",
+      "sample_rate": 44100,
+      "channels": 1,
+      "frames": 3969000,
+      "duration_s": 90.0,
+      "peaks": {
+        "sample_rate": 44100,
+        "hop": 441,
+        "points_per_second": 100.0,
+        "values": []
+      },
+      "tempo": {
+        "bpm": 124.0,
+        "confidence": 0.16036421060562134,
+        "grid": {
+          "first_beat": 0.37086454033851624,
+          "bpm": 124.0,
+          "bar_beat": 0
+        },
+        "alternatives": [
+          {
+            "bpm": 62.0,
+            "num": 1,
+            "den": 2,
+            "phase": 1,
+            "grid": {
+              "first_beat": 0.8547355080804517,
+              "bpm": 62.0,
+              "bar_beat": 0
+            }
+          },
+          {
+            "bpm": 82.66666666666667,
+            "num": 2,
+            "den": 3,
+            "phase": 0,
+            "grid": {
+              "first_beat": 0.37086454033851624,
+              "bpm": 82.66666666666667,
+              "bar_beat": 0
+            }
+          },
+          {
+            "bpm": 186.0,
+            "num": 3,
+            "den": 2,
+            "phase": 1,
+            "grid": {
+              "first_beat": 0.2095742177578711,
+              "bpm": 186.0,
+              "bar_beat": 2
+            }
+          },
+          {
+            "bpm": 93.0,
+            "num": 3,
+            "den": 4,
+            "phase": 1,
+            "grid": {
+              "first_beat": 0.2095742177578711,
+              "bpm": 93.0,
+              "bar_beat": 1
+            }
+          },
+          {
+            "bpm": 165.33333333333334,
+            "num": 4,
+            "den": 3,
+            "phase": 2,
+            "grid": {
+              "first_beat": 0.24989679840303247,
+              "bpm": 165.33333333333334,
+              "bar_beat": 3
+            }
+          }
+        ]
+      },
+      "key": {
+        "tonic": 9,
+        "minor": true,
+        "name": "Am",
+        "confidence": 0.7395992279052734,
+        "clarity": 0.6415237784385681
+      }
+    }
+  },
+  {
+    "id": "t11_silence_128_C",
+    "sample_rate": 44100,
+    "true_bpm": 128.0,
+    "bpm": 128.0,
+    "tempo": {
+      "err_bpm": 0.0,
+      "class": "ok"
+    },
+    "fix": null,
+    "no_move_ms": null,
+    "grid": {
+      "first_ms": -1.5623893737792827,
+      "first_index": 0,
+      "median_ms": -1.562389373781059,
+      "max_abs_ms": 1.562389373781059,
+      "f_measure": 1.0,
+      "n_est": 190
+    },
+    "first_beat_ok": true,
+    "bars_ok": true,
+    "true_key": "C",
+    "key": "C",
+    "key_confidence": 0.7923200726509094,
+    "relation": "exact",
+    "fingerprint": "187839ba2240f02f",
+    "points": 9000,
+    "phase_sim": [
+      {
+        "num": 1,
+        "den": 2,
+        "right": 2,
+        "cases": 2
+      },
+      {
+        "num": 2,
+        "den": 3,
+        "right": 6,
+        "cases": 6
+      },
+      {
+        "num": 3,
+        "den": 2,
+        "right": 6,
+        "cases": 6
+      },
+      {
+        "num": 3,
+        "den": 4,
+        "right": 12,
+        "cases": 12
+      },
+      {
+        "num": 4,
+        "den": 3,
+        "right": 12,
+        "cases": 12
+      }
+    ],
+    "push_ms_per_min": 33.8234,
+    "finish_ms_per_min": 384.94126666666665,
+    "analysis": {
+      "fingerprint": "187839ba2240f02f",
+      "sample_rate": 44100,
+      "channels": 1,
+      "frames": 3969000,
+      "duration_s": 90.0,
+      "peaks": {
+        "sample_rate": 44100,
+        "hop": 441,
+        "points_per_second": 100.0,
+        "values": []
+      },
+      "tempo": {
+        "bpm": 128.0,
+        "confidence": 0.2012818604707718,
+        "grid": {
+          "first_beat": 0.2949376106262207,
+          "bpm": 128.0,
+          "bar_beat": 2
+        },
+        "alternatives": [
+          {
+            "bpm": 64.0,
+            "num": 1,
+            "den": 2,
+            "phase": 1,
+            "grid": {
+              "first_beat": 0.7636876106262207,
+              "bpm": 64.0,
+              "bar_beat": 1
+            }
+          },
+          {
+            "bpm": 85.33333333333333,
+            "num": 2,
+            "den": 3,
+            "phase": 0,
+            "grid": {
+              "first_beat": 0.5293126106262207,
+              "bpm": 85.33333333333333,
+              "bar_beat": 1
+            }
+          },
+          {
+            "bpm": 192.0,
+            "num": 3,
+            "den": 2,
+            "phase": 1,
+            "grid": {
+              "first_beat": 0.1386876106262207,
+              "bpm": 192.0,
+              "bar_beat": 1
+            }
+          },
+          {
+            "bpm": 96.0,
+            "num": 3,
+            "den": 4,
+            "phase": 3,
+            "grid": {
+              "first_beat": 0.1386876106262207,
+              "bpm": 96.0,
+              "bar_beat": 0
+            }
+          },
+          {
+            "bpm": 170.66666666666666,
+            "num": 4,
+            "den": 3,
+            "phase": 0,
+            "grid": {
+              "first_beat": 0.1777501106262207,
+              "bpm": 170.66666666666666,
+              "bar_beat": 3
+            }
+          }
+        ]
+      },
+      "key": {
+        "tonic": 0,
+        "minor": false,
+        "name": "C",
+        "confidence": 0.7923200726509094,
+        "clarity": 0.6241171360015869
+      }
+    }
+  },
+  {
+    "id": "t12_techno_132_Gm",
+    "sample_rate": 44100,
+    "true_bpm": 132.0,
+    "bpm": 132.0,
+    "tempo": {
+      "err_bpm": 0.0,
+      "class": "ok"
+    },
+    "fix": null,
+    "no_move_ms": null,
+    "grid": {
+      "first_ms": 0.956401973962781,
+      "first_index": 0,
+      "median_ms": 0.956401973965626,
+      "max_abs_ms": 0.956401973965626,
+      "f_measure": 1.0,
+      "n_est": 198
+    },
+    "first_beat_ok": true,
+    "bars_ok": true,
+    "true_key": "Gm",
+    "key": "Gm",
+    "key_confidence": 0.7224427461624146,
+    "relation": "exact",
+    "fingerprint": "9a9d35e73ff07409",
+    "points": 9000,
+    "phase_sim": [
+      {
+        "num": 1,
+        "den": 2,
+        "right": 2,
+        "cases": 2
+      },
+      {
+        "num": 2,
+        "den": 3,
+        "right": 6,
+        "cases": 6
+      },
+      {
+        "num": 3,
+        "den": 2,
+        "right": 6,
+        "cases": 6
+      },
+      {
+        "num": 3,
+        "den": 4,
+        "right": 12,
+        "cases": 12
+      },
+      {
+        "num": 4,
+        "den": 3,
+        "right": 12,
+        "cases": 12
+      }
+    ],
+    "push_ms_per_min": 33.69613333333333,
+    "finish_ms_per_min": 406.97846666666663,
+    "analysis": {
+      "fingerprint": "9a9d35e73ff07409",
+      "sample_rate": 44100,
+      "channels": 1,
+      "frames": 3969000,
+      "duration_s": 90.0,
+      "peaks": {
+        "sample_rate": 44100,
+        "hop": 441,
+        "points_per_second": 100.0,
+        "values": []
+      },
+      "tempo": {
+        "bpm": 132.0,
+        "confidence": 0.26258882880210876,
+        "grid": {
+          "first_beat": 0.050956401973962784,
+          "bpm": 132.0,
+          "bar_beat": 0
+        },
+        "alternatives": [
+          {
+            "bpm": 66.0,
+            "num": 1,
+            "den": 2,
+            "phase": 1,
+            "grid": {
+              "first_beat": 0.5055018565194174,
+              "bpm": 66.0,
+              "bar_beat": 0
+            }
+          },
+          {
+            "bpm": 88.0,
+            "num": 2,
+            "den": 3,
+            "phase": 0,
+            "grid": {
+              "first_beat": 0.050956401973962784,
+              "bpm": 88.0,
+              "bar_beat": 0
+            }
+          },
+          {
+            "bpm": 198.0,
+            "num": 3,
+            "den": 2,
+            "phase": 1,
+            "grid": {
+              "first_beat": 0.20247155348911433,
+              "bpm": 198.0,
+              "bar_beat": 1
+            }
+          },
+          {
+            "bpm": 99.0,
+            "num": 3,
+            "den": 4,
+            "phase": 3,
+            "grid": {
+              "first_beat": 0.20247155348911416,
+              "bpm": 99.0,
+              "bar_beat": 2
+            }
+          },
+          {
+            "bpm": 176.0,
+            "num": 4,
+            "den": 3,
+            "phase": 0,
+            "grid": {
+              "first_beat": 0.050956401973962784,
+              "bpm": 176.0,
+              "bar_beat": 0
+            }
+          }
+        ]
+      },
+      "key": {
+        "tonic": 7,
+        "minor": true,
+        "name": "Gm",
+        "confidence": 0.7224427461624146,
+        "clarity": 0.6317675709724426
+      }
+    }
+  },
+  {
+    "id": "t13_trance_140_F#",
+    "sample_rate": 44100,
+    "true_bpm": 140.0,
+    "bpm": 140.0,
+    "tempo": {
+      "err_bpm": 0.0,
+      "class": "ok"
+    },
+    "fix": null,
+    "no_move_ms": null,
+    "grid": {
+      "first_ms": -1.8513023853302113,
+      "first_index": 0,
+      "median_ms": -1.8513023853330424,
+      "max_abs_ms": 1.8513023853330424,
+      "f_measure": 1.0,
+      "n_est": 210
+    },
+    "first_beat_ok": true,
+    "bars_ok": true,
+    "true_key": "F#",
+    "key": "F#",
+    "key_confidence": 0.7932218909263611,
+    "relation": "exact",
+    "fingerprint": "69779184b262f166",
+    "points": 9000,
+    "phase_sim": [
+      {
+        "num": 1,
+        "den": 2,
+        "right": 2,
+        "cases": 2
+      },
+      {
+        "num": 2,
+        "den": 3,
+        "right": 6,
+        "cases": 6
+      },
+      {
+        "num": 3,
+        "den": 2,
+        "right": 6,
+        "cases": 6
+      },
+      {
+        "num": 3,
+        "den": 4,
+        "right": 12,
+        "cases": 12
+      },
+      {
+        "num": 4,
+        "den": 3,
+        "right": 12,
+        "cases": 12
+      }
+    ],
+    "push_ms_per_min": 32.864533333333334,
+    "finish_ms_per_min": 698.6526666666667,
+    "analysis": {
+      "fingerprint": "69779184b262f166",
+      "sample_rate": 44100,
+      "channels": 1,
+      "frames": 3969000,
+      "duration_s": 90.0,
+      "peaks": {
+        "sample_rate": 44100,
+        "hop": 441,
+        "points_per_second": 100.0,
+        "values": []
+      },
+      "tempo": {
+        "bpm": 140.0,
+        "confidence": 0.670680820941925,
+        "grid": {
+          "first_beat": 0.1981486976146698,
+          "bpm": 140.0,
+          "bar_beat": 0
+        },
+        "alternatives": [
+          {
+            "bpm": 70.0,
+            "num": 1,
+            "den": 2,
+            "phase": 1,
+            "grid": {
+              "first_beat": 0.6267201261860984,
+              "bpm": 70.0,
+              "bar_beat": 0
+            }
+          },
+          {
+            "bpm": 93.33333333333333,
+            "num": 2,
+            "den": 3,
+            "phase": 0,
+            "grid": {
+              "first_beat": 0.1981486976146698,
+              "bpm": 93.33333333333333,
+              "bar_beat": 0
+            }
+          },
+          {
+            "bpm": 210.0,
+            "num": 3,
+            "den": 2,
+            "phase": 1,
+            "grid": {
+              "first_beat": 0.055291554757527006,
+              "bpm": 210.0,
+              "bar_beat": 2
+            }
+          },
+          {
+            "bpm": 105.0,
+            "num": 3,
+            "den": 4,
+            "phase": 3,
+            "grid": {
+              "first_beat": 0.3410058404718126,
+              "bpm": 105.0,
+              "bar_beat": 2
+            }
+          },
+          {
+            "bpm": 186.66666666666666,
+            "num": 4,
+            "den": 3,
+            "phase": 0,
+            "grid": {
+              "first_beat": 0.1981486976146698,
+              "bpm": 186.66666666666666,
+              "bar_beat": 0
+            }
+          }
+        ]
+      },
+      "key": {
+        "tonic": 6,
+        "minor": false,
+        "name": "F#",
+        "confidence": 0.7932218909263611,
+        "clarity": 0.648358941078186
+      }
+    }
+  },
+  {
+    "id": "t14_back_150_G#m",
+    "sample_rate": 44100,
+    "true_bpm": 150.0,
+    "bpm": 150.0,
+    "tempo": {
+      "err_bpm": 0.0,
+      "class": "ok"
+    },
+    "fix": null,
+    "no_move_ms": null,
+    "grid": {
+      "first_ms": 0.4194796085357777,
+      "first_index": 0,
+      "median_ms": 0.4194796085386088,
+      "max_abs_ms": 0.4194796085386088,
+      "f_measure": 1.0,
+      "n_est": 225
+    },
+    "first_beat_ok": true,
+    "bars_ok": true,
+    "true_key": "G#m",
+    "key": "G#m",
+    "key_confidence": 0.7633265852928162,
+    "relation": "exact",
+    "fingerprint": "1d4ab178280951ea",
+    "points": 9000,
+    "phase_sim": [
+      {
+        "num": 1,
+        "den": 2,
+        "right": 2,
+        "cases": 2
+      },
+      {
+        "num": 2,
+        "den": 3,
+        "right": 6,
+        "cases": 6
+      },
+      {
+        "num": 3,
+        "den": 2,
+        "right": 6,
+        "cases": 6
+      },
+      {
+        "num": 3,
+        "den": 4,
+        "right": 12,
+        "cases": 12
+      },
+      {
+        "num": 4,
+        "den": 3,
+        "right": 12,
+        "cases": 12
+      }
+    ],
+    "push_ms_per_min": 32.867866666666664,
+    "finish_ms_per_min": 393.8095333333333,
+    "analysis": {
+      "fingerprint": "1d4ab178280951ea",
+      "sample_rate": 44100,
+      "channels": 1,
+      "frames": 3969000,
+      "duration_s": 90.0,
+      "peaks": {
+        "sample_rate": 44100,
+        "hop": 441,
+        "points_per_second": 100.0,
+        "values": []
+      },
+      "tempo": {
+        "bpm": 150.0,
+        "confidence": 0.19673168659210205,
+        "grid": {
+          "first_beat": 0.30041947960853577,
+          "bpm": 150.0,
+          "bar_beat": 0
+        },
+        "alternatives": [
+          {
+            "bpm": 75.0,
+            "num": 1,
+            "den": 2,
+            "phase": 0,
+            "grid": {
+              "first_beat": 0.30041947960853577,
+              "bpm": 75.0,
+              "bar_beat": 0
+            }
+          },
+          {
+            "bpm": 100.0,
+            "num": 2,
+            "den": 3,
+            "phase": 2,
+            "grid": {
+              "first_beat": 0.5004194796085358,
+              "bpm": 100.0,
+              "bar_beat": 1
+            }
+          },
+          {
+            "bpm": 225.0,
+            "num": 3,
+            "den": 2,
+            "phase": 1,
+            "grid": {
+              "first_beat": 0.16708614627520246,
+              "bpm": 225.0,
+              "bar_beat": 2
+            }
+          },
+          {
+            "bpm": 112.5,
+            "num": 3,
+            "den": 4,
+            "phase": 3,
+            "grid": {
+              "first_beat": 0.4337528129418693,
+              "bpm": 112.5,
+              "bar_beat": 2
+            }
+          },
+          {
+            "bpm": 200.0,
+            "num": 4,
+            "den": 3,
+            "phase": 2,
+            "grid": {
+              "first_beat": 0.2004194796085359,
+              "bpm": 200.0,
+              "bar_beat": 3
+            }
+          }
+        ]
+      },
+      "key": {
+        "tonic": 8,
+        "minor": true,
+        "name": "G#m",
+        "confidence": 0.7633265852928162,
+        "clarity": 0.6581146717071533
+      }
+    }
+  },
+  {
+    "id": "t15_fast_165_B",
+    "sample_rate": 44100,
+    "true_bpm": 165.0,
+    "bpm": 165.0,
+    "tempo": {
+      "err_bpm": 0.0,
+      "class": "ok"
+    },
+    "fix": null,
+    "no_move_ms": null,
+    "grid": {
+      "first_ms": 1.1821597814559992,
+      "first_index": 0,
+      "median_ms": 1.1821597814574147,
+      "max_abs_ms": 1.1821597814574147,
+      "f_measure": 1.0,
+      "n_est": 248
+    },
+    "first_beat_ok": true,
+    "bars_ok": true,
+    "true_key": "B",
+    "key": "B",
+    "key_confidence": 0.792324423789978,
+    "relation": "exact",
+    "fingerprint": "971e6bc81a1c8432",
+    "points": 9000,
+    "phase_sim": [
+      {
+        "num": 1,
+        "den": 2,
+        "right": 2,
+        "cases": 2
+      },
+      {
+        "num": 2,
+        "den": 3,
+        "right": 6,
+        "cases": 6
+      },
+      {
+        "num": 3,
+        "den": 2,
+        "right": 6,
+        "cases": 6
+      },
+      {
+        "num": 3,
+        "den": 4,
+        "right": 12,
+        "cases": 12
+      },
+      {
+        "num": 4,
+        "den": 3,
+        "right": 12,
+        "cases": 12
+      }
+    ],
+    "push_ms_per_min": 32.796866666666666,
+    "finish_ms_per_min": 407.9213333333334,
+    "analysis": {
+      "fingerprint": "971e6bc81a1c8432",
+      "sample_rate": 44100,
+      "channels": 1,
+      "frames": 3969000,
+      "duration_s": 90.0,
+      "peaks": {
+        "sample_rate": 44100,
+        "hop": 441,
+        "points_per_second": 100.0,
+        "values": []
+      },
+      "tempo": {
+        "bpm": 165.0,
+        "confidence": 0.16297969222068787,
+        "grid": {
+          "first_beat": 0.151182159781456,
+          "bpm": 165.0,
+          "bar_beat": 0
+        },
+        "alternatives": [
+          {
+            "bpm": 82.5,
+            "num": 1,
+            "den": 2,
+            "phase": 1,
+            "grid": {
+              "first_beat": 0.5148185234178196,
+              "bpm": 82.5,
+              "bar_beat": 0
+            }
+          },
+          {
+            "bpm": 110.0,
+            "num": 2,
+            "den": 3,
+            "phase": 0,
+            "grid": {
+              "first_beat": 0.151182159781456,
+              "bpm": 110.0,
+              "bar_beat": 0
+            }
+          },
+          {
+            "bpm": 123.75,
+            "num": 3,
+            "den": 4,
+            "phase": 3,
+            "grid": {
+              "first_beat": 0.2723942809935771,
+              "bpm": 123.75,
+              "bar_beat": 2
+            }
+          },
+          {
+            "bpm": 220.0,
+            "num": 4,
+            "den": 3,
+            "phase": 1,
+            "grid": {
+              "first_beat": 0.24209125069054693,
+              "bpm": 220.0,
+              "bar_beat": 1
+            }
+          }
+        ]
+      },
+      "key": {
+        "tonic": 11,
+        "minor": false,
+        "name": "B",
+        "confidence": 0.792324423789978,
+        "clarity": 0.6357231140136719
+      }
+    }
+  },
+  {
+    "id": "t16_dnb_174_Fm",
+    "sample_rate": 44100,
+    "true_bpm": 174.0,
+    "bpm": 174.0,
+    "tempo": {
+      "err_bpm": 0.0,
+      "class": "ok"
+    },
+    "fix": null,
+    "no_move_ms": null,
+    "grid": {
+      "first_ms": -0.5600917339324968,
+      "first_index": 0,
+      "median_ms": -0.5600917339307898,
+      "max_abs_ms": 0.5600917339325662,
+      "f_measure": 1.0,
+      "n_est": 261
+    },
+    "first_beat_ok": true,
+    "bars_ok": true,
+    "true_key": "Fm",
+    "key": "Fm",
+    "key_confidence": 0.6757599115371704,
+    "relation": "exact",
+    "fingerprint": "a6a82cb2900466e6",
+    "points": 9000,
+    "phase_sim": [
+      {
+        "num": 1,
+        "den": 2,
+        "right": 2,
+        "cases": 2
+      },
+      {
+        "num": 2,
+        "den": 3,
+        "right": 6,
+        "cases": 6
+      },
+      {
+        "num": 3,
+        "den": 2,
+        "right": 6,
+        "cases": 6
+      },
+      {
+        "num": 3,
+        "den": 4,
+        "right": 12,
+        "cases": 12
+      },
+      {
+        "num": 4,
+        "den": 3,
+        "right": 12,
+        "cases": 12
+      }
+    ],
+    "push_ms_per_min": 33.5994,
+    "finish_ms_per_min": 691.0228666666667,
+    "analysis": {
+      "fingerprint": "a6a82cb2900466e6",
+      "sample_rate": 44100,
+      "channels": 1,
+      "frames": 3969000,
+      "duration_s": 90.0,
+      "peaks": {
+        "sample_rate": 44100,
+        "hop": 441,
+        "points_per_second": 100.0,
+        "values": []
+      },
+      "tempo": {
+        "bpm": 174.0,
+        "confidence": 0.6800047159194946,
+        "grid": {
+          "first_beat": 0.0794399082660675,
+          "bpm": 174.0,
+          "bar_beat": 0
+        },
+        "alternatives": [
+          {
+            "bpm": 87.0,
+            "num": 1,
+            "den": 2,
+            "phase": 1,
+            "grid": {
+              "first_beat": 0.4242674944729641,
+              "bpm": 87.0,
+              "bar_beat": 0
+            }
+          },
+          {
+            "bpm": 116.0,
+            "num": 2,
+            "den": 3,
+            "phase": 0,
+            "grid": {
+              "first_beat": 0.0794399082660675,
+              "bpm": 116.0,
+              "bar_beat": 0
+            }
+          },
+          {
+            "bpm": 130.5,
+            "num": 3,
+            "den": 4,
+            "phase": 3,
+            "grid": {
+              "first_beat": 0.19438243700169977,
+              "bpm": 130.5,
+              "bar_beat": 2
+            }
+          },
+          {
+            "bpm": 232.0,
+            "num": 4,
+            "den": 3,
+            "phase": 0,
+            "grid": {
+              "first_beat": 0.0794399082660675,
+              "bpm": 232.0,
+              "bar_beat": 0
+            }
+          }
+        ]
+      },
+      "key": {
+        "tonic": 5,
+        "minor": true,
+        "name": "Fm",
+        "confidence": 0.6757599115371704,
+        "clarity": 0.6083021759986877
+      }
+    }
+  },
+  {
+    "id": "t17_top_175_Db",
+    "sample_rate": 44100,
+    "true_bpm": 175.0,
+    "bpm": 174.9965057373047,
+    "tempo": {
+      "err_bpm": -0.0034942626953125,
+      "class": "ok"
+    },
+    "fix": null,
+    "no_move_ms": null,
+    "grid": {
+      "first_ms": 6.058102846145608,
+      "first_index": 0,
+      "median_ms": 6.951510951282103,
+      "max_abs_ms": 7.844919056410049,
+      "f_measure": 1.0,
+      "n_est": 262
+    },
+    "first_beat_ok": true,
+    "bars_ok": true,
+    "true_key": "Db",
+    "key": "Db",
+    "key_confidence": 0.7362005114555359,
+    "relation": "exact",
+    "fingerprint": "c411af3fefa18c79",
+    "points": 9000,
+    "phase_sim": [
+      {
+        "num": 1,
+        "den": 2,
+        "right": 2,
+        "cases": 2
+      },
+      {
+        "num": 2,
+        "den": 3,
+        "right": 6,
+        "cases": 6
+      },
+      {
+        "num": 3,
+        "den": 2,
+        "right": 6,
+        "cases": 6
+      },
+      {
+        "num": 3,
+        "den": 4,
+        "right": 12,
+        "cases": 12
+      },
+      {
+        "num": 4,
+        "den": 3,
+        "right": 12,
+        "cases": 12
+      }
+    ],
+    "push_ms_per_min": 32.9556,
+    "finish_ms_per_min": 678.4352666666667,
+    "analysis": {
+      "fingerprint": "c411af3fefa18c79",
+      "sample_rate": 44100,
+      "channels": 1,
+      "frames": 3969000,
+      "duration_s": 90.0,
+      "peaks": {
+        "sample_rate": 44100,
+        "hop": 441,
+        "points_per_second": 100.0,
+        "values": []
+      },
+      "tempo": {
+        "bpm": 174.9965057373047,
+        "confidence": 0.7141197919845581,
+        "grid": {
+          "first_beat": 0.06319411394988295,
+          "bpm": 174.9965057373047,
+          "bar_beat": 1
+        },
+        "alternatives": [
+          {
+            "bpm": 87.49825286865234,
+            "num": 1,
+            "den": 2,
+            "phase": 1,
+            "grid": {
+              "first_beat": 0.06319411394988295,
+              "bpm": 87.49825286865234,
+              "bar_beat": 1
+            }
+          },
+          {
+            "bpm": 116.66433715820312,
+            "num": 2,
+            "den": 3,
+            "phase": 0,
+            "grid": {
+              "first_beat": 0.40605810284614563,
+              "bpm": 116.66433715820312,
+              "bar_beat": 0
+            }
+          },
+          {
+            "bpm": 131.24737930297852,
+            "num": 3,
+            "den": 4,
+            "phase": 3,
+            "grid": {
+              "first_beat": 0.06319411394988306,
+              "bpm": 131.24737930297852,
+              "bar_beat": 3
+            }
+          },
+          {
+            "bpm": 233.32867431640625,
+            "num": 4,
+            "den": 3,
+            "phase": 0,
+            "grid": {
+              "first_beat": 0.14891011117394864,
+              "bpm": 233.32867431640625,
+              "bar_beat": 1
+            }
+          }
+        ]
+      },
+      "key": {
+        "tonic": 1,
+        "minor": false,
+        "name": "Db",
+        "confidence": 0.7362005114555359,
+        "clarity": 0.6754761338233948
+      }
+    }
+  },
+  {
+    "id": "t18_brightbass_105.5_Dm",
+    "sample_rate": 44100,
+    "true_bpm": 105.5,
+    "bpm": 105.50127410888672,
+    "tempo": {
+      "err_bpm": 0.00127410888671875,
+      "class": "ok"
+    },
+    "fix": null,
+    "no_move_ms": null,
+    "grid": {
+      "first_ms": -0.26075363159178133,
+      "first_index": 0,
+      "median_ms": -0.7999131638065649,
+      "max_abs_ms": 1.339072696026733,
+      "f_measure": 1.0,
+      "n_est": 158
+    },
+    "first_beat_ok": true,
+    "bars_ok": true,
+    "true_key": "Dm",
+    "key": "D",
+    "key_confidence": 0.5082444548606873,
+    "relation": "parallel",
+    "fingerprint": "6fc4d898c9f8f35e",
+    "points": 9000,
+    "phase_sim": [
+      {
+        "num": 1,
+        "den": 2,
+        "right": 2,
+        "cases": 2
+      },
+      {
+        "num": 2,
+        "den": 3,
+        "right": 6,
+        "cases": 6
+      },
+      {
+        "num": 3,
+        "den": 2,
+        "right": 6,
+        "cases": 6
+      },
+      {
+        "num": 3,
+        "den": 4,
+        "right": 12,
+        "cases": 12
+      },
+      {
+        "num": 4,
+        "den": 3,
+        "right": 12,
+        "cases": 12
+      }
+    ],
+    "push_ms_per_min": 33.2952,
+    "finish_ms_per_min": 661.6878666666667,
+    "analysis": {
+      "fingerprint": "6fc4d898c9f8f35e",
+      "sample_rate": 44100,
+      "channels": 1,
+      "frames": 3969000,
+      "duration_s": 90.0,
+      "peaks": {
+        "sample_rate": 44100,
+        "hop": 441,
+        "points_per_second": 100.0,
+        "values": []
+      },
+      "tempo": {
+        "bpm": 105.50127410888672,
+        "confidence": 0.10277947783470154,
+        "grid": {
+          "first_beat": 0.4197392463684082,
+          "bpm": 105.50127410888672,
+          "bar_beat": 0
+        },
+        "alternatives": [
+          {
+            "bpm": 52.75063705444336,
+            "num": 1,
+            "den": 2,
+            "phase": 1,
+            "grid": {
+              "first_beat": 0.9884527572410319,
+              "bpm": 52.75063705444336,
+              "bar_beat": 0
+            }
+          },
+          {
+            "bpm": 211.00254821777344,
+            "num": 2,
+            "den": 1,
+            "phase": 0,
+            "grid": {
+              "first_beat": 0.13538249093209637,
+              "bpm": 211.00254821777344,
+              "bar_beat": 1
+            }
+          },
+          {
+            "bpm": 70.33418273925781,
+            "num": 2,
+            "den": 3,
+            "phase": 0,
+            "grid": {
+              "first_beat": 0.4197392463684082,
+              "bpm": 70.33418273925781,
+              "bar_beat": 0
+            }
+          },
+          {
+            "bpm": 158.25191116333008,
+            "num": 3,
+            "den": 2,
+            "phase": 1,
+            "grid": {
+              "first_beat": 0.23016807607753365,
+              "bpm": 158.25191116333008,
+              "bar_beat": 2
+            }
+          },
+          {
+            "bpm": 79.12595558166504,
+            "num": 3,
+            "den": 4,
+            "phase": 1,
+            "grid": {
+              "first_beat": 0.23016807607753365,
+              "bpm": 79.12595558166504,
+              "bar_beat": 1
+            }
+          },
+          {
+            "bpm": 140.66836547851562,
+            "num": 4,
+            "den": 3,
+            "phase": 0,
+            "grid": {
+              "first_beat": 0.4197392463684082,
+              "bpm": 140.66836547851562,
+              "bar_beat": 0
+            }
+          }
+        ]
+      },
+      "key": {
+        "tonic": 2,
+        "minor": false,
+        "name": "D",
+        "confidence": 0.5082444548606873,
+        "clarity": 0.5705321431159973
+      }
+    }
+  },
+  {
+    "id": "t19_brightbass_174_Fm",
+    "sample_rate": 44100,
+    "true_bpm": 174.0,
+    "bpm": 174.0,
+    "tempo": {
+      "err_bpm": 0.0,
+      "class": "ok"
+    },
+    "fix": null,
+    "no_move_ms": null,
+    "grid": {
+      "first_ms": -0.30368745326996016,
+      "first_index": 0,
+      "median_ms": -0.3036874532682532,
+      "max_abs_ms": 0.30368745327002955,
+      "f_measure": 1.0,
+      "n_est": 261
+    },
+    "first_beat_ok": true,
+    "bars_ok": true,
+    "true_key": "Fm",
+    "key": "F",
+    "key_confidence": 0.7007084488868713,
+    "relation": "parallel",
+    "fingerprint": "eb17df4125475cd0",
+    "points": 9000,
+    "phase_sim": [
+      {
+        "num": 1,
+        "den": 2,
+        "right": 2,
+        "cases": 2
+      },
+      {
+        "num": 2,
+        "den": 3,
+        "right": 6,
+        "cases": 6
+      },
+      {
+        "num": 3,
+        "den": 2,
+        "right": 6,
+        "cases": 6
+      },
+      {
+        "num": 3,
+        "den": 4,
+        "right": 12,
+        "cases": 12
+      },
+      {
+        "num": 4,
+        "den": 3,
+        "right": 12,
+        "cases": 12
+      }
+    ],
+    "push_ms_per_min": 32.6544,
+    "finish_ms_per_min": 671.2432,
+    "analysis": {
+      "fingerprint": "eb17df4125475cd0",
+      "sample_rate": 44100,
+      "channels": 1,
+      "frames": 3969000,
+      "duration_s": 90.0,
+      "peaks": {
+        "sample_rate": 44100,
+        "hop": 441,
+        "points_per_second": 100.0,
+        "values": []
+      },
+      "tempo": {
+        "bpm": 174.0,
+        "confidence": 0.6725098490715027,
+        "grid": {
+          "first_beat": 0.07969631254673004,
+          "bpm": 174.0,
+          "bar_beat": 0
+        },
+        "alternatives": [
+          {
+            "bpm": 87.0,
+            "num": 1,
+            "den": 2,
+            "phase": 1,
+            "grid": {
+              "first_beat": 0.4245238987536266,
+              "bpm": 87.0,
+              "bar_beat": 0
+            }
+          },
+          {
+            "bpm": 116.0,
+            "num": 2,
+            "den": 3,
+            "phase": 0,
+            "grid": {
+              "first_beat": 0.07969631254673004,
+              "bpm": 116.0,
+              "bar_beat": 0
+            }
+          },
+          {
+            "bpm": 130.5,
+            "num": 3,
+            "den": 4,
+            "phase": 3,
+            "grid": {
+              "first_beat": 0.1946388412823623,
+              "bpm": 130.5,
+              "bar_beat": 2
+            }
+          },
+          {
+            "bpm": 232.0,
+            "num": 4,
+            "den": 3,
+            "phase": 0,
+            "grid": {
+              "first_beat": 0.07969631254673004,
+              "bpm": 232.0,
+              "bar_beat": 0
+            }
+          }
+        ]
+      },
+      "key": {
+        "tonic": 5,
+        "minor": false,
+        "name": "F",
+        "confidence": 0.7007084488868713,
+        "clarity": 0.5851218700408936
+      }
+    }
+  },
+  {
+    "id": "t01_slow_55_Eb",
+    "sample_rate": 48000,
+    "true_bpm": 55.0,
+    "bpm": 110.0,
+    "tempo": {
+      "err_bpm": 55.0,
+      "class": "double"
+    },
+    "fix": {
+      "bpm": 55.0,
+      "num": 1,
+      "den": 2,
+      "phase": 0,
+      "grid": {
+        "first_beat": 0.2513333261013031,
+        "bpm": 55.0,
+        "bar_beat": 0
+      }
+    },
+    "no_move_ms": 1.3333261013031006,
+    "grid": {
+      "first_ms": 1.3333261013031006,
+      "first_index": 0,
+      "median_ms": 1.3333261013031006,
+      "max_abs_ms": 1.3333261013031006,
+      "f_measure": 1.0,
+      "n_est": 83
+    },
+    "first_beat_ok": true,
+    "bars_ok": true,
+    "true_key": "Eb",
+    "key": "Eb",
+    "key_confidence": 0.7756805419921875,
+    "relation": "exact",
+    "fingerprint": "cc0a7710b69c2103",
+    "points": 9000,
+    "phase_sim": [],
+    "push_ms_per_min": 36.09953333333333,
+    "finish_ms_per_min": 681.4111333333334,
+    "analysis": {
+      "fingerprint": "cc0a7710b69c2103",
+      "sample_rate": 48000,
+      "channels": 1,
+      "frames": 4320000,
+      "duration_s": 90.0,
+      "peaks": {
+        "sample_rate": 48000,
+        "hop": 480,
+        "points_per_second": 100.0,
+        "values": []
+      },
+      "tempo": {
+        "bpm": 110.0,
+        "confidence": 0.14105042815208435,
+        "grid": {
+          "first_beat": 0.2513333261013031,
+          "bpm": 110.0,
+          "bar_beat": 0
+        },
+        "alternatives": [
+          {
+            "bpm": 55.0,
+            "num": 1,
+            "den": 2,
+            "phase": 0,
+            "grid": {
+              "first_beat": 0.2513333261013031,
+              "bpm": 55.0,
+              "bar_beat": 0
+            }
+          },
+          {
+            "bpm": 220.0,
+            "num": 2,
+            "den": 1,
+            "phase": 0,
+            "grid": {
+              "first_beat": 0.2513333261013031,
+              "bpm": 220.0,
+              "bar_beat": 0
+            }
+          },
+          {
+            "bpm": 73.33333333333333,
+            "num": 2,
+            "den": 3,
+            "phase": 2,
+            "grid": {
+              "first_beat": 0.5240605988285757,
+              "bpm": 73.33333333333333,
+              "bar_beat": 1
+            }
+          },
+          {
+            "bpm": 165.0,
+            "num": 3,
+            "den": 2,
+            "phase": 0,
+            "grid": {
+              "first_beat": 0.2513333261013031,
+              "bpm": 165.0,
+              "bar_beat": 0
+            }
+          },
+          {
+            "bpm": 82.5,
+            "num": 3,
+            "den": 4,
+            "phase": 0,
+            "grid": {
+              "first_beat": 0.2513333261013031,
+              "bpm": 82.5,
+              "bar_beat": 0
+            }
+          },
+          {
+            "bpm": 146.66666666666666,
+            "num": 4,
+            "den": 3,
+            "phase": 2,
+            "grid": {
+              "first_beat": 0.11496968973766664,
+              "bpm": 146.66666666666666,
+              "bar_beat": 3
+            }
+          }
+        ]
+      },
+      "key": {
+        "tonic": 3,
+        "minor": false,
+        "name": "Eb",
+        "confidence": 0.7756805419921875,
+        "clarity": 0.6564826965332031
+      }
+    }
+  },
+  {
+    "id": "t02_slow_58_F#m",
+    "sample_rate": 48000,
+    "true_bpm": 58.0,
+    "bpm": 58.0,
+    "tempo": {
+      "err_bpm": 0.0,
+      "class": "ok"
+    },
+    "fix": null,
+    "no_move_ms": null,
+    "grid": {
+      "first_ms": 18.9999580383301,
+      "first_index": 0,
+      "median_ms": 18.999958038328657,
+      "max_abs_ms": 18.999958038335762,
+      "f_measure": 1.0,
+      "n_est": 87
+    },
+    "first_beat_ok": true,
+    "bars_ok": true,
+    "true_key": "F#m",
+    "key": "F#m",
+    "key_confidence": 0.7444671392440796,
+    "relation": "exact",
+    "fingerprint": "51a31e2a0a16b83e",
+    "points": 9000,
+    "phase_sim": [
+      {
+        "num": 1,
+        "den": 2,
+        "right": 2,
+        "cases": 2
+      },
+      {
+        "num": 2,
+        "den": 3,
+        "right": 6,
+        "cases": 6
+      },
+      {
+        "num": 3,
+        "den": 2,
+        "right": 6,
+        "cases": 6
+      },
+      {
+        "num": 3,
+        "den": 4,
+        "right": 12,
+        "cases": 12
+      },
+      {
+        "num": 4,
+        "den": 3,
+        "right": 12,
+        "cases": 12
+      }
+    ],
+    "push_ms_per_min": 35.8534,
+    "finish_ms_per_min": 678.6782,
+    "analysis": {
+      "fingerprint": "51a31e2a0a16b83e",
+      "sample_rate": 48000,
+      "channels": 1,
+      "frames": 4320000,
+      "duration_s": 90.0,
+      "peaks": {
+        "sample_rate": 48000,
+        "hop": 480,
+        "points_per_second": 100.0,
+        "values": []
+      },
+      "tempo": {
+        "bpm": 58.0,
+        "confidence": 0.4763156473636627,
+        "grid": {
+          "first_beat": 0.6189999580383301,
+          "bpm": 58.0,
+          "bar_beat": 0
+        },
+        "alternatives": [
+          {
+            "bpm": 116.0,
+            "num": 2,
+            "den": 1,
+            "phase": 0,
+            "grid": {
+              "first_beat": 0.10175857872798522,
+              "bpm": 116.0,
+              "bar_beat": 1
+            }
+          },
+          {
+            "bpm": 87.0,
+            "num": 3,
+            "den": 2,
+            "phase": 0,
+            "grid": {
+              "first_beat": 0.6189999580383301,
+              "bpm": 87.0,
+              "bar_beat": 0
+            }
+          },
+          {
+            "bpm": 43.5,
+            "num": 3,
+            "den": 4,
+            "phase": 3,
+            "grid": {
+              "first_beat": 0.9638275442452269,
+              "bpm": 43.5,
+              "bar_beat": 2
+            }
+          },
+          {
+            "bpm": 77.33333333333333,
+            "num": 4,
+            "den": 3,
+            "phase": 2,
+            "grid": {
+              "first_beat": 0.3603792683831579,
+              "bpm": 77.33333333333333,
+              "bar_beat": 3
+            }
+          }
+        ]
+      },
+      "key": {
+        "tonic": 6,
+        "minor": true,
+        "name": "F#m",
+        "confidence": 0.7444671392440796,
+        "clarity": 0.6401544809341431
+      }
+    }
+  },
+  {
+    "id": "t03_hiphop_70_Bm",
+    "sample_rate": 48000,
+    "true_bpm": 70.0,
+    "bpm": 140.0,
+    "tempo": {
+      "err_bpm": 70.0,
+      "class": "double"
+    },
+    "fix": {
+      "bpm": 70.0,
+      "num": 1,
+      "den": 2,
+      "phase": 0,
+      "grid": {
+        "first_beat": 0.10199999809265137,
+        "bpm": 70.0,
+        "bar_beat": 0
+      }
+    },
+    "no_move_ms": 1.9999980926570515,
+    "grid": {
+      "first_ms": 1.9999980926513616,
+      "first_index": 0,
+      "median_ms": 1.999998092649946,
+      "max_abs_ms": 1.9999980926570515,
+      "f_measure": 1.0,
+      "n_est": 105
+    },
+    "first_beat_ok": true,
+    "bars_ok": true,
+    "true_key": "Bm",
+    "key": "Bm",
+    "key_confidence": 0.7533707022666931,
+    "relation": "exact",
+    "fingerprint": "0b55f16155aa85bf",
+    "points": 9000,
+    "phase_sim": [],
+    "push_ms_per_min": 36.11273333333333,
+    "finish_ms_per_min": 687.4375333333332,
+    "analysis": {
+      "fingerprint": "0b55f16155aa85bf",
+      "sample_rate": 48000,
+      "channels": 1,
+      "frames": 4320000,
+      "duration_s": 90.0,
+      "peaks": {
+        "sample_rate": 48000,
+        "hop": 480,
+        "points_per_second": 100.0,
+        "values": []
+      },
+      "tempo": {
+        "bpm": 140.0,
+        "confidence": 0.6659603118896484,
+        "grid": {
+          "first_beat": 0.10199999809265137,
+          "bpm": 140.0,
+          "bar_beat": 0
+        },
+        "alternatives": [
+          {
+            "bpm": 70.0,
+            "num": 1,
+            "den": 2,
+            "phase": 0,
+            "grid": {
+              "first_beat": 0.10199999809265137,
+              "bpm": 70.0,
+              "bar_beat": 0
+            }
+          },
+          {
+            "bpm": 93.33333333333333,
+            "num": 2,
+            "den": 3,
+            "phase": 1,
+            "grid": {
+              "first_beat": 0.53057142666408,
+              "bpm": 93.33333333333333,
+              "bar_beat": 0
+            }
+          },
+          {
+            "bpm": 210.0,
+            "num": 3,
+            "den": 2,
+            "phase": 0,
+            "grid": {
+              "first_beat": 0.10199999809265137,
+              "bpm": 210.0,
+              "bar_beat": 0
+            }
+          },
+          {
+            "bpm": 105.0,
+            "num": 3,
+            "den": 4,
+            "phase": 2,
+            "grid": {
+              "first_beat": 0.38771428380693707,
+              "bpm": 105.0,
+              "bar_beat": 1
+            }
+          },
+          {
+            "bpm": 186.66666666666666,
+            "num": 4,
+            "den": 3,
+            "phase": 1,
+            "grid": {
+              "first_beat": 0.20914285523550852,
+              "bpm": 186.66666666666666,
+              "bar_beat": 1
+            }
+          }
+        ]
+      },
+      "key": {
+        "tonic": 11,
+        "minor": true,
+        "name": "Bm",
+        "confidence": 0.7533707022666931,
+        "clarity": 0.6367460489273071
+      }
+    }
+  },
+  {
+    "id": "t04_harmony_80_E",
+    "sample_rate": 48000,
+    "true_bpm": 80.0,
+    "bpm": 160.0,
+    "tempo": {
+      "err_bpm": 80.0,
+      "class": "double"
+    },
+    "fix": {
+      "bpm": 80.0,
+      "num": 1,
+      "den": 2,
+      "phase": 0,
+      "grid": {
+        "first_beat": 0.5044669508934021,
+        "bpm": 80.0,
+        "bar_beat": 0
+      }
+    },
+    "no_move_ms": 4.4669508934021,
+    "grid": {
+      "first_ms": 4.4669508934021,
+      "first_index": 0,
+      "median_ms": 4.4669508934021,
+      "max_abs_ms": 4.4669508934021,
+      "f_measure": 1.0,
+      "n_est": 120
+    },
+    "first_beat_ok": true,
+    "bars_ok": true,
+    "true_key": "E",
+    "key": "E",
+    "key_confidence": 0.7801995277404785,
+    "relation": "exact",
+    "fingerprint": "b1bf005caa3bb000",
+    "points": 9000,
+    "phase_sim": [],
+    "push_ms_per_min": 35.5268,
+    "finish_ms_per_min": 404.98853333333335,
+    "analysis": {
+      "fingerprint": "b1bf005caa3bb000",
+      "sample_rate": 48000,
+      "channels": 1,
+      "frames": 4320000,
+      "duration_s": 90.0,
+      "peaks": {
+        "sample_rate": 48000,
+        "hop": 480,
+        "points_per_second": 100.0,
+        "values": []
+      },
+      "tempo": {
+        "bpm": 160.0,
+        "confidence": 0.18151412904262543,
+        "grid": {
+          "first_beat": 0.1294669508934021,
+          "bpm": 160.0,
+          "bar_beat": 1
+        },
+        "alternatives": [
+          {
+            "bpm": 80.0,
+            "num": 1,
+            "den": 2,
+            "phase": 0,
+            "grid": {
+              "first_beat": 0.5044669508934021,
+              "bpm": 80.0,
+              "bar_beat": 0
+            }
+          },
+          {
+            "bpm": 106.66666666666667,
+            "num": 2,
+            "den": 3,
+            "phase": 1,
+            "grid": {
+              "first_beat": 0.3169669508934021,
+              "bpm": 106.66666666666667,
+              "bar_beat": 1
+            }
+          },
+          {
+            "bpm": 240.0,
+            "num": 3,
+            "den": 2,
+            "phase": 0,
+            "grid": {
+              "first_beat": 0.0044669508934021,
+              "bpm": 240.0,
+              "bar_beat": 2
+            }
+          },
+          {
+            "bpm": 120.0,
+            "num": 3,
+            "den": 4,
+            "phase": 0,
+            "grid": {
+              "first_beat": 0.0044669508934021,
+              "bpm": 120.0,
+              "bar_beat": 1
+            }
+          },
+          {
+            "bpm": 213.33333333333334,
+            "num": 4,
+            "den": 3,
+            "phase": 2,
+            "grid": {
+              "first_beat": 0.1294669508934021,
+              "bpm": 213.33333333333334,
+              "bar_beat": 0
+            }
+          }
+        ]
+      },
+      "key": {
+        "tonic": 4,
+        "minor": false,
+        "name": "E",
+        "confidence": 0.7801995277404785,
+        "clarity": 0.6282700300216675
+      }
+    }
+  },
+  {
+    "id": "t05_boombap_88_Cm",
+    "sample_rate": 48000,
+    "true_bpm": 88.0,
+    "bpm": 88.0,
+    "tempo": {
+      "err_bpm": 0.0,
+      "class": "ok"
+    },
+    "fix": null,
+    "no_move_ms": null,
+    "grid": {
+      "first_ms": 2.999985218048118,
+      "first_index": 0,
+      "median_ms": 2.9999852180466746,
+      "max_abs_ms": 2.99998521805378,
+      "f_measure": 1.0,
+      "n_est": 132
+    },
+    "first_beat_ok": true,
+    "bars_ok": true,
+    "true_key": "Cm",
+    "key": "Cm",
+    "key_confidence": 0.7504123449325562,
+    "relation": "exact",
+    "fingerprint": "c36143981b7c80c3",
+    "points": 9000,
+    "phase_sim": [
+      {
+        "num": 1,
+        "den": 2,
+        "right": 2,
+        "cases": 2
+      },
+      {
+        "num": 2,
+        "den": 3,
+        "right": 6,
+        "cases": 6
+      },
+      {
+        "num": 3,
+        "den": 2,
+        "right": 6,
+        "cases": 6
+      },
+      {
+        "num": 3,
+        "den": 4,
+        "right": 12,
+        "cases": 12
+      },
+      {
+        "num": 4,
+        "den": 3,
+        "right": 12,
+        "cases": 12
+      }
+    ],
+    "push_ms_per_min": 36.340333333333334,
+    "finish_ms_per_min": 682.4009333333333,
+    "analysis": {
+      "fingerprint": "c36143981b7c80c3",
+      "sample_rate": 48000,
+      "channels": 1,
+      "frames": 4320000,
+      "duration_s": 90.0,
+      "peaks": {
+        "sample_rate": 48000,
+        "hop": 480,
+        "points_per_second": 100.0,
+        "values": []
+      },
+      "tempo": {
+        "bpm": 88.0,
+        "confidence": 0.28702616691589355,
+        "grid": {
+          "first_beat": 0.3529999852180481,
+          "bpm": 88.0,
+          "bar_beat": 0
+        },
+        "alternatives": [
+          {
+            "bpm": 44.0,
+            "num": 1,
+            "den": 2,
+            "phase": 1,
+            "grid": {
+              "first_beat": 1.0348181670362298,
+              "bpm": 44.0,
+              "bar_beat": 0
+            }
+          },
+          {
+            "bpm": 176.0,
+            "num": 2,
+            "den": 1,
+            "phase": 0,
+            "grid": {
+              "first_beat": 0.012090894308957212,
+              "bpm": 176.0,
+              "bar_beat": 1
+            }
+          },
+          {
+            "bpm": 58.666666666666664,
+            "num": 2,
+            "den": 3,
+            "phase": 0,
+            "grid": {
+              "first_beat": 0.3529999852180481,
+              "bpm": 58.666666666666664,
+              "bar_beat": 0
+            }
+          },
+          {
+            "bpm": 132.0,
+            "num": 3,
+            "den": 2,
+            "phase": 1,
+            "grid": {
+              "first_beat": 0.1257272579453207,
+              "bpm": 132.0,
+              "bar_beat": 2
+            }
+          },
+          {
+            "bpm": 66.0,
+            "num": 3,
+            "den": 4,
+            "phase": 3,
+            "grid": {
+              "first_beat": 0.5802727124907754,
+              "bpm": 66.0,
+              "bar_beat": 2
+            }
+          },
+          {
+            "bpm": 117.33333333333333,
+            "num": 4,
+            "den": 3,
+            "phase": 0,
+            "grid": {
+              "first_beat": 0.3529999852180481,
+              "bpm": 117.33333333333333,
+              "bar_beat": 0
+            }
+          }
+        ]
+      },
+      "key": {
+        "tonic": 0,
+        "minor": true,
+        "name": "Cm",
+        "confidence": 0.7504123449325562,
+        "clarity": 0.6603348255157471
+      }
+    }
+  },
+  {
+    "id": "t06_swing_96_G",
+    "sample_rate": 48000,
+    "true_bpm": 96.0,
+    "bpm": 96.0,
+    "tempo": {
+      "err_bpm": 0.0,
+      "class": "ok"
+    },
+    "fix": null,
+    "no_move_ms": null,
+    "grid": {
+      "first_ms": 2.666656494140607,
+      "first_index": 0,
+      "median_ms": 2.6666564941422166,
+      "max_abs_ms": 2.6666564941422166,
+      "f_measure": 1.0,
+      "n_est": 144
+    },
+    "first_beat_ok": true,
+    "bars_ok": true,
+    "true_key": "G",
+    "key": "G",
+    "key_confidence": 0.7775261402130127,
+    "relation": "exact",
+    "fingerprint": "b5f9e480a3d3ea7f",
+    "points": 9000,
+    "phase_sim": [
+      {
+        "num": 1,
+        "den": 2,
+        "right": 2,
+        "cases": 2
+      },
+      {
+        "num": 2,
+        "den": 3,
+        "right": 6,
+        "cases": 6
+      },
+      {
+        "num": 3,
+        "den": 2,
+        "right": 6,
+        "cases": 6
+      },
+      {
+        "num": 3,
+        "den": 4,
+        "right": 12,
+        "cases": 12
+      },
+      {
+        "num": 4,
+        "den": 3,
+        "right": 12,
+        "cases": 12
+      }
+    ],
+    "push_ms_per_min": 35.40133333333333,
+    "finish_ms_per_min": 689.6150000000001,
+    "analysis": {
+      "fingerprint": "b5f9e480a3d3ea7f",
+      "sample_rate": 48000,
+      "channels": 1,
+      "frames": 4320000,
+      "duration_s": 90.0,
+      "peaks": {
+        "sample_rate": 48000,
+        "hop": 480,
+        "points_per_second": 100.0,
+        "values": []
+      },
+      "tempo": {
+        "bpm": 96.0,
+        "confidence": 0.4535960257053375,
+        "grid": {
+          "first_beat": 0.3356666564941406,
+          "bpm": 96.0,
+          "bar_beat": 0
+        },
+        "alternatives": [
+          {
+            "bpm": 48.0,
+            "num": 1,
+            "den": 2,
+            "phase": 0,
+            "grid": {
+              "first_beat": 0.3356666564941406,
+              "bpm": 48.0,
+              "bar_beat": 0
+            }
+          },
+          {
+            "bpm": 192.0,
+            "num": 2,
+            "den": 1,
+            "phase": 0,
+            "grid": {
+              "first_beat": 0.023166656494140625,
+              "bpm": 192.0,
+              "bar_beat": 1
+            }
+          },
+          {
+            "bpm": 64.0,
+            "num": 2,
+            "den": 3,
+            "phase": 0,
+            "grid": {
+              "first_beat": 0.3356666564941406,
+              "bpm": 64.0,
+              "bar_beat": 0
+            }
+          },
+          {
+            "bpm": 144.0,
+            "num": 3,
+            "den": 2,
+            "phase": 0,
+            "grid": {
+              "first_beat": 0.3356666564941406,
+              "bpm": 144.0,
+              "bar_beat": 0
+            }
+          },
+          {
+            "bpm": 72.0,
+            "num": 3,
+            "den": 4,
+            "phase": 0,
+            "grid": {
+              "first_beat": 0.3356666564941406,
+              "bpm": 72.0,
+              "bar_beat": 0
+            }
+          },
+          {
+            "bpm": 128.0,
+            "num": 4,
+            "den": 3,
+            "phase": 0,
+            "grid": {
+              "first_beat": 0.3356666564941406,
+              "bpm": 128.0,
+              "bar_beat": 0
+            }
+          }
+        ]
+      },
+      "key": {
+        "tonic": 7,
+        "minor": false,
+        "name": "G",
+        "confidence": 0.7775261402130127,
+        "clarity": 0.6570513844490051
+      }
+    }
+  },
+  {
+    "id": "t07_drums_100",
+    "sample_rate": 48000,
+    "true_bpm": 100.0,
+    "bpm": 100.0,
+    "tempo": {
+      "err_bpm": 0.0,
+      "class": "ok"
+    },
+    "fix": null,
+    "no_move_ms": null,
+    "grid": {
+      "first_ms": 2.993366122245794,
+      "first_index": 0,
+      "median_ms": 2.9933661222472097,
+      "max_abs_ms": 2.9933661222472097,
+      "f_measure": 1.0,
+      "n_est": 150
+    },
+    "first_beat_ok": true,
+    "bars_ok": true,
+    "true_key": null,
+    "key": "G#m",
+    "key_confidence": 0.2518185079097748,
+    "relation": null,
+    "fingerprint": "e6a445c08c44c09b",
+    "points": 9000,
+    "phase_sim": [
+      {
+        "num": 1,
+        "den": 2,
+        "right": 2,
+        "cases": 2
+      },
+      {
+        "num": 2,
+        "den": 3,
+        "right": 6,
+        "cases": 6
+      },
+      {
+        "num": 3,
+        "den": 2,
+        "right": 6,
+        "cases": 6
+      },
+      {
+        "num": 3,
+        "den": 4,
+        "right": 12,
+        "cases": 12
+      },
+      {
+        "num": 4,
+        "den": 3,
+        "right": 12,
+        "cases": 12
+      }
+    ],
+    "push_ms_per_min": 38.6902,
+    "finish_ms_per_min": 691.2397333333333,
+    "analysis": {
+      "fingerprint": "e6a445c08c44c09b",
+      "sample_rate": 48000,
+      "channels": 1,
+      "frames": 4320000,
+      "duration_s": 90.0,
+      "peaks": {
+        "sample_rate": 48000,
+        "hop": 480,
+        "points_per_second": 100.0,
+        "values": []
+      },
+      "tempo": {
+        "bpm": 100.0,
+        "confidence": 0.04746982082724571,
+        "grid": {
+          "first_beat": 0.1529933661222458,
+          "bpm": 100.0,
+          "bar_beat": 0
+        },
+        "alternatives": [
+          {
+            "bpm": 50.0,
+            "num": 1,
+            "den": 2,
+            "phase": 1,
+            "grid": {
+              "first_beat": 0.7529933661222458,
+              "bpm": 50.0,
+              "bar_beat": 0
+            }
+          },
+          {
+            "bpm": 200.0,
+            "num": 2,
+            "den": 1,
+            "phase": 0,
+            "grid": {
+              "first_beat": 0.1529933661222458,
+              "bpm": 200.0,
+              "bar_beat": 0
+            }
+          },
+          {
+            "bpm": 66.66666666666667,
+            "num": 2,
+            "den": 3,
+            "phase": 1,
+            "grid": {
+              "first_beat": 0.7529933661222458,
+              "bpm": 66.66666666666667,
+              "bar_beat": 0
+            }
+          },
+          {
+            "bpm": 150.0,
+            "num": 3,
+            "den": 2,
+            "phase": 1,
+            "grid": {
+              "first_beat": 0.35299336612224574,
+              "bpm": 150.0,
+              "bar_beat": 1
+            }
+          },
+          {
+            "bpm": 75.0,
+            "num": 3,
+            "den": 4,
+            "phase": 1,
+            "grid": {
+              "first_beat": 0.7529933661222458,
+              "bpm": 75.0,
+              "bar_beat": 0
+            }
+          },
+          {
+            "bpm": 133.33333333333334,
+            "num": 4,
+            "den": 3,
+            "phase": 1,
+            "grid": {
+              "first_beat": 0.3029933661222458,
+              "bpm": 133.33333333333334,
+              "bar_beat": 1
+            }
+          }
+        ]
+      },
+      "key": {
+        "tonic": 8,
+        "minor": true,
+        "name": "G#m",
+        "confidence": 0.2518185079097748,
+        "clarity": 0.5993682146072388
+      }
+    }
+  },
+  {
+    "id": "t08_frac_105.5_Dm",
+    "sample_rate": 48000,
+    "true_bpm": 105.5,
+    "bpm": 70.32674407958984,
+    "tempo": {
+      "err_bpm": -35.173255920410156,
+      "class": "third"
+    },
+    "fix": {
+      "bpm": 105.49011611938477,
+      "num": 3,
+      "den": 2,
+      "phase": 1,
+      "grid": {
+        "first_beat": 0.4229898858623262,
+        "bpm": 105.49011611938477,
+        "bar_beat": 2
+      }
+    },
+    "no_move_ms": 281.3969467964656,
+    "grid": {
+      "first_ms": 2.989885862326236,
+      "first_index": 0,
+      "median_ms": 7.172850259479446,
+      "max_abs_ms": 11.35581465662483,
+      "f_measure": 1.0,
+      "n_est": 158
+    },
+    "first_beat_ok": true,
+    "bars_ok": false,
+    "true_key": "Dm",
+    "key": "Dm",
+    "key_confidence": 0.7138792276382446,
+    "relation": "exact",
+    "fingerprint": "2478081267d2c1f2",
+    "points": 9000,
+    "phase_sim": [],
+    "push_ms_per_min": 36.29253333333333,
+    "finish_ms_per_min": 710.2077333333333,
+    "analysis": {
+      "fingerprint": "2478081267d2c1f2",
+      "sample_rate": 48000,
+      "channels": 1,
+      "frames": 4320000,
+      "duration_s": 90.0,
+      "peaks": {
+        "sample_rate": 48000,
+        "hop": 480,
+        "points_per_second": 100.0,
+        "values": []
+      },
+      "tempo": {
+        "bpm": 70.32674407958984,
+        "confidence": 0.3318122625350952,
+        "grid": {
+          "first_beat": 0.7073767185211182,
+          "bpm": 70.32674407958984,
+          "bar_beat": 0
+        },
+        "alternatives": [
+          {
+            "bpm": 140.6534881591797,
+            "num": 2,
+            "den": 1,
+            "phase": 0,
+            "grid": {
+              "first_beat": 0.28079646953293036,
+              "bpm": 140.6534881591797,
+              "bar_beat": 1
+            }
+          },
+          {
+            "bpm": 46.8844960530599,
+            "num": 2,
+            "den": 3,
+            "phase": 1,
+            "grid": {
+              "first_beat": 0.28079646953293036,
+              "bpm": 46.8844960530599,
+              "bar_beat": 1
+            }
+          },
+          {
+            "bpm": 105.49011611938477,
+            "num": 3,
+            "den": 2,
+            "phase": 1,
+            "grid": {
+              "first_beat": 0.4229898858623262,
+              "bpm": 105.49011611938477,
+              "bar_beat": 2
+            }
+          },
+          {
+            "bpm": 52.74505805969238,
+            "num": 3,
+            "den": 4,
+            "phase": 3,
+            "grid": {
+              "first_beat": 0.9917635511799099,
+              "bpm": 52.74505805969238,
+              "bar_beat": 2
+            }
+          },
+          {
+            "bpm": 93.7689921061198,
+            "num": 4,
+            "den": 3,
+            "phase": 1,
+            "grid": {
+              "first_beat": 0.28079646953293036,
+              "bpm": 93.7689921061198,
+              "bar_beat": 2
+            }
+          }
+        ]
+      },
+      "key": {
+        "tonic": 2,
+        "minor": true,
+        "name": "Dm",
+        "confidence": 0.7138792276382446,
+        "clarity": 0.6376825571060181
+      }
+    }
+  },
+  {
+    "id": "t09_intro_120_Bb",
+    "sample_rate": 48000,
+    "true_bpm": 120.0,
+    "bpm": 120.0,
+    "tempo": {
+      "err_bpm": 0.0,
+      "class": "ok"
+    },
+    "fix": null,
+    "no_move_ms": null,
+    "grid": {
+      "first_ms": 8.667099475860585,
+      "first_index": 0,
+      "median_ms": 8.667099475857754,
+      "max_abs_ms": 8.667099475861306,
+      "f_measure": 1.0,
+      "n_est": 180
+    },
+    "first_beat_ok": true,
+    "bars_ok": false,
+    "true_key": "Bb",
+    "key": "Bb",
+    "key_confidence": 0.7879349589347839,
+    "relation": "exact",
+    "fingerprint": "e46436ce4524955e",
+    "points": 9000,
+    "phase_sim": [
+      {
+        "num": 1,
+        "den": 2,
+        "right": 2,
+        "cases": 2
+      },
+      {
+        "num": 2,
+        "den": 3,
+        "right": 6,
+        "cases": 6
+      },
+      {
+        "num": 3,
+        "den": 2,
+        "right": 6,
+        "cases": 6
+      },
+      {
+        "num": 3,
+        "den": 4,
+        "right": 12,
+        "cases": 12
+      },
+      {
+        "num": 4,
+        "den": 3,
+        "right": 12,
+        "cases": 12
+      }
+    ],
+    "push_ms_per_min": 37.120466666666665,
+    "finish_ms_per_min": 755.0796666666666,
+    "analysis": {
+      "fingerprint": "e46436ce4524955e",
+      "sample_rate": 48000,
+      "channels": 1,
+      "frames": 4320000,
+      "duration_s": 90.0,
+      "peaks": {
+        "sample_rate": 48000,
+        "hop": 480,
+        "points_per_second": 100.0,
+        "values": []
+      },
+      "tempo": {
+        "bpm": 120.0,
+        "confidence": 0.08476069569587708,
+        "grid": {
+          "first_beat": 0.2086670994758606,
+          "bpm": 120.0,
+          "bar_beat": 1
+        },
+        "alternatives": [
+          {
+            "bpm": 60.0,
+            "num": 1,
+            "den": 2,
+            "phase": 0,
+            "grid": {
+              "first_beat": 0.7086670994758606,
+              "bpm": 60.0,
+              "bar_beat": 0
+            }
+          },
+          {
+            "bpm": 240.0,
+            "num": 2,
+            "den": 1,
+            "phase": 0,
+            "grid": {
+              "first_beat": 0.2086670994758606,
+              "bpm": 240.0,
+              "bar_beat": 2
+            }
+          },
+          {
+            "bpm": 80.0,
+            "num": 2,
+            "den": 3,
+            "phase": 1,
+            "grid": {
+              "first_beat": 0.4586670994758606,
+              "bpm": 80.0,
+              "bar_beat": 1
+            }
+          },
+          {
+            "bpm": 180.0,
+            "num": 3,
+            "den": 2,
+            "phase": 0,
+            "grid": {
+              "first_beat": 0.042000432809193966,
+              "bpm": 180.0,
+              "bar_beat": 2
+            }
+          },
+          {
+            "bpm": 90.0,
+            "num": 3,
+            "den": 4,
+            "phase": 2,
+            "grid": {
+              "first_beat": 0.37533376614252734,
+              "bpm": 90.0,
+              "bar_beat": 2
+            }
+          },
+          {
+            "bpm": 160.0,
+            "num": 4,
+            "den": 3,
+            "phase": 1,
+            "grid": {
+              "first_beat": 0.0836670994758606,
+              "bpm": 160.0,
+              "bar_beat": 3
+            }
+          }
+        ]
+      },
+      "key": {
+        "tonic": 10,
+        "minor": false,
+        "name": "Bb",
+        "confidence": 0.7879349589347839,
+        "clarity": 0.6538705229759216
+      }
+    }
+  },
+  {
+    "id": "t10_house_124_Am",
+    "sample_rate": 48000,
+    "true_bpm": 124.0,
+    "bpm": 124.0,
+    "tempo": {
+      "err_bpm": 0.0,
+      "class": "ok"
+    },
+    "fix": null,
+    "no_move_ms": null,
+    "grid": {
+      "first_ms": 5.197827816009526,
+      "first_index": 0,
+      "median_ms": 5.197827816009415,
+      "max_abs_ms": 5.197827816012079,
+      "f_measure": 1.0,
+      "n_est": 186
+    },
+    "first_beat_ok": true,
+    "bars_ok": true,
+    "true_key": "Am",
+    "key": "Am",
+    "key_confidence": 0.7178268432617188,
+    "relation": "exact",
+    "fingerprint": "e60e20b548f31954",
+    "points": 9000,
+    "phase_sim": [
+      {
+        "num": 1,
+        "den": 2,
+        "right": 2,
+        "cases": 2
+      },
+      {
+        "num": 2,
+        "den": 3,
+        "right": 6,
+        "cases": 6
+      },
+      {
+        "num": 3,
+        "den": 2,
+        "right": 6,
+        "cases": 6
+      },
+      {
+        "num": 3,
+        "den": 4,
+        "right": 12,
+        "cases": 12
+      },
+      {
+        "num": 4,
+        "den": 3,
+        "right": 12,
+        "cases": 12
+      }
+    ],
+    "push_ms_per_min": 38.0044,
+    "finish_ms_per_min": 428.7617333333333,
+    "analysis": {
+      "fingerprint": "e60e20b548f31954",
+      "sample_rate": 48000,
+      "channels": 1,
+      "frames": 4320000,
+      "duration_s": 90.0,
+      "peaks": {
+        "sample_rate": 48000,
+        "hop": 480,
+        "points_per_second": 100.0,
+        "values": []
+      },
+      "tempo": {
+        "bpm": 124.0,
+        "confidence": 0.22077105939388275,
+        "grid": {
+          "first_beat": 0.3751978278160095,
+          "bpm": 124.0,
+          "bar_beat": 0
+        },
+        "alternatives": [
+          {
+            "bpm": 62.0,
+            "num": 1,
+            "den": 2,
+            "phase": 1,
+            "grid": {
+              "first_beat": 0.859068795557945,
+              "bpm": 62.0,
+              "bar_beat": 0
+            }
+          },
+          {
+            "bpm": 82.66666666666667,
+            "num": 2,
+            "den": 3,
+            "phase": 0,
+            "grid": {
+              "first_beat": 0.3751978278160095,
+              "bpm": 82.66666666666667,
+              "bar_beat": 0
+            }
+          },
+          {
+            "bpm": 186.0,
+            "num": 3,
+            "den": 2,
+            "phase": 1,
+            "grid": {
+              "first_beat": 0.2139075052353644,
+              "bpm": 186.0,
+              "bar_beat": 2
+            }
+          },
+          {
+            "bpm": 93.0,
+            "num": 3,
+            "den": 4,
+            "phase": 3,
+            "grid": {
+              "first_beat": 0.5364881503966548,
+              "bpm": 93.0,
+              "bar_beat": 2
+            }
+          },
+          {
+            "bpm": 165.33333333333334,
+            "num": 4,
+            "den": 3,
+            "phase": 0,
+            "grid": {
+              "first_beat": 0.012294602009557953,
+              "bpm": 165.33333333333334,
+              "bar_beat": 1
+            }
+          }
+        ]
+      },
+      "key": {
+        "tonic": 9,
+        "minor": true,
+        "name": "Am",
+        "confidence": 0.7178268432617188,
+        "clarity": 0.6322977542877197
+      }
+    }
+  },
+  {
+    "id": "t11_silence_128_C",
+    "sample_rate": 48000,
+    "true_bpm": 128.0,
+    "bpm": 128.0,
+    "tempo": {
+      "err_bpm": 0.0,
+      "class": "ok"
+    },
+    "fix": null,
+    "no_move_ms": null,
+    "grid": {
+      "first_ms": 5.283442497253432,
+      "first_index": 0,
+      "median_ms": 5.283442497251656,
+      "max_abs_ms": 5.283442497258761,
+      "f_measure": 1.0,
+      "n_est": 190
+    },
+    "first_beat_ok": true,
+    "bars_ok": true,
+    "true_key": "C",
+    "key": "C",
+    "key_confidence": 0.7924324870109558,
+    "relation": "exact",
+    "fingerprint": "45bcc8ab515f32b0",
+    "points": 9000,
+    "phase_sim": [
+      {
+        "num": 1,
+        "den": 2,
+        "right": 2,
+        "cases": 2
+      },
+      {
+        "num": 2,
+        "den": 3,
+        "right": 6,
+        "cases": 6
+      },
+      {
+        "num": 3,
+        "den": 2,
+        "right": 6,
+        "cases": 6
+      },
+      {
+        "num": 3,
+        "den": 4,
+        "right": 12,
+        "cases": 12
+      },
+      {
+        "num": 4,
+        "den": 3,
+        "right": 12,
+        "cases": 12
+      }
+    ],
+    "push_ms_per_min": 36.0662,
+    "finish_ms_per_min": 412.5276666666667,
+    "analysis": {
+      "fingerprint": "45bcc8ab515f32b0",
+      "sample_rate": 48000,
+      "channels": 1,
+      "frames": 4320000,
+      "duration_s": 90.0,
+      "peaks": {
+        "sample_rate": 48000,
+        "hop": 480,
+        "points_per_second": 100.0,
+        "values": []
+      },
+      "tempo": {
+        "bpm": 128.0,
+        "confidence": 0.16440065205097198,
+        "grid": {
+          "first_beat": 0.3017834424972534,
+          "bpm": 128.0,
+          "bar_beat": 2
+        },
+        "alternatives": [
+          {
+            "bpm": 64.0,
+            "num": 1,
+            "den": 2,
+            "phase": 1,
+            "grid": {
+              "first_beat": 0.7705334424972534,
+              "bpm": 64.0,
+              "bar_beat": 1
+            }
+          },
+          {
+            "bpm": 85.33333333333333,
+            "num": 2,
+            "den": 3,
+            "phase": 0,
+            "grid": {
+              "first_beat": 0.5361584424972534,
+              "bpm": 85.33333333333333,
+              "bar_beat": 1
+            }
+          },
+          {
+            "bpm": 192.0,
+            "num": 3,
+            "den": 2,
+            "phase": 1,
+            "grid": {
+              "first_beat": 0.14553344249725342,
+              "bpm": 192.0,
+              "bar_beat": 1
+            }
+          },
+          {
+            "bpm": 96.0,
+            "num": 3,
+            "den": 4,
+            "phase": 3,
+            "grid": {
+              "first_beat": 0.14553344249725342,
+              "bpm": 96.0,
+              "bar_beat": 0
+            }
+          },
+          {
+            "bpm": 170.66666666666666,
+            "num": 4,
+            "den": 3,
+            "phase": 0,
+            "grid": {
+              "first_beat": 0.18459594249725342,
+              "bpm": 170.66666666666666,
+              "bar_beat": 3
+            }
+          }
+        ]
+      },
+      "key": {
+        "tonic": 0,
+        "minor": false,
+        "name": "C",
+        "confidence": 0.7924324870109558,
+        "clarity": 0.6244592666625977
+      }
+    }
+  },
+  {
+    "id": "t12_techno_132_Gm",
+    "sample_rate": 48000,
+    "true_bpm": 132.0,
+    "bpm": 132.0,
+    "tempo": {
+      "err_bpm": 0.0,
+      "class": "ok"
+    },
+    "fix": null,
+    "no_move_ms": null,
+    "grid": {
+      "first_ms": 4.646372795104978,
+      "first_index": 0,
+      "median_ms": 4.646372795107823,
+      "max_abs_ms": 4.646372795107823,
+      "f_measure": 1.0,
+      "n_est": 198
+    },
+    "first_beat_ok": true,
+    "bars_ok": true,
+    "true_key": "Gm",
+    "key": "Gm",
+    "key_confidence": 0.7336798906326294,
+    "relation": "exact",
+    "fingerprint": "b1a0c2e6c7d47780",
+    "points": 9000,
+    "phase_sim": [
+      {
+        "num": 1,
+        "den": 2,
+        "right": 2,
+        "cases": 2
+      },
+      {
+        "num": 2,
+        "den": 3,
+        "right": 6,
+        "cases": 6
+      },
+      {
+        "num": 3,
+        "den": 2,
+        "right": 6,
+        "cases": 6
+      },
+      {
+        "num": 3,
+        "den": 4,
+        "right": 12,
+        "cases": 12
+      },
+      {
+        "num": 4,
+        "den": 3,
+        "right": 12,
+        "cases": 12
+      }
+    ],
+    "push_ms_per_min": 35.88053333333334,
+    "finish_ms_per_min": 434.5138666666667,
+    "analysis": {
+      "fingerprint": "b1a0c2e6c7d47780",
+      "sample_rate": 48000,
+      "channels": 1,
+      "frames": 4320000,
+      "duration_s": 90.0,
+      "peaks": {
+        "sample_rate": 48000,
+        "hop": 480,
+        "points_per_second": 100.0,
+        "values": []
+      },
+      "tempo": {
+        "bpm": 132.0,
+        "confidence": 0.23683540523052216,
+        "grid": {
+          "first_beat": 0.05464637279510498,
+          "bpm": 132.0,
+          "bar_beat": 0
+        },
+        "alternatives": [
+          {
+            "bpm": 66.0,
+            "num": 1,
+            "den": 2,
+            "phase": 1,
+            "grid": {
+              "first_beat": 0.5091918273405596,
+              "bpm": 66.0,
+              "bar_beat": 0
+            }
+          },
+          {
+            "bpm": 88.0,
+            "num": 2,
+            "den": 3,
+            "phase": 0,
+            "grid": {
+              "first_beat": 0.05464637279510498,
+              "bpm": 88.0,
+              "bar_beat": 0
+            }
+          },
+          {
+            "bpm": 198.0,
+            "num": 3,
+            "den": 2,
+            "phase": 1,
+            "grid": {
+              "first_beat": 0.20616152431025653,
+              "bpm": 198.0,
+              "bar_beat": 1
+            }
+          },
+          {
+            "bpm": 99.0,
+            "num": 3,
+            "den": 4,
+            "phase": 3,
+            "grid": {
+              "first_beat": 0.20616152431025636,
+              "bpm": 99.0,
+              "bar_beat": 2
+            }
+          },
+          {
+            "bpm": 176.0,
+            "num": 4,
+            "den": 3,
+            "phase": 0,
+            "grid": {
+              "first_beat": 0.05464637279510498,
+              "bpm": 176.0,
+              "bar_beat": 0
+            }
+          }
+        ]
+      },
+      "key": {
+        "tonic": 7,
+        "minor": true,
+        "name": "Gm",
+        "confidence": 0.7336798906326294,
+        "clarity": 0.6717158555984497
+      }
+    }
+  },
+  {
+    "id": "t13_trance_140_F#",
+    "sample_rate": 48000,
+    "true_bpm": 140.0,
+    "bpm": 140.0,
+    "tempo": {
+      "err_bpm": 0.0,
+      "class": "ok"
+    },
+    "fix": null,
+    "no_move_ms": null,
+    "grid": {
+      "first_ms": 5.3058147430419815,
+      "first_index": 0,
+      "median_ms": 5.30581474303915,
+      "max_abs_ms": 5.305814743053361,
+      "f_measure": 1.0,
+      "n_est": 210
+    },
+    "first_beat_ok": true,
+    "bars_ok": true,
+    "true_key": "F#",
+    "key": "F#",
+    "key_confidence": 0.7900323867797852,
+    "relation": "exact",
+    "fingerprint": "75af0e5f080a8e03",
+    "points": 9000,
+    "phase_sim": [
+      {
+        "num": 1,
+        "den": 2,
+        "right": 2,
+        "cases": 2
+      },
+      {
+        "num": 2,
+        "den": 3,
+        "right": 6,
+        "cases": 6
+      },
+      {
+        "num": 3,
+        "den": 2,
+        "right": 6,
+        "cases": 6
+      },
+      {
+        "num": 3,
+        "den": 4,
+        "right": 12,
+        "cases": 12
+      },
+      {
+        "num": 4,
+        "den": 3,
+        "right": 12,
+        "cases": 12
+      }
+    ],
+    "push_ms_per_min": 38.110800000000005,
+    "finish_ms_per_min": 743.3392,
+    "analysis": {
+      "fingerprint": "75af0e5f080a8e03",
+      "sample_rate": 48000,
+      "channels": 1,
+      "frames": 4320000,
+      "duration_s": 90.0,
+      "peaks": {
+        "sample_rate": 48000,
+        "hop": 480,
+        "points_per_second": 100.0,
+        "values": []
+      },
+      "tempo": {
+        "bpm": 140.0,
+        "confidence": 0.050712790340185165,
+        "grid": {
+          "first_beat": 0.205305814743042,
+          "bpm": 140.0,
+          "bar_beat": 0
+        },
+        "alternatives": [
+          {
+            "bpm": 70.0,
+            "num": 1,
+            "den": 2,
+            "phase": 1,
+            "grid": {
+              "first_beat": 0.6338772433144706,
+              "bpm": 70.0,
+              "bar_beat": 0
+            }
+          },
+          {
+            "bpm": 93.33333333333333,
+            "num": 2,
+            "den": 3,
+            "phase": 0,
+            "grid": {
+              "first_beat": 0.205305814743042,
+              "bpm": 93.33333333333333,
+              "bar_beat": 0
+            }
+          },
+          {
+            "bpm": 210.0,
+            "num": 3,
+            "den": 2,
+            "phase": 1,
+            "grid": {
+              "first_beat": 0.0624486718858992,
+              "bpm": 210.0,
+              "bar_beat": 2
+            }
+          },
+          {
+            "bpm": 105.0,
+            "num": 3,
+            "den": 4,
+            "phase": 3,
+            "grid": {
+              "first_beat": 0.3481629576001848,
+              "bpm": 105.0,
+              "bar_beat": 2
+            }
+          },
+          {
+            "bpm": 186.66666666666666,
+            "num": 4,
+            "den": 3,
+            "phase": 0,
+            "grid": {
+              "first_beat": 0.205305814743042,
+              "bpm": 186.66666666666666,
+              "bar_beat": 0
+            }
+          }
+        ]
+      },
+      "key": {
+        "tonic": 6,
+        "minor": false,
+        "name": "F#",
+        "confidence": 0.7900323867797852,
+        "clarity": 0.6460874676704407
+      }
+    }
+  },
+  {
+    "id": "t14_back_150_G#m",
+    "sample_rate": 48000,
+    "true_bpm": 150.0,
+    "bpm": 150.0,
+    "tempo": {
+      "err_bpm": 0.0,
+      "class": "ok"
+    },
+    "fix": null,
+    "no_move_ms": null,
+    "grid": {
+      "first_ms": 2.3333251476287953,
+      "first_index": 0,
+      "median_ms": 2.3333251476316264,
+      "max_abs_ms": 2.3333251476316264,
+      "f_measure": 1.0,
+      "n_est": 225
+    },
+    "first_beat_ok": true,
+    "bars_ok": true,
+    "true_key": "G#m",
+    "key": "G#m",
+    "key_confidence": 0.7732750177383423,
+    "relation": "exact",
+    "fingerprint": "11852c2dd6ac9e82",
+    "points": 9000,
+    "phase_sim": [
+      {
+        "num": 1,
+        "den": 2,
+        "right": 2,
+        "cases": 2
+      },
+      {
+        "num": 2,
+        "den": 3,
+        "right": 6,
+        "cases": 6
+      },
+      {
+        "num": 3,
+        "den": 2,
+        "right": 6,
+        "cases": 6
+      },
+      {
+        "num": 3,
+        "den": 4,
+        "right": 12,
+        "cases": 12
+      },
+      {
+        "num": 4,
+        "den": 3,
+        "right": 12,
+        "cases": 12
+      }
+    ],
+    "push_ms_per_min": 36.0364,
+    "finish_ms_per_min": 423.2927333333333,
+    "analysis": {
+      "fingerprint": "11852c2dd6ac9e82",
+      "sample_rate": 48000,
+      "channels": 1,
+      "frames": 4320000,
+      "duration_s": 90.0,
+      "peaks": {
+        "sample_rate": 48000,
+        "hop": 480,
+        "points_per_second": 100.0,
+        "values": []
+      },
+      "tempo": {
+        "bpm": 150.0,
+        "confidence": 0.37439262866973877,
+        "grid": {
+          "first_beat": 0.3023333251476288,
+          "bpm": 150.0,
+          "bar_beat": 0
+        },
+        "alternatives": [
+          {
+            "bpm": 75.0,
+            "num": 1,
+            "den": 2,
+            "phase": 0,
+            "grid": {
+              "first_beat": 0.3023333251476288,
+              "bpm": 75.0,
+              "bar_beat": 0
+            }
+          },
+          {
+            "bpm": 100.0,
+            "num": 2,
+            "den": 3,
+            "phase": 2,
+            "grid": {
+              "first_beat": 0.5023333251476289,
+              "bpm": 100.0,
+              "bar_beat": 1
+            }
+          },
+          {
+            "bpm": 225.0,
+            "num": 3,
+            "den": 2,
+            "phase": 0,
+            "grid": {
+              "first_beat": 0.03566665848096212,
+              "bpm": 225.0,
+              "bar_beat": 1
+            }
+          },
+          {
+            "bpm": 112.5,
+            "num": 3,
+            "den": 4,
+            "phase": 0,
+            "grid": {
+              "first_beat": 0.3023333251476288,
+              "bpm": 112.5,
+              "bar_beat": 0
+            }
+          },
+          {
+            "bpm": 200.0,
+            "num": 4,
+            "den": 3,
+            "phase": 2,
+            "grid": {
+              "first_beat": 0.20233332514762892,
+              "bpm": 200.0,
+              "bar_beat": 3
+            }
+          }
+        ]
+      },
+      "key": {
+        "tonic": 8,
+        "minor": true,
+        "name": "G#m",
+        "confidence": 0.7732750177383423,
+        "clarity": 0.6754953861236572
+      }
+    }
+  },
+  {
+    "id": "t15_fast_165_B",
+    "sample_rate": 48000,
+    "true_bpm": 165.0,
+    "bpm": 165.0,
+    "tempo": {
+      "err_bpm": 0.0,
+      "class": "ok"
+    },
+    "fix": null,
+    "no_move_ms": null,
+    "grid": {
+      "first_ms": 2.535691857337957,
+      "first_index": 0,
+      "median_ms": 2.5356918573393727,
+      "max_abs_ms": 2.5356918573393727,
+      "f_measure": 1.0,
+      "n_est": 248
+    },
+    "first_beat_ok": true,
+    "bars_ok": true,
+    "true_key": "B",
+    "key": "B",
+    "key_confidence": 0.8017444610595703,
+    "relation": "exact",
+    "fingerprint": "defa4d0a82557640",
+    "points": 9000,
+    "phase_sim": [
+      {
+        "num": 1,
+        "den": 2,
+        "right": 2,
+        "cases": 2
+      },
+      {
+        "num": 2,
+        "den": 3,
+        "right": 6,
+        "cases": 6
+      },
+      {
+        "num": 3,
+        "den": 2,
+        "right": 6,
+        "cases": 6
+      },
+      {
+        "num": 3,
+        "den": 4,
+        "right": 12,
+        "cases": 12
+      },
+      {
+        "num": 4,
+        "den": 3,
+        "right": 12,
+        "cases": 12
+      }
+    ],
+    "push_ms_per_min": 36.19493333333333,
+    "finish_ms_per_min": 429.0796666666667,
+    "analysis": {
+      "fingerprint": "defa4d0a82557640",
+      "sample_rate": 48000,
+      "channels": 1,
+      "frames": 4320000,
+      "duration_s": 90.0,
+      "peaks": {
+        "sample_rate": 48000,
+        "hop": 480,
+        "points_per_second": 100.0,
+        "values": []
+      },
+      "tempo": {
+        "bpm": 165.0,
+        "confidence": 0.1938999444246292,
+        "grid": {
+          "first_beat": 0.15253569185733795,
+          "bpm": 165.0,
+          "bar_beat": 0
+        },
+        "alternatives": [
+          {
+            "bpm": 82.5,
+            "num": 1,
+            "den": 2,
+            "phase": 1,
+            "grid": {
+              "first_beat": 0.5161720554937016,
+              "bpm": 82.5,
+              "bar_beat": 0
+            }
+          },
+          {
+            "bpm": 110.0,
+            "num": 2,
+            "den": 3,
+            "phase": 0,
+            "grid": {
+              "first_beat": 0.15253569185733795,
+              "bpm": 110.0,
+              "bar_beat": 0
+            }
+          },
+          {
+            "bpm": 123.75,
+            "num": 3,
+            "den": 4,
+            "phase": 3,
+            "grid": {
+              "first_beat": 0.27374781306945906,
+              "bpm": 123.75,
+              "bar_beat": 2
+            }
+          },
+          {
+            "bpm": 220.0,
+            "num": 4,
+            "den": 3,
+            "phase": 1,
+            "grid": {
+              "first_beat": 0.2434447827664289,
+              "bpm": 220.0,
+              "bar_beat": 1
+            }
+          }
+        ]
+      },
+      "key": {
+        "tonic": 11,
+        "minor": false,
+        "name": "B",
+        "confidence": 0.8017444610595703,
+        "clarity": 0.6182187795639038
+      }
+    }
+  },
+  {
+    "id": "t16_dnb_174_Fm",
+    "sample_rate": 48000,
+    "true_bpm": 174.0,
+    "bpm": 174.0,
+    "tempo": {
+      "err_bpm": 0.0,
+      "class": "ok"
+    },
+    "fix": null,
+    "no_move_ms": null,
+    "grid": {
+      "first_ms": -0.7467064261436479,
+      "first_index": 0,
+      "median_ms": -0.7467064261419409,
+      "max_abs_ms": 0.7467064261437173,
+      "f_measure": 1.0,
+      "n_est": 261
+    },
+    "first_beat_ok": true,
+    "bars_ok": true,
+    "true_key": "Fm",
+    "key": "Fm",
+    "key_confidence": 0.7026786208152771,
+    "relation": "exact",
+    "fingerprint": "ebcf82c3b04381a4",
+    "points": 9000,
+    "phase_sim": [
+      {
+        "num": 1,
+        "den": 2,
+        "right": 2,
+        "cases": 2
+      },
+      {
+        "num": 2,
+        "den": 3,
+        "right": 6,
+        "cases": 6
+      },
+      {
+        "num": 3,
+        "den": 2,
+        "right": 6,
+        "cases": 6
+      },
+      {
+        "num": 3,
+        "den": 4,
+        "right": 12,
+        "cases": 12
+      },
+      {
+        "num": 4,
+        "den": 3,
+        "right": 12,
+        "cases": 12
+      }
+    ],
+    "push_ms_per_min": 36.32246666666667,
+    "finish_ms_per_min": 724.9221333333335,
+    "analysis": {
+      "fingerprint": "ebcf82c3b04381a4",
+      "sample_rate": 48000,
+      "channels": 1,
+      "frames": 4320000,
+      "duration_s": 90.0,
+      "peaks": {
+        "sample_rate": 48000,
+        "hop": 480,
+        "points_per_second": 100.0,
+        "values": []
+      },
+      "tempo": {
+        "bpm": 174.0,
+        "confidence": 0.6644856929779053,
+        "grid": {
+          "first_beat": 0.07925329357385635,
+          "bpm": 174.0,
+          "bar_beat": 0
+        },
+        "alternatives": [
+          {
+            "bpm": 87.0,
+            "num": 1,
+            "den": 2,
+            "phase": 1,
+            "grid": {
+              "first_beat": 0.42408087978075293,
+              "bpm": 87.0,
+              "bar_beat": 0
+            }
+          },
+          {
+            "bpm": 116.0,
+            "num": 2,
+            "den": 3,
+            "phase": 1,
+            "grid": {
+              "first_beat": 0.42408087978075293,
+              "bpm": 116.0,
+              "bar_beat": 0
+            }
+          },
+          {
+            "bpm": 130.5,
+            "num": 3,
+            "den": 4,
+            "phase": 3,
+            "grid": {
+              "first_beat": 0.19419582230948862,
+              "bpm": 130.5,
+              "bar_beat": 2
+            }
+          },
+          {
+            "bpm": 232.0,
+            "num": 4,
+            "den": 3,
+            "phase": 0,
+            "grid": {
+              "first_beat": 0.07925329357385635,
+              "bpm": 232.0,
+              "bar_beat": 0
+            }
+          }
+        ]
+      },
+      "key": {
+        "tonic": 5,
+        "minor": true,
+        "name": "Fm",
+        "confidence": 0.7026786208152771,
+        "clarity": 0.6094701290130615
+      }
+    }
+  },
+  {
+    "id": "t17_top_175_Db",
+    "sample_rate": 48000,
+    "true_bpm": 175.0,
+    "bpm": 174.99874877929688,
+    "tempo": {
+      "err_bpm": -0.001251220703125,
+      "class": "ok"
+    },
+    "fix": null,
+    "no_move_ms": null,
+    "grid": {
+      "first_ms": 3.996467590332009,
+      "first_index": 0,
+      "median_ms": 4.316373815743901,
+      "max_abs_ms": 4.636280041168561,
+      "f_measure": 1.0,
+      "n_est": 262
+    },
+    "first_beat_ok": true,
+    "bars_ok": true,
+    "true_key": "Db",
+    "key": "Db",
+    "key_confidence": 0.7538127899169922,
+    "relation": "exact",
+    "fingerprint": "d4b9f4610eb2d88b",
+    "points": 9000,
+    "phase_sim": [
+      {
+        "num": 1,
+        "den": 2,
+        "right": 2,
+        "cases": 2
+      },
+      {
+        "num": 2,
+        "den": 3,
+        "right": 6,
+        "cases": 6
+      },
+      {
+        "num": 3,
+        "den": 2,
+        "right": 6,
+        "cases": 6
+      },
+      {
+        "num": 3,
+        "den": 4,
+        "right": 12,
+        "cases": 12
+      },
+      {
+        "num": 4,
+        "den": 3,
+        "right": 12,
+        "cases": 12
+      }
+    ],
+    "push_ms_per_min": 36.663866666666664,
+    "finish_ms_per_min": 761.8721999999999,
+    "analysis": {
+      "fingerprint": "d4b9f4610eb2d88b",
+      "sample_rate": 48000,
+      "channels": 1,
+      "frames": 4320000,
+      "duration_s": 90.0,
+      "peaks": {
+        "sample_rate": 48000,
+        "hop": 480,
+        "points_per_second": 100.0,
+        "values": []
+      },
+      "tempo": {
+        "bpm": 174.99874877929688,
+        "confidence": 0.6647747159004211,
+        "grid": {
+          "first_beat": 0.061136873344488696,
+          "bpm": 174.99874877929688,
+          "bar_beat": 1
+        },
+        "alternatives": [
+          {
+            "bpm": 87.49937438964844,
+            "num": 1,
+            "den": 2,
+            "phase": 1,
+            "grid": {
+              "first_beat": 0.061136873344488696,
+              "bpm": 87.49937438964844,
+              "bar_beat": 1
+            }
+          },
+          {
+            "bpm": 116.66583251953125,
+            "num": 2,
+            "den": 3,
+            "phase": 0,
+            "grid": {
+              "first_beat": 0.40399646759033203,
+              "bpm": 116.66583251953125,
+              "bar_beat": 0
+            }
+          },
+          {
+            "bpm": 131.24906158447266,
+            "num": 3,
+            "den": 4,
+            "phase": 3,
+            "grid": {
+              "first_beat": 0.061136873344488585,
+              "bpm": 131.24906158447266,
+              "bar_beat": 3
+            }
+          },
+          {
+            "bpm": 233.3316650390625,
+            "num": 4,
+            "den": 3,
+            "phase": 0,
+            "grid": {
+              "first_beat": 0.1468517719059495,
+              "bpm": 233.3316650390625,
+              "bar_beat": 1
+            }
+          }
+        ]
+      },
+      "key": {
+        "tonic": 1,
+        "minor": false,
+        "name": "Db",
+        "confidence": 0.7538127899169922,
+        "clarity": 0.6643824577331543
+      }
+    }
+  },
+  {
+    "id": "t18_brightbass_105.5_Dm",
+    "sample_rate": 48000,
+    "true_bpm": 105.5,
+    "bpm": 72.52674865722656,
+    "tempo": {
+      "err_bpm": -32.97325134277344,
+      "class": "third"
+    },
+    "fix": {
+      "bpm": 108.79012298583984,
+      "num": 3,
+      "den": 2,
+      "phase": 1,
+      "grid": {
+        "first_beat": 0.15017702654385157,
+        "bpm": 108.79012298583984,
+        "bar_beat": 2
+      }
+    },
+    "no_move_ms": 284.1989048805118,
+    "grid": {
+      "first_ms": -269.8229734561484,
+      "first_index": 0,
+      "median_ms": 7.631629573221943,
+      "max_abs_ms": 283.9567159302163,
+      "f_measure": 0.24922118380062305,
+      "n_est": 163
+    },
+    "first_beat_ok": false,
+    "bars_ok": false,
+    "true_key": "Dm",
+    "key": "Dm",
+    "key_confidence": 0.7683238983154297,
+    "relation": "exact",
+    "fingerprint": "b8ad3c345ebb784d",
+    "points": 9000,
+    "phase_sim": [],
+    "push_ms_per_min": 36.44573333333333,
+    "finish_ms_per_min": 715.0425333333333,
+    "analysis": {
+      "fingerprint": "b8ad3c345ebb784d",
+      "sample_rate": 48000,
+      "channels": 1,
+      "frames": 4320000,
+      "duration_s": 90.0,
+      "peaks": {
+        "sample_rate": 48000,
+        "hop": 480,
+        "points_per_second": 100.0,
+        "values": []
+      },
+      "tempo": {
+        "bpm": 72.52674865722656,
+        "confidence": 0.3245547115802765,
+        "grid": {
+          "first_beat": 0.42593735456466675,
+          "bpm": 72.52674865722656,
+          "bar_beat": 0
+        },
+        "alternatives": [
+          {
+            "bpm": 145.05349731445312,
+            "num": 2,
+            "den": 1,
+            "phase": 0,
+            "grid": {
+              "first_beat": 0.012296862533444253,
+              "bpm": 145.05349731445312,
+              "bar_beat": 1
+            }
+          },
+          {
+            "bpm": 48.351165771484375,
+            "num": 2,
+            "den": 3,
+            "phase": 1,
+            "grid": {
+              "first_beat": 0.012296862533444086,
+              "bpm": 48.351165771484375,
+              "bar_beat": 1
+            }
+          },
+          {
+            "bpm": 108.79012298583984,
+            "num": 3,
+            "den": 2,
+            "phase": 1,
+            "grid": {
+              "first_beat": 0.15017702654385157,
+              "bpm": 108.79012298583984,
+              "bar_beat": 2
+            }
+          },
+          {
+            "bpm": 54.39506149291992,
+            "num": 3,
+            "den": 4,
+            "phase": 0,
+            "grid": {
+              "first_beat": 0.42593735456466675,
+              "bpm": 54.39506149291992,
+              "bar_beat": 0
+            }
+          },
+          {
+            "bpm": 96.70233154296875,
+            "num": 4,
+            "den": 3,
+            "phase": 0,
+            "grid": {
+              "first_beat": 0.42593735456466675,
+              "bpm": 96.70233154296875,
+              "bar_beat": 0
+            }
+          }
+        ]
+      },
+      "key": {
+        "tonic": 2,
+        "minor": true,
+        "name": "Dm",
+        "confidence": 0.7683238983154297,
+        "clarity": 0.6465247869491577
+      }
+    }
+  },
+  {
+    "id": "t19_brightbass_174_Fm",
+    "sample_rate": 48000,
+    "true_bpm": 174.0,
+    "bpm": 174.0,
+    "tempo": {
+      "err_bpm": 0.0,
+      "class": "ok"
+    },
+    "fix": null,
+    "no_move_ms": null,
+    "grid": {
+      "first_ms": -1.2629497051239031,
+      "first_index": 0,
+      "median_ms": -1.262949705122196,
+      "max_abs_ms": 1.2629497051239724,
+      "f_measure": 1.0,
+      "n_est": 261
+    },
+    "first_beat_ok": true,
+    "bars_ok": true,
+    "true_key": "Fm",
+    "key": "Fm",
+    "key_confidence": 0.7401199340820312,
+    "relation": "exact",
+    "fingerprint": "6d2102aba1251796",
+    "points": 9000,
+    "phase_sim": [
+      {
+        "num": 1,
+        "den": 2,
+        "right": 2,
+        "cases": 2
+      },
+      {
+        "num": 2,
+        "den": 3,
+        "right": 6,
+        "cases": 6
+      },
+      {
+        "num": 3,
+        "den": 2,
+        "right": 6,
+        "cases": 6
+      },
+      {
+        "num": 3,
+        "den": 4,
+        "right": 12,
+        "cases": 12
+      },
+      {
+        "num": 4,
+        "den": 3,
+        "right": 12,
+        "cases": 12
+      }
+    ],
+    "push_ms_per_min": 35.6744,
+    "finish_ms_per_min": 713.6905333333334,
+    "analysis": {
+      "fingerprint": "6d2102aba1251796",
+      "sample_rate": 48000,
+      "channels": 1,
+      "frames": 4320000,
+      "duration_s": 90.0,
+      "peaks": {
+        "sample_rate": 48000,
+        "hop": 480,
+        "points_per_second": 100.0,
+        "values": []
+      },
+      "tempo": {
+        "bpm": 174.0,
+        "confidence": 0.664356529712677,
+        "grid": {
+          "first_beat": 0.0787370502948761,
+          "bpm": 174.0,
+          "bar_beat": 0
+        },
+        "alternatives": [
+          {
+            "bpm": 87.0,
+            "num": 1,
+            "den": 2,
+            "phase": 1,
+            "grid": {
+              "first_beat": 0.4235646365017727,
+              "bpm": 87.0,
+              "bar_beat": 0
+            }
+          },
+          {
+            "bpm": 116.0,
+            "num": 2,
+            "den": 3,
+            "phase": 0,
+            "grid": {
+              "first_beat": 0.0787370502948761,
+              "bpm": 116.0,
+              "bar_beat": 0
+            }
+          },
+          {
+            "bpm": 130.5,
+            "num": 3,
+            "den": 4,
+            "phase": 3,
+            "grid": {
+              "first_beat": 0.19367957903050836,
+              "bpm": 130.5,
+              "bar_beat": 2
+            }
+          },
+          {
+            "bpm": 232.0,
+            "num": 4,
+            "den": 3,
+            "phase": 0,
+            "grid": {
+              "first_beat": 0.0787370502948761,
+              "bpm": 232.0,
+              "bar_beat": 0
+            }
+          }
+        ]
+      },
+      "key": {
+        "tonic": 5,
+        "minor": true,
+        "name": "Fm",
+        "confidence": 0.7401199340820312,
+        "clarity": 0.625181257724762
+      }
+    }
+  }
+]

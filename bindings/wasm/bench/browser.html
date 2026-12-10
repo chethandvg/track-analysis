@@ -1,0 +1,88 @@
+<!doctype html>
+<!-- SPDX-License-Identifier: Apache-2.0 -->
+<!-- SPDX-FileCopyrightText: 2026 Chethan Dandebala Venkatarama -->
+<meta charset="utf-8">
+<title>Track analysis in a Web Worker</title>
+<p>Decodes each test track with the browser's own decoder and analyses it in worker.mjs. Results go to <code>window.results</code>; the title becomes "done" at the end, also after an error.</p>
+<script type="module">
+  const results = [];
+  try {
+    // Track names hold "#" (F#m), so every part of a path is encoded.
+    const url = (path) => "/target/test-set/" + path.split("/").map(encodeURIComponent).join("/");
+    // The 16-bit samples of a mono PCM WAV file, as stored.
+    const pcm16 = (bytes) => {
+      const v = new DataView(bytes);
+      for (let p = 12; p + 8 <= v.byteLength; ) {
+        const size = v.getUint32(p + 4, true);
+        const id = String.fromCharCode(v.getUint8(p), v.getUint8(p + 1), v.getUint8(p + 2), v.getUint8(p + 3));
+        if (id === "data") return new Int16Array(bytes.slice(p + 8, p + 8 + size));
+        p += 8 + size + (size % 2);
+      }
+      throw new Error("no data chunk");
+    };
+    const truth = await (await fetch(url("truth.json"))).json();
+    const worker = new Worker("/bindings/wasm/worker.mjs", { type: "module" });
+    const pending = new Map();
+    worker.onmessage = (e) => {
+      const { id, result, error } = e.data;
+      if (result || error) pending.get(id)(e.data);
+    };
+    worker.onerror = (e) => {
+      for (const resolve of pending.values()) resolve({ error: `worker: ${e.message}` });
+    };
+    let id = 0;
+    for (const [ri, sr] of truth.sample_rates.entries()) {
+      for (const t of truth.tracks) {
+        const row = { id: t.id, sample_rate: sr, error: null, analysis: null };
+        results.push(row);
+        try {
+          const response = await fetch(url(t.files[ri]));
+          if (!response.ok) throw new Error(`HTTP ${response.status} for ${t.files[ri]}`);
+          const bytes = await response.arrayBuffer();
+          const pcm = pcm16(bytes); // copied first: decoding detaches the bytes
+          const copy = bytes.slice(0);
+          const t0 = performance.now();
+          const buffer = await new OfflineAudioContext(1, 1, sr).decodeAudioData(bytes);
+          const t1 = performance.now();
+          // How the decoder's samples compare with the file's 16-bit values divided by 32768 (and
+          // by 32767), and whether a second decode of the same bytes gives the same samples.
+          const d = buffer.getChannelData(0);
+          const again = (await new OfflineAudioContext(1, 1, sr).decodeAudioData(copy)).getChannelData(0);
+          let maxDiff = 0;
+          let differing = 0;
+          let differing32767 = 0;
+          let redecodeDiffering = again.length === d.length ? 0 : -1;
+          for (let i = 0; i < Math.min(d.length, pcm.length); i++) {
+            const diff = Math.abs(d[i] - pcm[i] / 32768);
+            if (diff > 0) differing++;
+            if (diff > maxDiff) maxDiff = diff;
+            if (d[i] !== Math.fround(pcm[i] / 32767)) differing32767++;
+            if (redecodeDiffering >= 0 && again[i] !== d[i]) redecodeDiffering++;
+          }
+          row.decode_check = { frames: d.length, file_frames: pcm.length, differing, max_diff: maxDiff, differing32767, redecode_differing: redecodeDiffering };
+          const channels = Array.from({ length: buffer.numberOfChannels }, (_, c) => buffer.getChannelData(c).slice());
+          const answer = await new Promise((resolve) => {
+            pending.set(++id, resolve);
+            worker.postMessage({ id, sampleRate: buffer.sampleRate, channels }, channels.map((c) => c.buffer));
+          });
+          const t2 = performance.now();
+          const minutes = buffer.length / buffer.sampleRate / 60;
+          row.decoded_rate = buffer.sampleRate;
+          row.error = answer.error ?? null;
+          if (answer.result) {
+            row.analysis = { ...answer.result, peaks: { ...answer.result.peaks, values: Array.from(answer.result.peaks.values) } };
+          }
+          row.decode_ms_per_min = (t1 - t0) / minutes;
+          row.worker_ms_per_min = (t2 - t1) / minutes;
+        } catch (err) {
+          row.error = String(err?.message ?? err);
+        }
+      }
+    }
+    worker.terminate();
+  } catch (err) {
+    results.push({ id: "page", error: String(err?.message ?? err) });
+  }
+  window.results = results;
+  document.title = "done";
+</script>

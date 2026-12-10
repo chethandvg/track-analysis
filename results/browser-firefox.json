@@ -1,0 +1,1142 @@
+[
+ {
+  "id": "t01_slow_55_Eb",
+  "sample_rate": 44100,
+  "decoded_rate": 44100,
+  "error": null,
+  "decode_check": {
+   "frames": 3969000,
+   "file_frames": 3969000,
+   "differing": 2059244,
+   "max_diff": 0.000027179718017578125,
+   "differing32767": 1900378,
+   "redecode_differing": 0
+  },
+  "fingerprint": "19afaf4bd53e2d0c",
+  "bpm": 110,
+  "first_beat": 0.25897958874702454,
+  "key": "Eb",
+  "same": {
+   "bpm_diff": 0,
+   "first_beat_ms_diff": 0,
+   "phases": true,
+   "fingerprint": false,
+   "peaks": false,
+   "tempo": true,
+   "key": true,
+   "confidence_diff": 0.000010013580322265625
+  },
+  "decode_ms_per_min": 266.6666666666667,
+  "worker_ms_per_min": 2549.3333333333335
+ },
+ {
+  "id": "t02_slow_58_F#m",
+  "sample_rate": 44100,
+  "decoded_rate": 44100,
+  "error": null,
+  "decode_check": {
+   "frames": 3969000,
+   "file_frames": 3969000,
+   "differing": 2004163,
+   "max_diff": 0.000027179718017578125,
+   "differing32767": 1943621,
+   "redecode_differing": 0
+  },
+  "fingerprint": "4683e88c36a70f05",
+  "bpm": 58,
+  "first_beat": 0.6147061586380005,
+  "key": "F#m",
+  "same": {
+   "bpm_diff": 0,
+   "first_beat_ms_diff": 0,
+   "phases": true,
+   "fingerprint": false,
+   "peaks": false,
+   "tempo": true,
+   "key": true,
+   "confidence_diff": 0.000005185604095458984
+  },
+  "decode_ms_per_min": 148,
+  "worker_ms_per_min": 2204
+ },
+ {
+  "id": "t03_hiphop_70_Bm",
+  "sample_rate": 44100,
+  "decoded_rate": 44100,
+  "error": null,
+  "decode_check": {
+   "frames": 3969000,
+   "file_frames": 3969000,
+   "differing": 1943956,
+   "max_diff": 0.000026404857635498047,
+   "differing32767": 2020423,
+   "redecode_differing": 0
+  },
+  "fingerprint": "c11815856cee977c",
+  "bpm": 140,
+  "first_beat": 0.10525941848754883,
+  "key": "Bm",
+  "same": {
+   "bpm_diff": 0,
+   "first_beat_ms_diff": 0.00003725290298461914,
+   "phases": true,
+   "fingerprint": false,
+   "peaks": false,
+   "tempo": false,
+   "key": true,
+   "confidence_diff": 0.000004589557647705078
+  },
+  "decode_ms_per_min": 146.66666666666666,
+  "worker_ms_per_min": 2173.3333333333335
+ },
+ {
+  "id": "t04_harmony_80_E",
+  "sample_rate": 44100,
+  "decoded_rate": 44100,
+  "error": null,
+  "decode_check": {
+   "frames": 3969000,
+   "file_frames": 3969000,
+   "differing": 1954738,
+   "max_diff": 0.000027179718017578125,
+   "differing32767": 1997570,
+   "redecode_differing": 0
+  },
+  "fingerprint": "028d33539ef0efa8",
+  "bpm": 160,
+  "first_beat": 0.12639909982681274,
+  "key": "E",
+  "same": {
+   "bpm_diff": 0,
+   "first_beat_ms_diff": 0,
+   "phases": true,
+   "fingerprint": false,
+   "peaks": false,
+   "tempo": true,
+   "key": true,
+   "confidence_diff": 0.000007569789886474609
+  },
+  "decode_ms_per_min": 149.33333333333334,
+  "worker_ms_per_min": 2186
+ },
+ {
+  "id": "t05_boombap_88_Cm",
+  "sample_rate": 44100,
+  "decoded_rate": 44100,
+  "error": null,
+  "decode_check": {
+   "frames": 3969000,
+   "file_frames": 3969000,
+   "differing": 1990532,
+   "max_diff": 0.000027179718017578125,
+   "differing32767": 1966411,
+   "redecode_differing": 0
+  },
+  "fingerprint": "379a4f52b18c744b",
+  "bpm": 88,
+  "first_beat": 0.35007935762405396,
+  "key": "Cm",
+  "same": {
+   "bpm_diff": 0,
+   "first_beat_ms_diff": 0,
+   "phases": true,
+   "fingerprint": false,
+   "peaks": false,
+   "tempo": true,
+   "key": true,
+   "confidence_diff": 0.000014901161193847656
+  },
+  "decode_ms_per_min": 147.33333333333334,
+  "worker_ms_per_min": 2174.6666666666665
+ },
+ {
+  "id": "t06_swing_96_G",
+  "sample_rate": 44100,
+  "decoded_rate": 44100,
+  "error": null,
+  "decode_check": {
+   "frames": 3969000,
+   "file_frames": 3969000,
+   "differing": 2008758,
+   "max_diff": 0.000026166439056396484,
+   "differing32767": 1948595,
+   "redecode_differing": 0
+  },
+  "fingerprint": "41e0f4e85d752c4e",
+  "bpm": 96,
+  "first_beat": 0.3348594009876251,
+  "key": "G",
+  "same": {
+   "bpm_diff": 0,
+   "first_beat_ms_diff": 0,
+   "phases": true,
+   "fingerprint": false,
+   "peaks": false,
+   "tempo": true,
+   "key": true,
+   "confidence_diff": 4.172325134277344e-7
+  },
+  "decode_ms_per_min": 150,
+  "worker_ms_per_min": 1510.6666666666667
+ },
+ {
+  "id": "t07_drums_100",
+  "sample_rate": 44100,
+  "decoded_rate": 44100,
+  "error": null,
+  "decode_check": {
+   "frames": 3969000,
+   "file_frames": 3969000,
+   "differing": 1295841,
+   "max_diff": 0.000027179718017578125,
+   "differing32767": 1310560,
+   "redecode_differing": 0
+  },
+  "fingerprint": "29638a6a02986a96",
+  "bpm": 100,
+  "first_beat": 0.15109260380268097,
+  "key": "F#m",
+  "same": {
+   "bpm_diff": 0,
+   "first_beat_ms_diff": 0.000029802322387695312,
+   "phases": true,
+   "fingerprint": false,
+   "peaks": false,
+   "tempo": false,
+   "key": true,
+   "confidence_diff": 0.00021591782569885254
+  },
+  "decode_ms_per_min": 152.66666666666666,
+  "worker_ms_per_min": 2222.6666666666665
+ },
+ {
+  "id": "t08_frac_105.5_Dm",
+  "sample_rate": 44100,
+  "decoded_rate": 44100,
+  "error": null,
+  "decode_check": {
+   "frames": 3969000,
+   "file_frames": 3969000,
+   "differing": 1911228,
+   "max_diff": 0.000027179718017578125,
+   "differing32767": 2043291,
+   "redecode_differing": 0
+  },
+  "fingerprint": "f8cd112d41d1ee3e",
+  "bpm": 105.50127410888672,
+  "first_beat": 0.4197392463684082,
+  "key": "Dm",
+  "same": {
+   "bpm_diff": 0,
+   "first_beat_ms_diff": 0,
+   "phases": true,
+   "fingerprint": false,
+   "peaks": false,
+   "tempo": true,
+   "key": true,
+   "confidence_diff": 0.000007092952728271484
+  },
+  "decode_ms_per_min": 148.66666666666666,
+  "worker_ms_per_min": 2139.3333333333335
+ },
+ {
+  "id": "t09_intro_120_Bb",
+  "sample_rate": 44100,
+  "decoded_rate": 44100,
+  "error": null,
+  "decode_check": {
+   "frames": 3969000,
+   "file_frames": 3969000,
+   "differing": 1966995,
+   "max_diff": 0.000027179718017578125,
+   "differing32767": 1993657,
+   "redecode_differing": 0
+  },
+  "fingerprint": "d2b7a25cdcd7ecc5",
+  "bpm": 120,
+  "first_beat": 0.2086195945739746,
+  "key": "Bb",
+  "same": {
+   "bpm_diff": 0,
+   "first_beat_ms_diff": 0.00011920928955078125,
+   "phases": true,
+   "fingerprint": false,
+   "peaks": false,
+   "tempo": false,
+   "key": true,
+   "confidence_diff": 0.000015020370483398438
+  },
+  "decode_ms_per_min": 145.33333333333334,
+  "worker_ms_per_min": 2144
+ },
+ {
+  "id": "t10_house_124_Am",
+  "sample_rate": 44100,
+  "decoded_rate": 44100,
+  "error": null,
+  "decode_check": {
+   "frames": 3969000,
+   "file_frames": 3969000,
+   "differing": 1927391,
+   "max_diff": 0.000027179718017578125,
+   "differing32767": 2028569,
+   "redecode_differing": 0
+  },
+  "fingerprint": "986363d154d2fe49",
+  "bpm": 124,
+  "first_beat": 0.37086454033851624,
+  "key": "Am",
+  "same": {
+   "bpm_diff": 0,
+   "first_beat_ms_diff": 0,
+   "phases": true,
+   "fingerprint": false,
+   "peaks": false,
+   "tempo": true,
+   "key": true,
+   "confidence_diff": 0.00000762939453125
+  },
+  "decode_ms_per_min": 146.66666666666666,
+  "worker_ms_per_min": 1517.3333333333333
+ },
+ {
+  "id": "t11_silence_128_C",
+  "sample_rate": 44100,
+  "decoded_rate": 44100,
+  "error": null,
+  "decode_check": {
+   "frames": 3969000,
+   "file_frames": 3969000,
+   "differing": 1988721,
+   "max_diff": 0.000027179718017578125,
+   "differing32767": 1938843,
+   "redecode_differing": 0
+  },
+  "fingerprint": "02ca3555bb8b63ee",
+  "bpm": 128,
+  "first_beat": 0.2949376106262207,
+  "key": "C",
+  "same": {
+   "bpm_diff": 0,
+   "first_beat_ms_diff": 0,
+   "phases": true,
+   "fingerprint": false,
+   "peaks": false,
+   "tempo": true,
+   "key": true,
+   "confidence_diff": 0.000014066696166992188
+  },
+  "decode_ms_per_min": 149.33333333333334,
+  "worker_ms_per_min": 1497.3333333333333
+ },
+ {
+  "id": "t12_techno_132_Gm",
+  "sample_rate": 44100,
+  "decoded_rate": 44100,
+  "error": null,
+  "decode_check": {
+   "frames": 3969000,
+   "file_frames": 3969000,
+   "differing": 1975730,
+   "max_diff": 0.000027179718017578125,
+   "differing32767": 1990926,
+   "redecode_differing": 0
+  },
+  "fingerprint": "12e86eda34085171",
+  "bpm": 132,
+  "first_beat": 0.05095638334751129,
+  "key": "Gm",
+  "same": {
+   "bpm_diff": 0,
+   "first_beat_ms_diff": 0.00001862645149230957,
+   "phases": true,
+   "fingerprint": false,
+   "peaks": false,
+   "tempo": false,
+   "key": true,
+   "confidence_diff": 0.000007808208465576172
+  },
+  "decode_ms_per_min": 146.66666666666666,
+  "worker_ms_per_min": 1529.3333333333333
+ },
+ {
+  "id": "t13_trance_140_F#",
+  "sample_rate": 44100,
+  "decoded_rate": 44100,
+  "error": null,
+  "decode_check": {
+   "frames": 3969000,
+   "file_frames": 3969000,
+   "differing": 1986247,
+   "max_diff": 0.000027179718017578125,
+   "differing32767": 1975726,
+   "redecode_differing": 0
+  },
+  "fingerprint": "4f0ad566f8fafb1c",
+  "bpm": 140,
+  "first_beat": 0.1981486827135086,
+  "key": "F#",
+  "same": {
+   "bpm_diff": 0,
+   "first_beat_ms_diff": 0.000014901161193847656,
+   "phases": true,
+   "fingerprint": false,
+   "peaks": false,
+   "tempo": false,
+   "key": true,
+   "confidence_diff": 0.00001043081283569336
+  },
+  "decode_ms_per_min": 152,
+  "worker_ms_per_min": 2131.3333333333335
+ },
+ {
+  "id": "t14_back_150_G#m",
+  "sample_rate": 44100,
+  "decoded_rate": 44100,
+  "error": null,
+  "decode_check": {
+   "frames": 3969000,
+   "file_frames": 3969000,
+   "differing": 2076668,
+   "max_diff": 0.000027179718017578125,
+   "differing32767": 1882103,
+   "redecode_differing": 0
+  },
+  "fingerprint": "f7e67ffdd1e654ce",
+  "bpm": 150,
+  "first_beat": 0.30041947960853577,
+  "key": "G#m",
+  "same": {
+   "bpm_diff": 0,
+   "first_beat_ms_diff": 0,
+   "phases": true,
+   "fingerprint": false,
+   "peaks": false,
+   "tempo": true,
+   "key": true,
+   "confidence_diff": 0.000002562999725341797
+  },
+  "decode_ms_per_min": 141.33333333333334,
+  "worker_ms_per_min": 1498
+ },
+ {
+  "id": "t15_fast_165_B",
+  "sample_rate": 44100,
+  "decoded_rate": 44100,
+  "error": null,
+  "decode_check": {
+   "frames": 3969000,
+   "file_frames": 3969000,
+   "differing": 1967542,
+   "max_diff": 0.000027179718017578125,
+   "differing32767": 1996014,
+   "redecode_differing": 0
+  },
+  "fingerprint": "9945e8d2833c8793",
+  "bpm": 165,
+  "first_beat": 0.1511821150779724,
+  "key": "B",
+  "same": {
+   "bpm_diff": 0,
+   "first_beat_ms_diff": 0.00004470348358154297,
+   "phases": true,
+   "fingerprint": false,
+   "peaks": false,
+   "tempo": false,
+   "key": true,
+   "confidence_diff": 0.000006496906280517578
+  },
+  "decode_ms_per_min": 146.66666666666666,
+  "worker_ms_per_min": 1487.3333333333333
+ },
+ {
+  "id": "t16_dnb_174_Fm",
+  "sample_rate": 44100,
+  "decoded_rate": 44100,
+  "error": null,
+  "decode_check": {
+   "frames": 3969000,
+   "file_frames": 3969000,
+   "differing": 1978644,
+   "max_diff": 0.00002491474151611328,
+   "differing32767": 1987065,
+   "redecode_differing": 0
+  },
+  "fingerprint": "6224d10a290bc7b1",
+  "bpm": 174,
+  "first_beat": 0.0794399082660675,
+  "key": "Fm",
+  "same": {
+   "bpm_diff": 0,
+   "first_beat_ms_diff": 0,
+   "phases": true,
+   "fingerprint": false,
+   "peaks": false,
+   "tempo": true,
+   "key": true,
+   "confidence_diff": 0.000020503997802734375
+  },
+  "decode_ms_per_min": 147.33333333333334,
+  "worker_ms_per_min": 2172
+ },
+ {
+  "id": "t17_top_175_Db",
+  "sample_rate": 44100,
+  "decoded_rate": 44100,
+  "error": null,
+  "decode_check": {
+   "frames": 3969000,
+   "file_frames": 3969000,
+   "differing": 1995050,
+   "max_diff": 0.000027179718017578125,
+   "differing32767": 1960179,
+   "redecode_differing": 0
+  },
+  "fingerprint": "97706cba68658488",
+  "bpm": 174.9965057373047,
+  "first_beat": 0.06319408414756056,
+  "key": "Db",
+  "same": {
+   "bpm_diff": 0,
+   "first_beat_ms_diff": 0.000029802322387695312,
+   "phases": true,
+   "fingerprint": false,
+   "peaks": false,
+   "tempo": false,
+   "key": true,
+   "confidence_diff": 0.00002282857894897461
+  },
+  "decode_ms_per_min": 143.33333333333334,
+  "worker_ms_per_min": 2141.3333333333335
+ },
+ {
+  "id": "t18_brightbass_105.5_Dm",
+  "sample_rate": 44100,
+  "decoded_rate": 44100,
+  "error": null,
+  "decode_check": {
+   "frames": 3969000,
+   "file_frames": 3969000,
+   "differing": 1947819,
+   "max_diff": 0.000027179718017578125,
+   "differing32767": 2006812,
+   "redecode_differing": 0
+  },
+  "fingerprint": "3901bdfddb527eb2",
+  "bpm": 105.50127410888672,
+  "first_beat": 0.4197392463684082,
+  "key": "D",
+  "same": {
+   "bpm_diff": 0,
+   "first_beat_ms_diff": 0,
+   "phases": true,
+   "fingerprint": false,
+   "peaks": false,
+   "tempo": true,
+   "key": true,
+   "confidence_diff": 0.000024378299713134766
+  },
+  "decode_ms_per_min": 146,
+  "worker_ms_per_min": 2148.6666666666665
+ },
+ {
+  "id": "t19_brightbass_174_Fm",
+  "sample_rate": 44100,
+  "decoded_rate": 44100,
+  "error": null,
+  "decode_check": {
+   "frames": 3969000,
+   "file_frames": 3969000,
+   "differing": 1999720,
+   "max_diff": 0.00002485513687133789,
+   "differing32767": 1965953,
+   "redecode_differing": 0
+  },
+  "fingerprint": "bf08d28f82eee5e4",
+  "bpm": 174,
+  "first_beat": 0.0796961635351181,
+  "key": "F",
+  "same": {
+   "bpm_diff": 0,
+   "first_beat_ms_diff": 0.00014901161193847656,
+   "phases": true,
+   "fingerprint": false,
+   "peaks": false,
+   "tempo": false,
+   "key": true,
+   "confidence_diff": 0.000009357929229736328
+  },
+  "decode_ms_per_min": 154.66666666666666,
+  "worker_ms_per_min": 2153.3333333333335
+ },
+ {
+  "id": "t01_slow_55_Eb",
+  "sample_rate": 48000,
+  "decoded_rate": 48000,
+  "error": null,
+  "decode_check": {
+   "frames": 4320000,
+   "file_frames": 4320000,
+   "differing": 2200447,
+   "max_diff": 0.000027179718017578125,
+   "differing32767": 2109200,
+   "redecode_differing": 0
+  },
+  "fingerprint": "f1fcf32075c8a0d0",
+  "bpm": 110,
+  "first_beat": 0.2513333261013031,
+  "key": "Eb",
+  "same": {
+   "bpm_diff": 0,
+   "first_beat_ms_diff": 0,
+   "phases": true,
+   "fingerprint": false,
+   "peaks": false,
+   "tempo": true,
+   "key": true,
+   "confidence_diff": 0.0000040531158447265625
+  },
+  "decode_ms_per_min": 155.33333333333334,
+  "worker_ms_per_min": 2282
+ },
+ {
+  "id": "t02_slow_58_F#m",
+  "sample_rate": 48000,
+  "decoded_rate": 48000,
+  "error": null,
+  "decode_check": {
+   "frames": 4320000,
+   "file_frames": 4320000,
+   "differing": 2173590,
+   "max_diff": 0.000027179718017578125,
+   "differing32767": 2123297,
+   "redecode_differing": 0
+  },
+  "fingerprint": "c4e6b48e4297b7d0",
+  "bpm": 58,
+  "first_beat": 0.6189999580383301,
+  "key": "F#m",
+  "same": {
+   "bpm_diff": 0,
+   "first_beat_ms_diff": 0,
+   "phases": true,
+   "fingerprint": false,
+   "peaks": false,
+   "tempo": true,
+   "key": true,
+   "confidence_diff": 0.000009238719940185547
+  },
+  "decode_ms_per_min": 166,
+  "worker_ms_per_min": 2346.6666666666665
+ },
+ {
+  "id": "t03_hiphop_70_Bm",
+  "sample_rate": 48000,
+  "decoded_rate": 48000,
+  "error": null,
+  "decode_check": {
+   "frames": 4320000,
+   "file_frames": 4320000,
+   "differing": 2103945,
+   "max_diff": 0.000026941299438476562,
+   "differing32767": 2211140,
+   "redecode_differing": 0
+  },
+  "fingerprint": "cd99d17fcac6113a",
+  "bpm": 140,
+  "first_beat": 0.10199999809265137,
+  "key": "Bm",
+  "same": {
+   "bpm_diff": 0,
+   "first_beat_ms_diff": 0,
+   "phases": true,
+   "fingerprint": false,
+   "peaks": false,
+   "tempo": true,
+   "key": true,
+   "confidence_diff": 0.000006198883056640625
+  },
+  "decode_ms_per_min": 165.33333333333334,
+  "worker_ms_per_min": 2290
+ },
+ {
+  "id": "t04_harmony_80_E",
+  "sample_rate": 48000,
+  "decoded_rate": 48000,
+  "error": null,
+  "decode_check": {
+   "frames": 4320000,
+   "file_frames": 4320000,
+   "differing": 2123248,
+   "max_diff": 0.000027179718017578125,
+   "differing32767": 2178518,
+   "redecode_differing": 0
+  },
+  "fingerprint": "3de0285d82663a1c",
+  "bpm": 160,
+  "first_beat": 0.1294669508934021,
+  "key": "E",
+  "same": {
+   "bpm_diff": 0,
+   "first_beat_ms_diff": 0,
+   "phases": true,
+   "fingerprint": false,
+   "peaks": false,
+   "tempo": true,
+   "key": true,
+   "confidence_diff": 0.000014662742614746094
+  },
+  "decode_ms_per_min": 160.66666666666666,
+  "worker_ms_per_min": 1608.6666666666667
+ },
+ {
+  "id": "t05_boombap_88_Cm",
+  "sample_rate": 48000,
+  "decoded_rate": 48000,
+  "error": null,
+  "decode_check": {
+   "frames": 4320000,
+   "file_frames": 4320000,
+   "differing": 2130211,
+   "max_diff": 0.000027179718017578125,
+   "differing32767": 2176367,
+   "redecode_differing": 0
+  },
+  "fingerprint": "7fe52042772088b3",
+  "bpm": 88,
+  "first_beat": 0.3529999852180481,
+  "key": "Cm",
+  "same": {
+   "bpm_diff": 0,
+   "first_beat_ms_diff": 0,
+   "phases": true,
+   "fingerprint": false,
+   "peaks": false,
+   "tempo": true,
+   "key": true,
+   "confidence_diff": 0.000008881092071533203
+  },
+  "decode_ms_per_min": 162.66666666666666,
+  "worker_ms_per_min": 2303.3333333333335
+ },
+ {
+  "id": "t06_swing_96_G",
+  "sample_rate": 48000,
+  "decoded_rate": 48000,
+  "error": null,
+  "decode_check": {
+   "frames": 4320000,
+   "file_frames": 4320000,
+   "differing": 2124425,
+   "max_diff": 0.000027179718017578125,
+   "differing32767": 2182918,
+   "redecode_differing": 0
+  },
+  "fingerprint": "dd5f89546a9ae6d8",
+  "bpm": 96,
+  "first_beat": 0.3356666564941406,
+  "key": "G",
+  "same": {
+   "bpm_diff": 0,
+   "first_beat_ms_diff": 0,
+   "phases": true,
+   "fingerprint": false,
+   "peaks": false,
+   "tempo": true,
+   "key": true,
+   "confidence_diff": 2.384185791015625e-7
+  },
+  "decode_ms_per_min": 164,
+  "worker_ms_per_min": 2315.3333333333335
+ },
+ {
+  "id": "t07_drums_100",
+  "sample_rate": 48000,
+  "decoded_rate": 48000,
+  "error": null,
+  "decode_check": {
+   "frames": 4320000,
+   "file_frames": 4320000,
+   "differing": 1411388,
+   "max_diff": 0.000026881694793701172,
+   "differing32767": 1425094,
+   "redecode_differing": 0
+  },
+  "fingerprint": "79b3298a8a3d381b",
+  "bpm": 100,
+  "first_beat": 0.1529933363199234,
+  "key": "G#m",
+  "same": {
+   "bpm_diff": 0,
+   "first_beat_ms_diff": 0.000029802322387695312,
+   "phases": true,
+   "fingerprint": false,
+   "peaks": false,
+   "tempo": false,
+   "key": true,
+   "confidence_diff": 0.00002321600914001465
+  },
+  "decode_ms_per_min": 158.66666666666666,
+  "worker_ms_per_min": 2372.6666666666665
+ },
+ {
+  "id": "t08_frac_105.5_Dm",
+  "sample_rate": 48000,
+  "decoded_rate": 48000,
+  "error": null,
+  "decode_check": {
+   "frames": 4320000,
+   "file_frames": 4320000,
+   "differing": 2091698,
+   "max_diff": 0.000027179718017578125,
+   "differing32767": 2212410,
+   "redecode_differing": 0
+  },
+  "fingerprint": "3a4aa02e184950fe",
+  "bpm": 70.32674407958984,
+  "first_beat": 0.7073767185211182,
+  "key": "Dm",
+  "same": {
+   "bpm_diff": 0,
+   "first_beat_ms_diff": 0,
+   "phases": true,
+   "fingerprint": false,
+   "peaks": false,
+   "tempo": true,
+   "key": true,
+   "confidence_diff": 0.000011682510375976562
+  },
+  "decode_ms_per_min": 159.33333333333334,
+  "worker_ms_per_min": 2358.6666666666665
+ },
+ {
+  "id": "t09_intro_120_Bb",
+  "sample_rate": 48000,
+  "decoded_rate": 48000,
+  "error": null,
+  "decode_check": {
+   "frames": 4320000,
+   "file_frames": 4320000,
+   "differing": 2195992,
+   "max_diff": 0.000027179718017578125,
+   "differing32767": 2115059,
+   "redecode_differing": 0
+  },
+  "fingerprint": "a2e912ce61f6a1bc",
+  "bpm": 120,
+  "first_beat": 0.20866698026657104,
+  "key": "Bb",
+  "same": {
+   "bpm_diff": 0,
+   "first_beat_ms_diff": 0.00011920928955078125,
+   "phases": true,
+   "fingerprint": false,
+   "peaks": false,
+   "tempo": false,
+   "key": true,
+   "confidence_diff": 0.000008106231689453125
+  },
+  "decode_ms_per_min": 161.33333333333334,
+  "worker_ms_per_min": 2315.3333333333335
+ },
+ {
+  "id": "t10_house_124_Am",
+  "sample_rate": 48000,
+  "decoded_rate": 48000,
+  "error": null,
+  "decode_check": {
+   "frames": 4320000,
+   "file_frames": 4320000,
+   "differing": 2144969,
+   "max_diff": 0.000027179718017578125,
+   "differing32767": 2160825,
+   "redecode_differing": 0
+  },
+  "fingerprint": "1a76edc2b6d0f00b",
+  "bpm": 124,
+  "first_beat": 0.3751978576183319,
+  "key": "Am",
+  "same": {
+   "bpm_diff": 0,
+   "first_beat_ms_diff": 0.000029802322387695312,
+   "phases": true,
+   "fingerprint": false,
+   "peaks": false,
+   "tempo": false,
+   "key": true,
+   "confidence_diff": 0.000005364418029785156
+  },
+  "decode_ms_per_min": 152,
+  "worker_ms_per_min": 1619.3333333333333
+ },
+ {
+  "id": "t11_silence_128_C",
+  "sample_rate": 48000,
+  "decoded_rate": 48000,
+  "error": null,
+  "decode_check": {
+   "frames": 4320000,
+   "file_frames": 4320000,
+   "differing": 2158091,
+   "max_diff": 0.000027179718017578125,
+   "differing32767": 2116432,
+   "redecode_differing": 0
+  },
+  "fingerprint": "37b375563050e0e5",
+  "bpm": 128,
+  "first_beat": 0.30178332328796387,
+  "key": "C",
+  "same": {
+   "bpm_diff": 0,
+   "first_beat_ms_diff": 0.00011920928955078125,
+   "phases": true,
+   "fingerprint": false,
+   "peaks": false,
+   "tempo": false,
+   "key": true,
+   "confidence_diff": 0.0000019669532775878906
+  },
+  "decode_ms_per_min": 162.66666666666666,
+  "worker_ms_per_min": 1627.3333333333333
+ },
+ {
+  "id": "t12_techno_132_Gm",
+  "sample_rate": 48000,
+  "decoded_rate": 48000,
+  "error": null,
+  "decode_check": {
+   "frames": 4320000,
+   "file_frames": 4320000,
+   "differing": 2091240,
+   "max_diff": 0.000027179718017578125,
+   "differing32767": 2226388,
+   "redecode_differing": 0
+  },
+  "fingerprint": "ff4c399cc61606b2",
+  "bpm": 132,
+  "first_beat": 0.05464636906981468,
+  "key": "Gm",
+  "same": {
+   "bpm_diff": 0,
+   "first_beat_ms_diff": 0.000003725290298461914,
+   "phases": true,
+   "fingerprint": false,
+   "peaks": false,
+   "tempo": false,
+   "key": true,
+   "confidence_diff": 0.000003933906555175781
+  },
+  "decode_ms_per_min": 159.33333333333334,
+  "worker_ms_per_min": 1624
+ },
+ {
+  "id": "t13_trance_140_F#",
+  "sample_rate": 48000,
+  "decoded_rate": 48000,
+  "error": null,
+  "decode_check": {
+   "frames": 4320000,
+   "file_frames": 4320000,
+   "differing": 2187561,
+   "max_diff": 0.000027179718017578125,
+   "differing32767": 2124700,
+   "redecode_differing": 0
+  },
+  "fingerprint": "d098b3ad9a6e74fd",
+  "bpm": 140,
+  "first_beat": 0.205305814743042,
+  "key": "F#",
+  "same": {
+   "bpm_diff": 0,
+   "first_beat_ms_diff": 0,
+   "phases": true,
+   "fingerprint": false,
+   "peaks": false,
+   "tempo": true,
+   "key": true,
+   "confidence_diff": 0.000004470348358154297
+  },
+  "decode_ms_per_min": 162,
+  "worker_ms_per_min": 2398
+ },
+ {
+  "id": "t14_back_150_G#m",
+  "sample_rate": 48000,
+  "decoded_rate": 48000,
+  "error": null,
+  "decode_check": {
+   "frames": 4320000,
+   "file_frames": 4320000,
+   "differing": 2156412,
+   "max_diff": 0.000027179718017578125,
+   "differing32767": 2152321,
+   "redecode_differing": 0
+  },
+  "fingerprint": "bc53e3efabde9b4d",
+  "bpm": 150,
+  "first_beat": 0.3023333251476288,
+  "key": "G#m",
+  "same": {
+   "bpm_diff": 0,
+   "first_beat_ms_diff": 0,
+   "phases": true,
+   "fingerprint": false,
+   "peaks": false,
+   "tempo": true,
+   "key": true,
+   "confidence_diff": 7.450580596923828e-7
+  },
+  "decode_ms_per_min": 162,
+  "worker_ms_per_min": 1705.3333333333333
+ },
+ {
+  "id": "t15_fast_165_B",
+  "sample_rate": 48000,
+  "decoded_rate": 48000,
+  "error": null,
+  "decode_check": {
+   "frames": 4320000,
+   "file_frames": 4320000,
+   "differing": 2164904,
+   "max_diff": 0.000027179718017578125,
+   "differing32767": 2149101,
+   "redecode_differing": 0
+  },
+  "fingerprint": "beed4082a1aacc53",
+  "bpm": 165,
+  "first_beat": 0.15253564715385437,
+  "key": "B",
+  "same": {
+   "bpm_diff": 0,
+   "first_beat_ms_diff": 0.00004470348358154297,
+   "phases": true,
+   "fingerprint": false,
+   "peaks": false,
+   "tempo": false,
+   "key": true,
+   "confidence_diff": 0.0000037550926208496094
+  },
+  "decode_ms_per_min": 156,
+  "worker_ms_per_min": 1696
+ },
+ {
+  "id": "t16_dnb_174_Fm",
+  "sample_rate": 48000,
+  "decoded_rate": 48000,
+  "error": null,
+  "decode_check": {
+   "frames": 4320000,
+   "file_frames": 4320000,
+   "differing": 2163482,
+   "max_diff": 0.00002586841583251953,
+   "differing32767": 2153013,
+   "redecode_differing": 0
+  },
+  "fingerprint": "0e84e9a4fbb794ea",
+  "bpm": 174,
+  "first_beat": 0.07925330102443695,
+  "key": "Fm",
+  "same": {
+   "bpm_diff": 0,
+   "first_beat_ms_diff": 0.000007450580596923828,
+   "phases": true,
+   "fingerprint": false,
+   "peaks": false,
+   "tempo": false,
+   "key": true,
+   "confidence_diff": 0.000010848045349121094
+  },
+  "decode_ms_per_min": 164,
+  "worker_ms_per_min": 2413.3333333333335
+ },
+ {
+  "id": "t17_top_175_Db",
+  "sample_rate": 48000,
+  "decoded_rate": 48000,
+  "error": null,
+  "decode_check": {
+   "frames": 4320000,
+   "file_frames": 4320000,
+   "differing": 2133919,
+   "max_diff": 0.000027179718017578125,
+   "differing32767": 2170962,
+   "redecode_differing": 0
+  },
+  "fingerprint": "20fb4cc4b33e011f",
+  "bpm": 174.99874877929688,
+  "first_beat": 0.06113684354216631,
+  "key": "Db",
+  "same": {
+   "bpm_diff": 0,
+   "first_beat_ms_diff": 0.000029802322387695312,
+   "phases": true,
+   "fingerprint": false,
+   "peaks": false,
+   "tempo": false,
+   "key": true,
+   "confidence_diff": 5.364418029785156e-7
+  },
+  "decode_ms_per_min": 155.33333333333334,
+  "worker_ms_per_min": 2425.3333333333335
+ },
+ {
+  "id": "t18_brightbass_105.5_Dm",
+  "sample_rate": 48000,
+  "decoded_rate": 48000,
+  "error": null,
+  "decode_check": {
+   "frames": 4320000,
+   "file_frames": 4320000,
+   "differing": 2161990,
+   "max_diff": 0.000027179718017578125,
+   "differing32767": 2142356,
+   "redecode_differing": 0
+  },
+  "fingerprint": "6557d9020cdf6154",
+  "bpm": 72.52674865722656,
+  "first_beat": 0.42593735456466675,
+  "key": "Dm",
+  "same": {
+   "bpm_diff": 0,
+   "first_beat_ms_diff": 0,
+   "phases": true,
+   "fingerprint": false,
+   "peaks": false,
+   "tempo": true,
+   "key": true,
+   "confidence_diff": 0.000005304813385009766
+  },
+  "decode_ms_per_min": 156,
+  "worker_ms_per_min": 2465.3333333333335
+ },
+ {
+  "id": "t19_brightbass_174_Fm",
+  "sample_rate": 48000,
+  "decoded_rate": 48000,
+  "error": null,
+  "decode_check": {
+   "frames": 4320000,
+   "file_frames": 4320000,
+   "differing": 2173496,
+   "max_diff": 0.000027179718017578125,
+   "differing32767": 2143142,
+   "redecode_differing": 0
+  },
+  "fingerprint": "81a8dc35278f65d9",
+  "bpm": 174,
+  "first_beat": 0.0787370577454567,
+  "key": "Fm",
+  "same": {
+   "bpm_diff": 0,
+   "first_beat_ms_diff": 0.000007450580596923828,
+   "phases": true,
+   "fingerprint": false,
+   "peaks": false,
+   "tempo": false,
+   "key": true,
+   "confidence_diff": 8.940696716308594e-7
+  },
+  "decode_ms_per_min": 166.66666666666666,
+  "worker_ms_per_min": 2445.3333333333335
+ }
+]
